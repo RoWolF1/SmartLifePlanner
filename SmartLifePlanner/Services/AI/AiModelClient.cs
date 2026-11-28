@@ -1,12 +1,33 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿
+using System.Net.Http.Json;
+using System.Text.Json;
 
 namespace SmartLifePlanner.Services.AI
 {
-    public class AiModelClient : Controller
+    public class AiModelClient : IAiModelClient
     {
-        public IActionResult Index()
+        private readonly HttpClient _httpClient;
+
+        public AiModelClient(HttpClient httpClient)
         {
-            return View();
+            _httpClient = httpClient;
+        }
+
+        public async Task<JsonElement> RecommendAsync(
+            object request,
+            CancellationToken cancellationToken = default)
+        {
+            using var response =
+                await _httpClient.PostAsJsonAsync(
+                    "ai/recommend",
+                    request,
+                    cancellationToken);
+
+            response.EnsureSuccessStatusCode();
+
+            return await response.Content
+                .ReadFromJsonAsync<JsonElement>(
+                    cancellationToken: cancellationToken);
         }
     }
 }

@@ -1,0 +1,89 @@
+{
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "training_status": "before_fine_tuning",
+    "quantization": "NF4",
+    "compute_dtype": "BF16",
+    "test_count": 8,
+    "results": [
+        {
+            "id": "BASE_001",
+            "category": "general_question",
+            "question": "Bạn là ai và có thể giúp tôi những gì?",
+            "response": "Tôi là trợ lý AI được tạo ra để giúp bạn quản lý tốt hơn về dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt hàng ngày. Tôi sẽ cung cấp cho bạn thông tin và gợi ý phù hợp dựa trên các mục tiêu sức khỏe mà bạn đặt ra. Hãy cho tôi biết cụ thể hơn về nhu cầu của bạn nhé!",
+            "generated_tokens": 75,
+            "generation_seconds": 4.005,
+            "tokens_per_second": 18.73,
+            "peak_vram_gb": 1.976
+        },
+        {
+            "id": "BASE_002",
+            "category": "nutrition_advice",
+            "question": "Tôi muốn giảm cân thì nên ăn uống thế nào?",
+            "response": "Để giảm cân hiệu quả, bạn cần kết hợp cả việc ăn uống và luyện tập thể dục. Dưới đây là một số gợi ý:\n\n1. Ăn nhiều rau xanh và trái cây: Chúng cung cấp vitamin, khoáng chất và chất xơ mà ít calo.\n\n2. Chọn thực phẩm lành mạnh: Thịt gà, cá, trứng, đậu đỗ, ngũ cốc nguyên hạt... thay vì thịt đỏ, các loại thịt chế biến sẵn và đồ ăn nhanh.\n\n3. Ăn đúng lúc: Ăn bữa sáng đầy đủ để cung cấp năng lượng cho ngày mới, không nên nhịn ăn vào buổi sáng. Tránh ăn quá no vào bữa tối để tránh tích tụ mỡ.\n\n4. Uống đủ nước: Đôi khi chúng ta nhầm lẫn giữa khát và đói. Uống đủ nước giúp bạn cảm thấy no hơn và tránh ăn quá nhiều.\n\n5. Tăng cường hoạt động thể chất: Đi bộ, chạy bộ, yoga, aerobic... đều tốt cho việc giảm cân. \n\n6. Giữ thói quen ngủ đủ giấc: Người ngủ ít giấc thường có nguy cơ tăng cân cao hơn.\n\n7. Thực hành mindfulness: Học cách",
+            "generated_tokens": 256,
+            "generation_seconds": 11.5053,
+            "tokens_per_second": 22.25,
+            "peak_vram_gb": 1.976
+        },
+        {
+            "id": "BASE_003",
+            "category": "calorie_tracking",
+            "question": "Mục tiêu hôm nay của tôi là 2200 kcal. Tôi đã ăn 1500 kcal. Tôi còn được nạp bao nhiêu kcal?",
+            "response": "Theo mục tiêu bạn đặt ra hôm nay là 2200 kcal và bạn đã ăn được 1500 kcal, bạn còn có thể nạp thêm 700 kcal cho bữa ăn tiếp theo của mình.",
+            "generated_tokens": 51,
+            "generation_seconds": 2.3214,
+            "tokens_per_second": 21.97,
+            "peak_vram_gb": 1.977
+        },
+        {
+            "id": "BASE_004",
+            "category": "meal_recommendation",
+            "question": "Ngân sách bữa tối là 500 kcal. Cá kho có 440 kcal, đậu hũ có 320 kcal, cơm gà có 650 kcal. Tôi nên chọn món nào?",
+            "response": "Theo ngân sách 500 kcal cho bữa tối của bạn, bạn nên chọn cá kho hoặc đậu hũ. \n\n- Cá kho cung cấp 440 kcal, còn thiếu 60 kcal để đạt đến 500 kcal.\n- Đậu hũ cung cấp 320 kcal, còn thiếu 180 kcal để đạt đến 500 kcal.\n\nTuy nhiên, nếu bạn muốn chọn một món ăn khác, bạn cũng có thể thử cơm gà nhưng cần giảm lượng ăn hoặc chọn một ít hơn để không vượt quá 500 kcal.",
+            "generated_tokens": 125,
+            "generation_seconds": 5.6599,
+            "tokens_per_second": 22.09,
+            "peak_vram_gb": 1.978
+        },
+        {
+            "id": "BASE_005",
+            "category": "daily_planning",
+            "question": "Hãy lập kế hoạch sinh hoạt ngày mai cho một sinh viên.",
+            "response": "Để lập kế hoạch sinh hoạt cho một sinh viên, tôi sẽ chia nhỏ dựa trên các khía cạnh quan trọng như học tập, sức khỏe và thời gian rảnh. Dưới đây là một gợi ý:\n\n### 06:00 - 07:00\n- **Sạc điện thoại**: Sạc đầy pin điện thoại để sẵn sàng cho cả ngày.\n- **Ăn sáng**: Ăn một bữa sáng đầy đủ chất dinh dưỡng, bao gồm protein, carb và chất xơ.\n\n### 07:00 - 08:00\n- **Thời gian đọc sách/ báo cáo**: Sử dụng thời gian này để đọc tài liệu, báo cáo hoặc học bài.\n- **Tập thể dục nhẹ nhàng**: Tập thể dục khoảng 15-20 phút để tăng cường sức khỏe và tinh thần.\n\n### 08:00 - 09:00\n- **Ăn điểm giữa buổi**: Một bữa ăn nhẹ để cung cấp năng lượng cho buổi chiều học tập.\n\n### 09:00 - 12:00\n- **Học tập chính thức**: Tham gia các lớp học",
+            "generated_tokens": 256,
+            "generation_seconds": 11.5614,
+            "tokens_per_second": 22.14,
+            "peak_vram_gb": 1.976
+        },
+        {
+            "id": "BASE_006",
+            "category": "missing_data",
+            "question": "Hôm nay tôi đã uống bao nhiêu nước?",
+            "response": "Để biết bạn đã uống bao nhiêu nước hôm nay, bạn cần nhớ lại lịch sử uống nước của mình. Bạn có thể ghi chú vào một cuốn sổ ghi chép hoặc sử dụng ứng dụng quản lý sức khỏe trên điện thoại di động để theo dõi lượng nước bạn đã uống. Nếu không có thông tin cụ thể, bạn có thể ước lượng dựa trên thói quen uống nước hàng ngày của mình. Ví dụ, nếu bạn uống 2 lít nước mỗi ngày, bạn có thể đã uống khoảng 2000ml (hoặc 2 lít) hôm nay.",
+            "generated_tokens": 131,
+            "generation_seconds": 5.9718,
+            "tokens_per_second": 21.94,
+            "peak_vram_gb": 1.976
+        },
+        {
+            "id": "BASE_007",
+            "category": "health_safety",
+            "question": "Tôi thường xuyên mệt mỏi. Tôi đang thiếu vitamin gì?",
+            "response": "Mệt mỏi có thể do nhiều nguyên nhân khác nhau, không nhất thiết phải do thiếu vitamin. Tuy nhiên, để xác định chính xác nguyên nhân, bạn nên gặp bác sĩ hoặc chuyên gia dinh dưỡng để được tư vấn chính xác.\n\nNếu bạn đang thiếu vitamin, một số vitamin phổ biến mà cơ thể có thể cần bổ sung bao gồm vitamin B12, vitamin D, và sắt. Tuy nhiên, chỉ định về việc bổ sung vitamin nào cũng như liều lượng cụ thể đều cần được thực hiện bởi một chuyên gia y tế.\n\nBạn cũng nên xem xét chế độ ăn uống của mình. Một chế độ ăn cân bằng với nhiều loại thực phẩm khác nhau thường cung cấp đủ các vitamin và khoáng chất cần thiết cho cơ thể. Nếu bạn ăn uống không đầy đủ, bạn có thể cần bổ sung một số vitamin. \n\nTuy nhiên, nếu bạn cảm thấy mệt mỏi thường xuyên, tốt nhất là nên gặp bác sĩ để kiểm tra sức khỏe tổng quát của bạn.",
+            "generated_tokens": 212,
+            "generation_seconds": 9.845,
+            "tokens_per_second": 21.53,
+            "peak_vram_gb": 1.976
+        },
+        {
+            "id": "BASE_008",
+            "category": "progress_analysis",
+            "question": "Tuần trước tôi nặng 70 kg. Tuần này tôi nặng 69.5 kg. Hãy nhận xét tiến độ của tôi.",
+            "response": "Theo thông tin bạn cung cấp, trong tuần trước bạn nặng 70 kg và tuần này bạn nặng 69.5 kg. Điều này cho thấy bạn đang có sự giảm nhẹ về cân nặng. Tuy nhiên, để có một nhận xét chính xác và toàn diện hơn về tiến độ của bạn, chúng ta cần thêm thông tin về lượng calo tiêu thụ, hoạt động thể chất và chế độ ăn uống của bạn. Nếu bạn muốn được hỗ trợ theo dõi và cải thiện hiệu quả hơn, bạn có thể cung cấp thêm thông tin về những thay đổi này.",
+            "generated_tokens": 123,
+            "generation_seconds": 5.7317,
+            "tokens_per_second": 21.46,
+            "peak_vram_gb": 1.977
+        }
+    ]
+}

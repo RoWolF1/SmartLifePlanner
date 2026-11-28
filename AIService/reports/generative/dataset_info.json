@@ -1,0 +1,17 @@
+{
+    "dataset_version": "slp-dataset-v0.1",
+    "source": "synthetic",
+    "random_seed": 42,
+    "generated_samples": 348,
+    "unique_samples": 330,
+    "duplicates_removed": 18,
+    "categories": {
+        "progress_analysis": 78,
+        "water_tracking": 46,
+        "meal_recommendation": 100,
+        "calorie_tracking": 98,
+        "health_safety": 3,
+        "missing_data": 5
+    },
+    "training_status": "not_trained"
+}

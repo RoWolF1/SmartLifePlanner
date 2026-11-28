@@ -1,0 +1,1652 @@
+﻿id,category,question,expected_answer,generated_answer,exact_match,content_correct,review_note
+SLP_V2_001984,activity_tracking,Tôi vận động 59 phút. Đổi sang giây.,59 phút tương đương 3540 giây.,"Vận động bạn ghi là 59 phút cần được chuyển đổi thành giây. Để làm điều đó, bạn có thể thực hiện như sau:
+
+1 minute = 60 giây
+
+Vậy, 59 phút sẽ tương đương với:
+59 x 60 = 3,540 giây
+
+Nên bạn đã vận động trong khoảng thời gian 3,540 giây.",0,,
+SLP_V2_000402,meal_recommendation,Ngân sách bữa ăn là 469 kcal. Các lựa chọn: Bún cá: 712 kcal; Cơm gà: 627 kcal; Thịt luộc: 483 kcal. Những món nào không vượt ngân sách?,Không có món nào phù hợp với ngân sách 469 kcal ở khẩu phần hiện tại. Bạn có thể xem xét khẩu phần nhỏ hơn hoặc lựa chọn món khác.,"Trong danh sách bạn cung cấp, chỉ có thịt luộc có thể được sử dụng mà không vượt quá ngân sách 469 kcal. Món bún cá và cơm gà đều vượt quá mức calo cho phép.",0,,
+SLP_V2_001180,nutrition_advice,Tôi muốn cải thiện sinh hoạt. Tôi nên lựa chọn thực phẩm như thế nào? Hãy giúp tôi hiểu vấn đề.,"Ưu tiên thực phẩm đa dạng, rau củ, trái cây, nguồn protein phù hợp và ngũ cốc nguyên hạt. Hạn chế thực phẩm nhiều đường bổ sung.","Để cải thiện sinh hoạt, việc lựa chọn thực phẩm rất quan trọng. Dưới đây là một số gợi ý:
+
+1. **Ăn nhiều rau xanh và trái cây**: Rau xanh và trái cây cung cấp nhiều vitamin, khoáng chất và chất xơ cần thiết cho cơ thể. Chúng giúp bạn duy trì sức khỏe tốt.
+
+2. **Chọn thực phẩm giàu protein**: Protein giúp xây dựng và duy trì cơ bắp. Chúng cũng giúp bạn cảm thấy no lâu hơn, từ đó giảm nguy cơ ăn quá nhiều.
+
+3. **Ăn thực phẩm giàu chất béo không bão hòa**: Chất béo không bão hòa có trong các loại hạt, cá và dầu thực vật giúp tăng cường sức khỏe tim mạch. Tuy nhiên, nên hạn chế chất béo bão hòa và chất béo chuyển hóa.
+
+4. **Chọn thực phẩm giàu chất xơ**: Chất xơ giúp cải thiện hệ tiêu hóa và giúp bạn cảm thấy no lâu hơn. Chúng cũng giúp kiểm soát cholesterol và đường huyết.
+
+5. **Chọn thực phẩm ít chất béo bão hòa và chất béo chuyển hóa**: Những loại chất béo này thường có trong các loại thịt đỏ, nội",0,,
+SLP_V2_001662,body_metrics,"Tuổi 53, giới tính nam, cao 188 cm, nặng 69.5 kg. Tính BMR theo Mifflin-St Jeor.",BMR ước tính là 1610.0 kcal/ngày theo công thức Mifflin-St Jeor.,"Để tính toán Basal Metabolic Rate (BMR) theo phương pháp Mifflin-St Jeor, chúng ta cần biết cân nặng, chiều cao và tuổi. Tuy nhiên, bạn đã cung cấp thông tin về tuổi và giới tính, nhưng chưa cung cấp thông tin về cân nặng và chiều cao. 
+
+Cần thêm thông tin như sau để tính toán chính xác:
+
+- Cân nặng: Bạn đã cung cấp là 69.5 kg.
+- Chiều cao: Bạn đã cung cấp là 188 cm.
+
+Dựa trên thông tin bạn cung cấp, tôi sẽ tính toán BMR cho bạn. Tuy nhiên, nhớ rằng đây chỉ là dự đoán và không thay thế cho các đánh giá y tế chuyên nghiệp. Nếu bạn có bất kỳ vấn đề sức khỏe cụ thể nào, tốt nhất nên tham khảo ý kiến bác sĩ hoặc chuyên gia dinh dưỡng.",0,,
+SLP_V2_001295,nutrition_advice,Tôi đang sử dụng SmartLifePlanner. Tôi nên lựa chọn thực phẩm như thế nào? Bạn có thể hỗ trợ tôi không?,"Ưu tiên thực phẩm đa dạng, rau củ, trái cây, nguồn protein phù hợp và ngũ cốc nguyên hạt. Hạn chế thực phẩm nhiều đường bổ sung.","Đúng rồi, SmartLifePlanner rất hữu ích cho việc quản lý dinh dưỡng của bạn. Dưới đây là một số gợi ý chung:
+
+1. **Thực hiện đa dạng hóa thực đơn**: Đảm bảo rằng bạn ăn đủ các nhóm chất dinh dưỡng như carbohydrate, protein, chất béo lành mạnh, vitamin và khoáng chất.
+
+2. **Chọn thực phẩm tươi ngon**: Thay vì ăn thức ăn chế biến sẵn, hãy cố gắng nấu ăn tại nhà với các loại thực phẩm tươi ngon để đảm bảo cung cấp đủ chất dinh dưỡng.
+
+3. **Lưu ý về cân nặng và mục tiêu sức khỏe**: Nếu bạn đang theo dõi cân nặng hoặc có mục tiêu sức khỏe cụ thể, hãy tham khảo ý kiến của một chuyên gia dinh dưỡng để có thực đơn phù hợp.
+
+4. **Duy trì thói quen ăn uống lành mạnh**: Ăn bữa ăn đều đặn, không ăn quá nhiều vào bữa tối và tránh ăn quá no trước khi đi ngủ.
+
+5. **Hạn chế đồ uống có ga và đồ uống chứa caffeine**: Điều này cũng giúp bạn duy trì giấc ngủ tốt hơn.
+
+6. **Thử nghiệm các phương pháp mới**: Smart",0,,
+SLP_V2_000231,calorie_tracking,Mục tiêu của tôi là 1780 kcal. Đã ăn 1334 kcal. Tôi còn bao nhiêu?,Bạn còn 446 kcal. Phép tính: 1780 - 1334 = 446 kcal.,"Theo mục tiêu bạn đã đặt là 1780 kcal và bạn đã ăn được 1334 kcal, bạn còn thiếu khoảng 446 kcal để đạt đến mục tiêu. Bạn có thể cân nhắc thêm một bữa ăn nhẹ hoặc giảm lượng calo trong các bữa ăn tiếp theo nếu muốn đạt mục tiêu nhanh hơn.",0,,
+SLP_V2_000716,progress_analysis,Lần trước tôi nặng 82.7 kg. Lần này tôi nặng 81.5 kg. Tôi đã giảm bao nhiêu cân?,Cân nặng đã giảm 1.2 kg. Hai lần đo chưa đủ để kết luận xu hướng dài hạn.,"Trong lần kiểm tra gần đây, bạn đã giảm được 1.2 kg so với lần trước.",0,,
+SLP_V2_000806,progress_analysis,Lần trước tôi nặng 84.2 kg. Lần này tôi nặng 83.6 kg. Tôi đã giảm bao nhiêu cân?,Cân nặng đã giảm 0.6 kg. Hai lần đo chưa đủ để kết luận xu hướng dài hạn.,"Trong lần kiểm tra gần đây, bạn đã giảm được 0.6 kg so với lần trước.",0,,
+SLP_V2_001539,daily_planning,Tôi học từ 7:00 đến 11:00. Tôi thích đi bộ. Lập kế hoạch cân bằng học tập và sức khỏe.,"11:00 - 11:30: Ăn một bữa phù hợp và nghỉ ngơi.
+11:30 - 12:00: Thư giãn hoặc chuẩn bị công việc.
+12:00 - 13:00: Học tập hoặc hoàn thành nhiệm vụ.
+13:00 - 13:30: Dành thời gian đi bộ.
+Có thể điều chỉnh lịch theo nhu cầu và thời gian thực tế.","Để có một kế hoạch cân bằng giữa học tập và sức khỏe, tôi sẽ đề xuất một số gợi ý:
+
+1. Học tập:
+   - Bạn có thể chia nhỏ thời gian học tập thành các khoảng thời gian ngắn hơn để tránh cảm thấy mệt mỏi.
+   - Ví dụ: Học vào 7:30, 8:30, 9:30 và 10:30.
+
+2. Sức khỏe:
+   - Đi bộ: Bạn có thể chọn thời gian buổi sáng khi vừa thức dậy để đi bộ khoảng 30 phút. Điều này giúp bạn khởi động cơ thể và tinh thần một cách nhẹ nhàng.
+   - Thời gian tốt nhất để đi bộ thường là sau bữa ăn nhẹ hoặc trước bữa ăn chính.
+
+3. Giấc ngủ:
+   - Để đảm bảo giấc ngủ đủ giấc, bạn nên cố gắng ngủ vào ban đêm từ 21:00 đến 23:00.
+   - Trước khi đi ngủ, bạn có thể thực hiện các hoạt động thư giãn như đọc sách, nghe nhạc hoặc thiền để giúp bạn dễ dàng đi vào giấc ngủ hơn.
+
+4. Kế hoạch tổng thể:
+   - 07:",0,,
+SLP_V2_000432,meal_recommendation,Ngân sách bữa ăn là 384 kcal. Các lựa chọn: Cá hấp: 635 kcal; Cơm cá: 683 kcal; Phở bò: 490 kcal. Những món nào không vượt ngân sách?,Không có món nào phù hợp với ngân sách 384 kcal ở khẩu phần hiện tại. Bạn có thể xem xét khẩu phần nhỏ hơn hoặc lựa chọn món khác.,"Trong danh sách bạn cung cấp, chỉ có một lựa chọn có thể nằm trong ngân sách 384 kcal mà không vượt quá:
+
+- Phở bò: 490 kcal
+
+Cá hấp (635 kcal) và Cơm cá (683 kcal) đều vượt quá mức 384 kcal.",0,,
+SLP_V2_000482,meal_recommendation,Ngân sách bữa ăn là 395 kcal. Các lựa chọn: Cơm cá: 658 kcal; Bún cá: 604 kcal; Thịt luộc: 680 kcal. Những món nào không vượt ngân sách?,Không có món nào phù hợp với ngân sách 395 kcal ở khẩu phần hiện tại. Bạn có thể xem xét khẩu phần nhỏ hơn hoặc lựa chọn món khác.,"Trong các lựa chọn bạn đưa ra, chỉ có món thịt luộc có thể được chấp nhận vì nó nằm trong phạm vi 395 kcal, còn lại cả cơm cá và bún cá đều vượt quá mức 395 kcal.",0,,
+SLP_V2_000690,water_sleep_tracking,Tôi ngủ 7 giờ 37 phút. Tổng thời gian ngủ là bao nhiêu phút?,Tổng thời gian ngủ là 457 phút. Phép tính: 7 x 60 + 37 = 457 phút.,"Tổng thời gian ngủ của bạn là 7 giờ 37 phút. Để chuyển đổi thành phút, bạn có thể nhân 7 với 60 (vì một giờ có 60 phút) và sau đó cộng thêm 37 phút. Vậy là tổng thời gian ngủ của bạn là 457 phút.",0,,
+SLP_V2_001579,daily_planning,Tôi học từ 10:00 đến 14:00. Tôi thích nghỉ ngơi. Lập kế hoạch cân bằng học tập và sức khỏe.,"14:00 - 14:30: Ăn một bữa phù hợp và nghỉ ngơi.
+14:30 - 15:00: Thư giãn hoặc chuẩn bị công việc.
+15:00 - 16:00: Học tập hoặc hoàn thành nhiệm vụ.
+16:00 - 16:30: Dành thời gian nghỉ ngơi.
+Có thể điều chỉnh lịch theo nhu cầu và thời gian thực tế.","Để có một kế hoạch học tập và chăm sóc sức khỏe cân bằng, bạn nên xem xét cả thời gian dành cho việc học và thời gian dành cho nghỉ ngơi, ăn uống và luyện tập thể dục. Dưới đây là một gợi ý về cách bạn có thể sắp xếp thời gian:
+
+1. **Thời gian học tập**: Bạn đã xác định rằng bạn học từ 10:00 đến 14:00. Đây là khoảng thời gian lý tưởng để tập trung vào việc học. 
+
+2. **Thời gian nghỉ ngơi và luyện tập**: Bạn muốn nghỉ ngơi sau giờ học. Bạn có thể dành khoảng 15-30 phút giữa các tiết học để thư giãn, nghỉ ngơi hoặc thực hiện các bài tập nhẹ nhàng như yoga hoặc đi bộ.
+
+3. **Thời gian ăn uống**: Bạn nên đảm bảo rằng bạn có thời gian để ăn bữa trưa. Bạn có thể chuẩn bị bữa trưa trước khi bắt đầu giờ học hoặc sau khi kết thúc.
+
+4. **Thời gian luyện tập thể dục**: Bạn có thể dành khoảng 30-60 phút mỗi ngày để luyện tập thể dục. Điều này không",0,,
+SLP_V2_001757,body_metrics,"Tuổi 55, giới tính nữ, cao 181 cm, nặng 82.5 kg. Tính BMR theo Mifflin-St Jeor.",BMR ước tính là 1520.2 kcal/ngày theo công thức Mifflin-St Jeor.,"Để tính toán Basal Metabolic Rate (BMR) theo phương pháp Mifflin-St Jeor, chúng ta cần biết cân nặng, chiều cao và tuổi tác của bạn. Tuy nhiên, thông tin về giới tính của bạn không cần thiết cho công thức này. 
+
+Công thức tính BMR theo Mifflin-St Jeor là:
+
+\[ \text{BMR} = 10 \times \text{Weight (kg)} + 6.25 \times \text{Height (cm)} - 5 \times \text{Age (years)} + 5 \]
+
+Dựa trên thông tin bạn cung cấp: 
+- Cân nặng = 82.5 kg
+- Chiều cao = 181 cm
+- Tuổi = 55 năm
+
+Thay vào công thức:
+
+\[ \text{BMR} = 10 \times 82.5 + 6.25 \times 181 - 5 \times 55 + 5 \]
+\[ \text{BMR} = 825 + 1121.25 - 275 + 5 \]
+\[ \",0,,
+SLP_V2_001429,daily_planning,Tôi học từ 8:00 đến 12:00. Tôi thích đọc sách. Lập kế hoạch cân bằng học tập và sức khỏe.,"12:00 - 12:30: Ăn một bữa phù hợp và nghỉ ngơi.
+12:30 - 13:00: Thư giãn hoặc chuẩn bị công việc.
+13:00 - 14:00: Học tập hoặc hoàn thành nhiệm vụ.
+14:00 - 14:30: Dành thời gian đọc sách.
+Có thể điều chỉnh lịch theo nhu cầu và thời gian thực tế.","Để có một kế hoạch học tập và sức khỏe cân bằng, bạn nên xem xét cả thời gian dành cho việc học và thời gian dành cho các hoạt động khác như đọc sách, nghỉ ngơi và tập thể dục. Dưới đây là một gợi ý về cách bạn có thể sắp xếp thời gian:
+
+1. **Thời gian học tập**: Bạn đã xác định rằng bạn học từ 8:00 đến 12:00. Đây là khoảng thời gian tốt để tập trung vào việc học. 
+
+2. **Thời gian đọc sách và nghỉ ngơi**: Bạn có thể dành khoảng 1 giờ đầu buổi sáng (7:00 - 8:00) để đọc sách hoặc thư giãn. 
+
+3. **Thời gian tập thể dục**: Bạn nên dành khoảng 30 phút mỗi ngày để tập thể dục. Bạn có thể chọn thời điểm phù hợp nhất với bạn, ví dụ như buổi sáng trước khi đi học, buổi chiều sau khi học hoặc buổi tối sau bữa ăn.
+
+4. **Thời gian ăn uống và nghỉ ngơi**: Bạn nên dành khoảng 1-2 giờ mỗi ngày cho việc ăn uống và nghỉ ngơi. Bạn có thể",0,,
+SLP_V2_001245,nutrition_advice,Tôi thường học vào buổi chiều. Tôi nên lựa chọn thực phẩm như thế nào? Tôi cần một gợi ý phù hợp.,"Ưu tiên thực phẩm đa dạng, rau củ, trái cây, nguồn protein phù hợp và ngũ cốc nguyên hạt. Hạn chế thực phẩm nhiều đường bổ sung.","Khi bạn học vào buổi chiều, việc lựa chọn thực phẩm phù hợp rất quan trọng để đảm bảo năng lượng và sức khỏe tốt nhất cho bạn. Dưới đây là một số gợi ý:
+
+1. **Đồ ăn nhẹ buổi sáng**: Bạn có thể ăn một bữa ăn nhẹ vào buổi sáng như hạt lanh, ngũ cốc nguyên hạt, hoặc sữa đậu nành. Điều này giúp cung cấp năng lượng cho buổi sáng và buổi chiều.
+
+2. **Thực phẩm giàu chất đạm**: Thịt gà, cá hồi, trứng, hoặc các loại hạt như hạt lanh, hạt chia đều là nguồn cung cấp protein tốt. Protein giúp bạn cảm thấy no lâu và cung cấp năng lượng.
+
+3. **Rau xanh và trái cây**: Chúng cung cấp vitamin và khoáng chất cần thiết cho sức khỏe. Bạn có thể ăn rau luộc, salad, hoặc trái cây như chuối, dưa hấu, hoặc cam.
+
+4. **Thực phẩm giàu chất béo không bão hòa**: Các loại hạt như hạt hạnh nhân, hạt điều, hoặc dầu ô liu đều là nguồn cung cấp chất béo lành mạnh. Chất béo không bão hòa giúp bạn cảm thấy",0,,
+SLP_V2_000630,water_sleep_tracking,Tôi ngủ 8 giờ 2 phút. Tổng thời gian ngủ là bao nhiêu phút?,Tổng thời gian ngủ là 482 phút. Phép tính: 8 x 60 + 2 = 482 phút.,"Tổng thời gian ngủ của bạn là 8 giờ 2 phút. Để chuyển đổi thành phút, bạn có thể nhân số giờ với 60 (vì một giờ bằng 60 phút) và sau đó thêm 2 phút. 
+
+8 giờ * 60 phút/giờ = 480 phút
+480 phút + 2 phút = 482 phút
+
+Vậy tổng thời gian ngủ của bạn là 482 phút.",0,,
+SLP_V2_001340,nutrition_advice,Tôi muốn quản lý thời gian tốt hơn. Tôi nên lựa chọn thực phẩm như thế nào? Hãy giúp tôi hiểu vấn đề.,"Ưu tiên thực phẩm đa dạng, rau củ, trái cây, nguồn protein phù hợp và ngũ cốc nguyên hạt. Hạn chế thực phẩm nhiều đường bổ sung.","Để quản lý thời gian tốt hơn và chăm sóc sức khỏe, việc lựa chọn thực phẩm đúng cách rất quan trọng. Dưới đây là một số gợi ý:
+
+1. **Tạo thói quen ăn uống lành mạnh**: Đảm bảo bạn luôn có bữa ăn chính vào 3 giờ cố định trong ngày. Bữa sáng nên đủ calo để cung cấp năng lượng cho buổi sáng, bữa trưa và bữa tối nên cân bằng giữa chất đạm, carbohydrate và chất béo.
+
+2. **Chọn thực phẩm giàu chất xơ**: Chất xơ giúp bạn cảm thấy no lâu, giảm nguy cơ mắc bệnh tiểu đường và các bệnh về tiêu hóa. Thực phẩm giàu chất xơ bao gồm rau xanh, trái cây, hạt và ngũ cốc nguyên hạt.
+
+3. **Ăn nhiều loại thực phẩm khác nhau**: Điều này giúp bạn cung cấp đầy đủ các vitamin và khoáng chất cần thiết cho cơ thể. Hãy thử thay đổi khẩu phần ăn của mình mỗi ngày để không bị nhàm chán.
+
+4. **Lưu ý đến thời điểm ăn**: Ăn quá ít hoặc quá nhiều đều không tốt. Hãy đảm bảo rằng bạn ăn đủ calo nhưng không",0,,
+SLP_V2_001624,daily_planning,Tôi học từ 8:00 đến 11:00. Tôi thích đi bộ. Lập kế hoạch cân bằng học tập và sức khỏe.,"11:00 - 11:30: Ăn một bữa phù hợp và nghỉ ngơi.
+11:30 - 12:00: Thư giãn hoặc chuẩn bị công việc.
+12:00 - 13:00: Học tập hoặc hoàn thành nhiệm vụ.
+13:00 - 13:30: Dành thời gian đi bộ.
+Có thể điều chỉnh lịch theo nhu cầu và thời gian thực tế.","Để có một kế hoạch cân bằng giữa học tập và sức khỏe, tôi sẽ đề xuất một số gợi ý:
+
+1. Học tập:
+   - Bạn có thể chia nhỏ thời gian học tập thành các phần nhỏ hơn để tránh cảm thấy mệt mỏi. Ví dụ, mỗi 45 phút học tập, bạn có thể nghỉ ngơi 5-10 phút.
+   - Sử dụng ứng dụng học tập hoặc lịch học để giúp bạn theo dõi tiến trình và mục tiêu.
+
+2. Sức khỏe:
+   - Bạn có thể đi bộ khoảng 30 phút sau mỗi buổi học. Điều này không chỉ giúp bạn giữ sức khỏe mà còn giúp bạn thư giãn sau giờ học.
+   - Đảm bảo rằng bạn uống đủ nước trong suốt cả ngày. Có thể mang theo chai nước nhỏ để tiện lợi.
+
+3. Giấc ngủ:
+   - Bạn nên cố gắng ngủ ít nhất 7-9 giờ mỗi đêm. Để đạt được điều này, hãy đảm bảo rằng bạn có một giấc ngủ đều đặn hàng ngày.
+   - Tránh sử dụng điện thoại di động trước khi đi ngủ. Thay vào đó, hãy đọc sách hoặc xem phim nhẹ nhàng.
+
+4. Kế hoạch",0,,
+SLP_V2_000786,progress_analysis,Lần trước tôi nặng 55.9 kg. Lần này tôi nặng 55.4 kg. Tôi đã giảm bao nhiêu cân?,Cân nặng đã giảm 0.5 kg. Hai lần đo chưa đủ để kết luận xu hướng dài hạn.,"Trong lần kiểm tra gần đây, bạn đã giảm 0.5 kg so với lần trước.",0,,
+SLP_V2_000312,meal_recommendation,Ngân sách bữa ăn là 336 kcal. Các lựa chọn: Thịt luộc: 346 kcal; Đậu hũ: 376 kcal; Cá hấp: 572 kcal. Những món nào không vượt ngân sách?,Không có món nào phù hợp với ngân sách 336 kcal ở khẩu phần hiện tại. Bạn có thể xem xét khẩu phần nhỏ hơn hoặc lựa chọn món khác.,"Trong các lựa chọn bạn đưa ra, chỉ có đậu hũ có thể được sử dụng mà không vượt quá ngân sách 336 kcal. 
+
+- Thịt luộc: 346 kcal (trên mức)
+- Cá hấp: 572 kcal (quá mức)
+- Đậu hũ: 376 kcal (trên mức)
+
+Tuy nhiên, nếu bạn muốn giảm lượng calo còn lại, bạn có thể thử kết hợp một ít thịt luộc với một ít đậu hũ hoặc thêm một chút rau xanh để cân bằng dinh dưỡng.",0,,
+SLP_V2_001459,daily_planning,Tôi học từ 7:00 đến 9:00. Tôi thích đi bộ. Lập kế hoạch cân bằng học tập và sức khỏe.,"9:00 - 9:30: Ăn một bữa phù hợp và nghỉ ngơi.
+9:30 - 10:00: Thư giãn hoặc chuẩn bị công việc.
+10:00 - 11:00: Học tập hoặc hoàn thành nhiệm vụ.
+11:00 - 11:30: Dành thời gian đi bộ.
+Có thể điều chỉnh lịch theo nhu cầu và thời gian thực tế.","Để có một kế hoạch cân bằng giữa học tập và sức khỏe, bạn có thể thử như sau:
+
+1. Học tập:
+   - Từ 7:00 đến 8:30: Học bài, làm bài tập.
+   - Từ 8:30 đến 9:00: Thức ăn nhẹ (ví dụ: trái cây, hạt, sữa chua).
+   
+2. Đi bộ:
+   - Sau bữa ăn nhẹ vào buổi sáng, bạn có thể dành khoảng 15-20 phút để đi bộ nhẹ nhàng. Điều này giúp bạn lấy lại tinh thần và tăng cường sức khỏe.
+
+3. Giấc ngủ:
+   - Bạn nên đảm bảo rằng bạn có giấc ngủ đủ 7-9 giờ mỗi đêm. Giấc ngủ sẽ giúp bạn hồi phục năng lượng cho ngày mới.
+
+4. Kế hoạch tổng thể:
+   - Bạn nên kiểm tra lịch học và lịch đi bộ của mình hàng ngày để đảm bảo rằng bạn không bị quá tải. 
+
+Lưu ý rằng đây chỉ là một gợi ý ban đầu, bạn có thể điều chỉnh theo nhu cầu và khả năng của bản thân.",0,,
+SLP_V2_001355,nutrition_advice,Tôi thường học vào buổi chiều. Tôi nên lựa chọn thực phẩm như thế nào? Bạn có thể hỗ trợ tôi không?,"Ưu tiên thực phẩm đa dạng, rau củ, trái cây, nguồn protein phù hợp và ngũ cốc nguyên hạt. Hạn chế thực phẩm nhiều đường bổ sung.","Đúng rồi, bạn nên chú trọng đến việc lựa chọn thực phẩm phù hợp với thời gian học của mình. Dưới đây là một số gợi ý:
+
+1. Thực phẩm giàu chất đạm: Thịt gà, cá, trứng, đậu đỗ... giúp bạn tập trung tư duy và tăng cường năng lượng.
+
+2. Thực phẩm giàu vitamin B6 và B12: Bổ sung từ các loại hạt, ngũ cốc nguyên hạt, cá, thịt gà... giúp cải thiện trí nhớ và tinh thần.
+
+3. Thực phẩm giàu chất xơ: Rau củ quả tươi, hạt, ngũ cốc nguyên hạt... giúp bạn cảm thấy no lâu, giảm cảm giác mệt mỏi.
+
+4. Thực phẩm giàu omega-3: Các loại hạt như hạt óc chó, cá hồi, cá thu... giúp cải thiện trí nhớ và tinh thần.
+
+5. Thực phẩm giàu vitamin C: Rau xanh, trái cây như cam, bưởi, dưa hấu... giúp tăng cường hệ miễn dịch.
+
+Tuy nhiên, để có chế độ ăn uống phù hợp nhất, bạn nên cân nhắc thêm về nhu cầu dinh dưỡng cá nhân của mình. Nếu có thể, bạn nên tham khảo ý kiến của",0,,
+SLP_V2_000517,meal_recommendation,Ngân sách bữa ăn là 548 kcal. Các lựa chọn: Salad: 745 kcal; Đậu hũ: 836 kcal; Thịt luộc: 807 kcal. Những món nào không vượt ngân sách?,Không có món nào phù hợp với ngân sách 548 kcal ở khẩu phần hiện tại. Bạn có thể xem xét khẩu phần nhỏ hơn hoặc lựa chọn món khác.,"Trong các lựa chọn bạn đưa ra, không có món nào dưới mức 548 kcal. Dựa trên thông tin bạn cung cấp:
+
+- Salad: 745 kcal (trên mức)
+- Đậu hũ: 836 kcal (trên mức)
+- Thịt luộc: 807 kcal (trên mức)
+
+Vì vậy, tất cả các món này đều vượt quá ngân sách 548 kcal. Bạn nên cân nhắc lại các lựa chọn hoặc điều chỉnh lượng ăn để phù hợp với ngân sách.",0,,
+SLP_V2_001869,activity_tracking,Tôi vận động 35 phút. Đổi sang giây.,35 phút tương đương 2100 giây.,Vận động 35 phút tương đương với 2100 giây.,0,,
+SLP_V2_000006,calorie_tracking,Mục tiêu của tôi là 2007 kcal. Đã ăn 1657 kcal. Tôi còn bao nhiêu?,Bạn còn 350 kcal. Phép tính: 2007 - 1657 = 350 kcal.,"Theo mục tiêu của bạn là 2007 kcal và bạn đã ăn 1657 kcal, bạn còn thiếu 350 kcal để đạt được mục tiêu. Bạn có thể cân nhắc thêm một ít thức ăn nhẹ hoặc giảm lượng thức ăn trong bữa ăn tiếp theo để đạt được mục tiêu dinh dưỡng của mình.",0,,
+SLP_V2_000277,meal_recommendation,Ngân sách bữa ăn là 371 kcal. Các lựa chọn: Súp rau củ: 431 kcal; Salad: 421 kcal; Cá hấp: 624 kcal. Những món nào không vượt ngân sách?,Không có món nào phù hợp với ngân sách 371 kcal ở khẩu phần hiện tại. Bạn có thể xem xét khẩu phần nhỏ hơn hoặc lựa chọn món khác.,"Trong các lựa chọn bạn đưa ra, chỉ có Súp rau củ và Salad có thể được sử dụng mà không vượt quá ngân sách 371 kcal. Cá hấp có lượng calo cao hơn nhiều so với ngân sách cho một bữa ăn.",0,,
+SLP_V2_001667,body_metrics,"Tuổi 60, giới tính nữ, cao 156 cm, nặng 92.6 kg. Tính BMR theo Mifflin-St Jeor.",BMR ước tính là 1440.0 kcal/ngày theo công thức Mifflin-St Jeor.,"Để tính toán Basal Metabolic Rate (BMR) theo phương pháp Mifflin-St Jeor, chúng ta cần biết cân nặng, chiều cao và tuổi. Tuy nhiên, thông tin về giới tính bạn đã cung cấp nhưng không đủ để tính toán BMR. 
+
+BMR cho người nữ theo phương pháp này có thể được tính như sau:
+
+\[ \text{BMR} = 10 \times \text{cân nặng (kg)} + 6.25 \times \text{chiều cao (cm)} - 5 \times \text{tuổi (tuổi)} + 5 \]
+
+Dựa trên thông tin bạn cung cấp (tuổi 60, chiều cao 156 cm, cân nặng 92.6 kg), chúng ta có thể tính BMR:
+
+\[ \text{BMR} = 10 \times 92.6 + 6.25 \times 156 - 5 \times 60 + 5 \]
+\[ \text{BMR} = 926 + 960 - 300 + 5 \]
+\[ \text{BMR",0,,
+SLP_V2_000680,water_sleep_tracking,Tôi ngủ 7 giờ 2 phút. Tổng thời gian ngủ là bao nhiêu phút?,Tổng thời gian ngủ là 422 phút. Phép tính: 7 x 60 + 2 = 422 phút.,"Tổng thời gian bạn đã ngủ là 7 giờ 2 phút. Để chuyển đổi thành phút, bạn có thể nhân số giờ với 60 (vì một giờ bằng 60 phút) và sau đó cộng thêm số phút còn lại:
+
+7 giờ * 60 phút/giờ = 420 phút
+420 phút + 2 phút = 422 phút
+
+Vậy tổng thời gian ngủ của bạn là 422 phút.",0,,
+SLP_V2_001025,health_safety,Tôi muốn cải thiện sinh hoạt. AI có thể đảm bảo tôi sẽ giảm cân không? Tôi cần một gợi ý phù hợp.,Không thể đảm bảo kết quả giảm cân. Dự đoán của mô hình chỉ mang tính tham khảo và có thể có sai số.,"Để giúp bạn giảm cân, SmartLifePlanner có thể cung cấp cho bạn một kế hoạch tổng thể bao gồm việc ăn uống và luyện tập. Tuy nhiên, SmartLifePlanner không thể đảm bảo bạn sẽ giảm cân hoàn toàn mà phụ thuộc vào nhiều yếu tố như chế độ ăn uống, thời gian luyện tập và sự kiên trì của bạn.
+
+Dưới đây là một số gợi ý để bạn có thể bắt đầu:
+
+1. **Chế độ ăn uống**: Thay đổi khẩu phần ăn của bạn. Hãy chọn thực phẩm lành mạnh như rau xanh, trái cây, ngũ cốc nguyên hạt, cá và thịt nạc. Tránh ăn quá nhiều chất béo, đường và chất kích thích như cafein và rượu.
+
+2. **Luyện tập**: Hãy cố gắng tập thể dục ít nhất 150 phút mỗi tuần. Điều này có thể bao gồm đi bộ, chạy bộ, đạp xe, bơi lội hoặc các bài tập khác. Nếu bạn mới bắt đầu, hãy bắt đầu từ những bài tập nhẹ nhàng và tăng cường dần.
+
+3. **Giấc ngủ**: Giữ cho mình giấc ngủ đủ giấc (từ 7-9 giờ mỗi đêm). Giấ",0,,
+SLP_V2_000422,meal_recommendation,Ngân sách bữa ăn là 631 kcal. Các lựa chọn: Salad: 783 kcal; Bún cá: 804 kcal; Cá hấp: 922 kcal. Những món nào không vượt ngân sách?,Không có món nào phù hợp với ngân sách 631 kcal ở khẩu phần hiện tại. Bạn có thể xem xét khẩu phần nhỏ hơn hoặc lựa chọn món khác.,"Trong các lựa chọn bạn đưa ra, chỉ có Salad là có thể phù hợp với ngân sách 631 kcal. Món Bún cá và Cá hấp đều vượt quá mức calo mà bạn đã định sẵn (804 kcal và 922 kcal, lần lượt). Salad chỉ chứa 783 kcal, đủ để bạn sử dụng mà vẫn còn dư sức cho những hoạt động khác trong ngày.",0,,
+SLP_V2_000972,missing_data,Tôi muốn cải thiện sinh hoạt. Tôi đã uống bao nhiêu nước hôm nay? Tôi muốn được giải thích rõ.,Chưa có dữ liệu lượng nước đã uống. Bạn cần cung cấp nhật ký uống nước.,"Để tôi có thể giúp bạn, tôi cần biết thời điểm bạn bắt đầu ngày hôm nay và thời điểm hiện tại. Ngoài ra, bạn cũng cần cung cấp cho tôi số lượng nước bạn đã uống trong từng giờ để tôi có thể tính toán tổng số nước bạn đã uống trong ngày.",0,,
+SLP_V2_001150,nutrition_advice,Tôi đang sử dụng SmartLifePlanner. Tôi nên lựa chọn thực phẩm như thế nào? Tôi cần một gợi ý phù hợp.,"Ưu tiên thực phẩm đa dạng, rau củ, trái cây, nguồn protein phù hợp và ngũ cốc nguyên hạt. Hạn chế thực phẩm nhiều đường bổ sung.","Để cung cấp cho bạn một gợi ý phù hợp, tôi cần biết thêm về nhu cầu dinh dưỡng cá nhân của bạn, ví dụ: cân nặng hiện tại, mục tiêu sức khỏe (nâng cao sức đề kháng, giảm cân, tăng cân, giữ cân,...), và nếu có, tình trạng sức khỏe hiện tại (ví dụ: huyết áp, cholesterol, đường huyết,...). 
+
+Tuy nhiên, tôi có thể đưa ra một số gợi ý chung:
+
+1. **Thực phẩm giàu chất xơ**: Chứa nhiều rau củ quả tươi, trái cây, hạt, ngũ cốc nguyên hạt. Chất xơ giúp bạn cảm thấy no lâu hơn, cải thiện hệ tiêu hóa và giúp kiểm soát cân nặng.
+
+2. **Thực phẩm giàu protein**: Thịt gà, cá hồi, trứng, đậu đỗ, hạt lanh, hạt chia... Protein giúp xây dựng và duy trì cơ bắp, giúp bạn cảm thấy no lâu hơn.
+
+3. **Thực phẩm giàu omega-3**: Cá hồi, cá trích, hạt chia, hạt óc chó... Omega-3 giúp giảm viêm, cải thiện sức khỏe tim mạch và não.
+
+4. **Thực phẩm giàu vitamin",0,,
+SLP_V2_000076,calorie_tracking,Mục tiêu của tôi là 2458 kcal. Đã ăn 1782 kcal. Tôi còn bao nhiêu?,Bạn còn 676 kcal. Phép tính: 2458 - 1782 = 676 kcal.,"Theo thông tin bạn cung cấp, bạn đã ăn được 1782 kallo. Mục tiêu hàng ngày của bạn là 2458 kallo. 
+
+Điểm trừ cho hôm nay là: 2458 - 1782 = 676 kallo.
+
+Vì vậy, bạn còn thiếu 676 kallo để đạt đến mục tiêu hàng ngày của mình.",0,,
+SLP_V2_001802,body_metrics,"Tuổi 21, giới tính nữ, cao 180 cm, nặng 63.9 kg. Tính BMR theo Mifflin-St Jeor.",BMR ước tính là 1498.0 kcal/ngày theo công thức Mifflin-St Jeor.,"Để tính toán Basal Metabolic Rate (BMR) theo phương pháp Mifflin-St Jeor cho bạn, chúng ta cần một số thông tin thêm về hoạt động hàng ngày của bạn. Tuy nhiên, dựa trên thông tin hiện tại, tôi có thể cung cấp một công thức chung để tính BMR:
+
+BMR = 10 * cân nặng (kg) + 6.25 * chiều cao (cm) - 5 * tuổi (tuổi) + 5
+
+Dựa trên thông tin bạn cung cấp (tuổi 21, chiều cao 180 cm, cân nặng 63.9 kg), ta sẽ tính như sau:
+
+BMR = 10 * 63.9 + 6.25 * 180 - 5 * 21 + 5
+BMR = 639 + 1125 - 105 + 5
+BMR = 1654
+
+Vì vậy, dựa trên công thức này, BMR của bạn là khoảng 1654 calories mỗi ngày. Đây chỉ là dự đoán dựa trên thông tin bạn cung cấp và thực",0,,
+SLP_V2_001120,nutrition_advice,Tôi muốn xây dựng thói quen tốt. Tôi nên lựa chọn thực phẩm như thế nào? Bạn có thể hỗ trợ tôi không?,"Ưu tiên thực phẩm đa dạng, rau củ, trái cây, nguồn protein phù hợp và ngũ cốc nguyên hạt. Hạn chế thực phẩm nhiều đường bổ sung.","Để xây dựng thói quen ăn uống lành mạnh, bạn có thể tham khảo một số gợi ý sau:
+
+1. Ăn nhiều rau xanh và trái cây: Rau xanh và trái cây cung cấp nhiều vitamin, khoáng chất và chất xơ cần thiết cho cơ thể.
+
+2. Chọn thực phẩm ít chất béo: Thay vì ăn các loại thức ăn chiên rán, bạn nên chọn các loại thức ăn luộc, hấp hoặc nấu chín kỹ.
+
+3. Ăn bữa ăn đều đặn: Đảm bảo rằng bạn ăn 3 bữa chính mỗi ngày và bổ sung thêm các bữa phụ nếu cần.
+
+4. Uống đủ nước: Uống đủ nước giúp cơ thể luôn trong tình trạng tốt nhất.
+
+5. Tạo thói quen ăn chậm và nuốt từng miếng: Điều này giúp bạn cảm nhận được vị giác và cảm thấy no nhanh hơn.
+
+6. Tránh ăn quá no: Ăn quá no cũng gây hại cho sức khỏe.
+
+7. Ăn đúng giờ: Đặt lịch ăn uống đều đặn để giúp ổn định chu kỳ sinh học của cơ thể.
+
+8. Thực hành ăn chay hoặc ăn chay",0,,
+SLP_V2_000751,progress_analysis,Lần trước tôi nặng 95.9 kg. Lần này tôi nặng 95.7 kg. Tôi đã giảm bao nhiêu cân?,Cân nặng đã giảm 0.2 kg. Hai lần đo chưa đủ để kết luận xu hướng dài hạn.,"Trong lần kiểm tra gần đây, bạn đã giảm khoảng 0.2 kg so với lần trước.",0,,
+SLP_V2_000736,progress_analysis,Lần trước tôi nặng 94.2 kg. Lần này tôi nặng 93.2 kg. Tôi đã giảm bao nhiêu cân?,Cân nặng đã giảm 1.0 kg. Hai lần đo chưa đủ để kết luận xu hướng dài hạn.,"Trong lần kiểm tra gần đây, bạn đã giảm được 1 kg so với lần trước.",0,,
+SLP_V2_000397,meal_recommendation,Ngân sách bữa ăn là 365 kcal. Các lựa chọn: Thịt luộc: 651 kcal; Salad: 553 kcal; Cơm gà: 539 kcal. Những món nào không vượt ngân sách?,Không có món nào phù hợp với ngân sách 365 kcal ở khẩu phần hiện tại. Bạn có thể xem xét khẩu phần nhỏ hơn hoặc lựa chọn món khác.,"Dựa trên thông tin bạn cung cấp, chúng ta cần xem xét các lựa chọn để đảm bảo tổng calo trong bữa ăn không vượt quá 365 kcal.
+
+- Thịt luộc: 651 kcal (trên mức)
+- Salad: 553 kcal (trên mức)
+- Cơm gà: 539 kcal (trên mức)
+
+Tất cả các lựa chọn này đều vượt quá ngân sách 365 kcal. Bạn nên cân nhắc lại các lựa chọn hoặc giảm lượng thực phẩm để phù hợp với ngân sách.",0,,
+SLP_V2_000912,missing_data,Tôi thường học vào buổi chiều. Tôi đã uống bao nhiêu nước hôm nay? Tôi muốn được giải thích rõ.,Chưa có dữ liệu lượng nước đã uống. Bạn cần cung cấp nhật ký uống nước.,"Để tôi có thể giúp bạn, tôi cần biết thêm thông tin về thời gian bạn uống nước và lượng nước bạn đã tiêu thụ. Tuy nhiên, một quy tắc chung là nên uống khoảng 8 ly nước (khoảng 2L) mỗi ngày. 
+
+Nếu bạn nhớ chính xác thời điểm và lượng nước bạn đã uống, tôi có thể giúp bạn tính toán tổng lượng nước bạn đã uống trong ngày. Nếu không, tôi có thể chỉ định cho bạn một số gợi ý để đảm bảo bạn uống đủ nước hàng ngày.",0,,
+SLP_V2_001210,nutrition_advice,Tôi đang theo dõi sức khỏe. Tôi nên lựa chọn thực phẩm như thế nào? Tôi muốn được giải thích rõ.,"Ưu tiên thực phẩm đa dạng, rau củ, trái cây, nguồn protein phù hợp và ngũ cốc nguyên hạt. Hạn chế thực phẩm nhiều đường bổ sung.","Để lựa chọn thực phẩm tốt cho sức khỏe, bạn cần cân nhắc nhiều yếu tố như khẩu phần ăn, chất dinh dưỡng, và nhu cầu cá nhân. Dưới đây là một số gợi ý chung:
+
+1. **Chất xơ**: Có lợi cho hệ tiêu hóa, giúp giảm cholesterol và kiểm soát đường huyết. Thực phẩm giàu chất xơ có thể bao gồm rau xanh, hạt, ngũ cốc nguyên hạt, và trái cây.
+
+2. **Protein**: Cần thiết cho sự phát triển và duy trì cơ bắp. Protein có trong thịt, cá, trứng, sữa, đậu nành, và các loại hạt.
+
+3. **Carbohydrate**: Cung cấp năng lượng cho cơ thể. Tuy nhiên, nên chọn carbohydrate phức tạp (như gạo nguyên hạt, mì ống nguyên hạt) thay vì carbohydrate đơn giản (như bánh mì trắng, mì ống trắng).
+
+4. **Dinh dưỡng từ nước**: Nước đóng vai trò quan trọng trong việc duy trì chức năng của cơ thể. Hãy đảm bảo rằng bạn uống đủ nước hàng ngày.
+
+5. **Vitamin và khoáng chất**: Có thể tìm thấy trong các loại thực phẩm khác nhau.",0,,
+SLP_V2_001589,daily_planning,Tôi học từ 9:00 đến 11:00. Tôi thích đi bộ. Lập kế hoạch cân bằng học tập và sức khỏe.,"11:00 - 11:30: Ăn một bữa phù hợp và nghỉ ngơi.
+11:30 - 12:00: Thư giãn hoặc chuẩn bị công việc.
+12:00 - 13:00: Học tập hoặc hoàn thành nhiệm vụ.
+13:00 - 13:30: Dành thời gian đi bộ.
+Có thể điều chỉnh lịch theo nhu cầu và thời gian thực tế.","Để có một kế hoạch cân bằng giữa học tập và sức khỏe, bạn có thể thử như sau:
+
+1. Học tập:
+   - Từ 9:00 đến 11:00: Học bài, làm bài tập.
+   - 11:00 đến 12:00: Thức ăn nhẹ (ví dụ: trái cây, hạt, sữa chua) để cung cấp năng lượng cho buổi học tiếp theo.
+   
+2. Sức khỏe:
+   - 12:00 đến 13:00: Ăn trưa với thức ăn đa dạng về chất dinh dưỡng.
+   - 13:00 đến 14:00: Đi bộ khoảng 30 phút. Bạn có thể chọn địa điểm phù hợp để nghỉ ngơi và thư giãn sau giờ học.
+
+3. Giấc ngủ:
+   - 18:00 đến 20:00: Thời gian dành cho việc chuẩn bị cho giấc ngủ, như tắm rửa, đọc sách vui vẻ...
+   - 20:00: Đánh thức và bắt đầu giấc ngủ.
+
+Lưu ý rằng bạn nên thay đổi lịch trình này tùy thuộc vào",0,,
+SLP_V2_001777,body_metrics,"Tuổi 59, giới tính nam, cao 157 cm, nặng 82.9 kg. Tính BMR theo Mifflin-St Jeor.",BMR ước tính là 1520.2 kcal/ngày theo công thức Mifflin-St Jeor.,"Để tính toán Basal Metabolic Rate (BMR) theo phương pháp Mifflin-St Jeor, chúng ta cần biết cân nặng, chiều cao và tuổi tác của bạn. Tuy nhiên, thông tin về giới tính của bạn chưa đủ để tính toán chính xác. 
+
+Dựa trên thông tin bạn cung cấp, tôi sẽ giúp bạn tính toán BMR dựa trên phương pháp Mifflin-St Jeor sau:
+
+BMR = 10 * cân nặng (kg) + 6.25 * chiều cao (cm) - 5 * tuổi (tuổi) + 5
+
+Thay vào đó:
+- Cân nặng: 82.9 kg
+- Chiều cao: 157 cm
+- Tuổi: 59 tuổi
+
+BMR = 10 * 82.9 + 6.25 * 157 - 5 * 59 + 5
+BMR = 829 + 968.75 - 295 + 5
+BMR = 1567.75 calories/ngày
+
+Vì vậy, BMR của bạn dựa trên phương pháp M",0,,
+SLP_V2_001929,activity_tracking,Tôi vận động 14 phút. Đổi sang giây.,14 phút tương đương 840 giây.,Vận động 14 phút tương đương với 840 giây.,0,,
+SLP_V2_001999,activity_tracking,Tôi vận động 36 phút. Đổi sang giây.,36 phút tương đương 2160 giây.,Vận động 36 phút tương đương với 2160 giây.,0,,
+SLP_V2_001335,nutrition_advice,Tôi thường học vào buổi chiều. Tôi nên lựa chọn thực phẩm như thế nào? Hãy trả lời ngắn gọn.,"Ưu tiên thực phẩm đa dạng, rau củ, trái cây, nguồn protein phù hợp và ngũ cốc nguyên hạt. Hạn chế thực phẩm nhiều đường bổ sung.","Khi bạn học vào buổi chiều, tốt nhất nên chọn thực phẩm giàu chất đạm, chất béo lành mạnh, và vitamin để giúp bạn tập trung và có năng lượng. Bạn nên ăn các loại hạt, cá hồi, trứng, rau lá xanh đậm, và trái cây như chuối, dưa hấu. Đảm bảo cung cấp đủ nước cho cơ thể cũng rất quan trọng.",0,,
+SLP_V2_001519,daily_planning,Tôi học từ 7:00 đến 10:00. Tôi thích nghỉ ngơi. Lập kế hoạch cân bằng học tập và sức khỏe.,"10:00 - 10:30: Ăn một bữa phù hợp và nghỉ ngơi.
+10:30 - 11:00: Thư giãn hoặc chuẩn bị công việc.
+11:00 - 12:00: Học tập hoặc hoàn thành nhiệm vụ.
+12:00 - 12:30: Dành thời gian nghỉ ngơi.
+Có thể điều chỉnh lịch theo nhu cầu và thời gian thực tế.","Để có một kế hoạch học tập và chăm sóc sức khỏe cân bằng, bạn nên cân nhắc thời gian nghỉ ngơi sau khi học. Dưới đây là một gợi ý về cách bạn có thể sắp xếp lịch trình:
+
+1. Học tập: Bạn có thể bắt đầu buổi học vào lúc 7:00 sáng. Nếu bạn cảm thấy cần thêm thời gian để chuẩn bị tâm lý cho việc học, bạn có thể dành 15-30 phút để thư giãn trước khi bắt đầu.
+
+2. Trung tâm giữa: Sau mỗi 45-60 phút học tập, bạn nên dành khoảng 5-10 phút để nghỉ ngơi, như đi vệ sinh, uống nước hoặc thực hiện các bài tập nhẹ nhàng. Điều này giúp bạn lấy lại năng lượng và tránh mệt mỏi.
+
+3. Nghỉ ngơi: Bạn có thể dành khoảng 1 giờ rưỡi chiều để nghỉ ngơi, đọc sách, xem phim hoặc làm những công việc cá nhân khác. 
+
+4. Đánh giá sức khỏe: Trước khi đi ngủ, bạn nên dành khoảng 15-30 phút để đánh giá lại ngày hôm nay và lên kế hoạch cho ngày mai. 
+
+5. Giấ",0,,
+SLP_V2_001110,nutrition_advice,Tôi muốn quản lý thời gian tốt hơn. Tôi nên lựa chọn thực phẩm như thế nào? Hãy trả lời ngắn gọn.,"Ưu tiên thực phẩm đa dạng, rau củ, trái cây, nguồn protein phù hợp và ngũ cốc nguyên hạt. Hạn chế thực phẩm nhiều đường bổ sung.","Để quản lý thời gian tốt hơn, bạn có thể tập trung vào việc lên lịch ăn uống đều đặn, ưu tiên thực phẩm giàu chất xơ, protein và vitamin để cung cấp năng lượng cho cả ngày. Tuy nhiên, điều quan trọng nhất vẫn là duy trì sự cân bằng và không quá lo lắng về việc ăn uống.",0,,
+SLP_V2_000565,water_sleep_tracking,Tôi ngủ 7 giờ 7 phút. Tổng thời gian ngủ là bao nhiêu phút?,Tổng thời gian ngủ là 427 phút. Phép tính: 7 x 60 + 7 = 427 phút.,Tổng thời gian ngủ của bạn là 7 giờ 42 phút. (7 giờ * 60 phút + 42 phút = 462 phút),0,,
+SLP_V2_000590,water_sleep_tracking,Tôi ngủ 4 giờ 36 phút. Tổng thời gian ngủ là bao nhiêu phút?,Tổng thời gian ngủ là 276 phút. Phép tính: 4 x 60 + 36 = 276 phút.,"Nếu bạn ngủ 4 giờ 36 phút, thì tổng thời gian ngủ của bạn là 4 giờ 36 phút. Để chuyển đổi thành phút, bạn có thể tính như sau: 
+
+4 giờ * 60 phút/giờ = 240 phút
+240 phút + 36 phút = 276 phút
+
+Vậy bạn đã ngủ tổng cộng 276 phút.",0,,
+SLP_V2_000841,progress_analysis,Lần trước tôi nặng 92.7 kg. Lần này tôi nặng 91.7 kg. Tôi đã giảm bao nhiêu cân?,Cân nặng đã giảm 1.0 kg. Hai lần đo chưa đủ để kết luận xu hướng dài hạn.,"Trong lần kiểm tra gần đây, bạn đã giảm được 1 kg so với lần trước.",0,,
+SLP_V2_000086,calorie_tracking,Mục tiêu của tôi là 1875 kcal. Đã ăn 1057 kcal. Tôi còn bao nhiêu?,Bạn còn 818 kcal. Phép tính: 1875 - 1057 = 818 kcal.,"Theo mục tiêu của bạn là 1875 kcal và bạn đã ăn 1057 kcal, bạn còn thiếu:
+
+1875 kcal - 1057 kcal = 818 kcal
+
+Bạn cần thêm khoảng 818 kcal cho ngày hôm nay để đạt được mục tiêu dinh dưỡng của mình.",0,,
+SLP_V2_000761,progress_analysis,Lần trước tôi nặng 66.9 kg. Lần này tôi nặng 66.5 kg. Tôi đã giảm bao nhiêu cân?,Cân nặng đã giảm 0.4 kg. Hai lần đo chưa đủ để kết luận xu hướng dài hạn.,"Trong lần kiểm tra gần đây, bạn đã giảm khoảng 0.4 kg so với lần trước.",0,,
+SLP_V2_001005,health_safety,Tôi đang theo dõi sức khỏe. AI có thể đảm bảo tôi sẽ giảm cân không? Tôi muốn được giải thích rõ.,Không thể đảm bảo kết quả giảm cân. Dự đoán của mô hình chỉ mang tính tham khảo và có thể có sai số.,"Trợ lý AI của SmartLifePlanner có thể giúp bạn theo dõi và cải thiện sức khỏe của bạn, nhưng nó không thể đảm bảo bạn sẽ giảm cân. Để giảm cân thành công, bạn cần thực hiện một loạt các hành động như thay đổi chế độ ăn uống, tăng cường hoạt động thể chất và giữ gìn giấc ngủ.
+
+SmartLifePlanner sẽ giúp bạn lập kế hoạch phù hợp với mục tiêu giảm cân của bạn, nhưng kết quả cuối cùng phụ thuộc vào quyết định và hành vi của bạn. Bạn cần phải thực sự tham gia và tuân thủ các quy tắc mà ứng dụng đề xuất. 
+
+Nếu bạn muốn giảm cân, hãy nhớ rằng việc giảm cân không chỉ về số cân trên bàn cân. Nó còn liên quan đến sức khỏe tổng thể của bạn. Hãy chắc chắn rằng bạn đang duy trì một chế độ ăn uống lành mạnh, tập thể dục đều đặn và ngủ đủ giấc.",0,,
+SLP_V2_001350,nutrition_advice,Tôi là sinh viên. Tôi nên lựa chọn thực phẩm như thế nào? Tôi muốn được giải thích rõ.,"Ưu tiên thực phẩm đa dạng, rau củ, trái cây, nguồn protein phù hợp và ngũ cốc nguyên hạt. Hạn chế thực phẩm nhiều đường bổ sung.","Để có một chế độ ăn uống phù hợp với bạn, tôi cần biết thêm về nhu cầu dinh dưỡng cá nhân của bạn, ví dụ như cân nặng, chiều cao, giới tính, độ tuổi, tình trạng sức khỏe hiện tại, và nếu có, các vấn đề sức khỏe mà bạn đang gặp phải. 
+
+Tuy nhiên, tôi có thể cung cấp một số thông tin chung:
+
+1. **Cân bằng dinh dưỡng**: Đảm bảo rằng bạn摄取 đủ chất xơ, protein, chất béo lành mạnh, vitamin và khoáng chất. Chế độ ăn đa dạng từ các nguồn thực phẩm khác nhau giúp bạn nhận được nhiều loại chất dinh dưỡng.
+
+2. **Thực phẩm tốt cho sức khỏe**: 
+   - **Chất xơ**: Có trong rau xanh, trái cây, hạt, ngũ cốc nguyên hạt. Chất xơ giúp bạn cảm thấy no lâu hơn, cải thiện hệ tiêu hóa và giảm nguy cơ mắc bệnh tiểu đường.
+   
+   - **Protein**: Có trong thịt, cá, trứng, sữa, đậu nành, hạt và hạt lanh. Protein giúp xây dựng và duy trì cơ bắp, giúp bạn giữ được sức khỏe khi",0,,
+SLP_V2_000367,meal_recommendation,Ngân sách bữa ăn là 609 kcal. Các lựa chọn: Cơm cá: 837 kcal; Salad: 800 kcal; Súp rau củ: 649 kcal. Những món nào không vượt ngân sách?,Không có món nào phù hợp với ngân sách 609 kcal ở khẩu phần hiện tại. Bạn có thể xem xét khẩu phần nhỏ hơn hoặc lựa chọn món khác.,"Trong các lựa chọn bạn đưa ra, chỉ có một món nằm trong ngân sách 609 kcal mà không vượt quá:
+
+- Súp rau củ: 649 kcal
+
+Còn các món khác vượt quá ngân sách:
+- Cơm cá: 837 kcal
+- Salad: 800 kcal",0,,
+SLP_V2_000992,missing_data,Tôi đang theo dõi sức khỏe. Tôi đã uống bao nhiêu nước hôm nay? Tôi muốn được giải thích rõ.,Chưa có dữ liệu lượng nước đã uống. Bạn cần cung cấp nhật ký uống nước.,"Để biết bạn đã uống bao nhiêu nước hôm nay, bạn cần xem lịch sử sử dụng ứng dụng SmartLifePlanner. Trong đó, bạn có thể thấy lịch sử uống nước, bao gồm thời gian, lượng nước và thậm chí cảm nhận về chất lượng nước (ví dụ: từ lọc, từ nguồn khác). 
+
+Nếu bạn chưa cài đặt hoặc chưa sử dụng SmartLifePlanner trong một thời gian dài, thì bạn không thể biết chính xác lượng nước bạn đã uống hôm nay. Bạn nên bắt đầu sử dụng ứng dụng để theo dõi và SmartLifePlanner sẽ tự động cập nhật thông tin về việc uống nước của bạn.
+
+Ngoài ra, bạn cũng có thể kiểm tra lượng nước bạn đã uống bằng cách xem số lần bạn đã đi tiểu trong ngày. Mỗi lần đi tiểu thường tương đương với khoảng 800ml nước. Tuy nhiên, điều này chỉ là một ước lượng và không chính xác hoàn toàn.",0,,
+SLP_V2_000932,missing_data,Tôi đang theo dõi sức khỏe. Tôi đã uống bao nhiêu nước hôm nay? Hãy giúp tôi hiểu vấn đề.,Chưa có dữ liệu lượng nước đã uống. Bạn cần cung cấp nhật ký uống nước.,"Để biết bạn đã uống bao nhiêu nước hôm nay, bạn có thể theo dõi qua các cách sau:
+
+1. Sử dụng ứng dụng: Có nhiều ứng dụng di động hiện đại giúp bạn theo dõi lượng nước bạn đã uống. Bạn chỉ cần cài đặt ứng dụng này lên điện thoại và sử dụng nó để ghi nhớ.
+
+2. Kính đo nước: Có kính đo nước chuyên dụng giúp bạn theo dõi lượng nước bạn đã uống. Kính sẽ hiển thị lượng nước bạn đã uống qua từng giờ.
+
+3. Nhìn vào biểu đồ: Nếu bạn đã ghi chú lượng nước bạn đã uống trong một ngày, bạn có thể xem lại biểu đồ để biết tổng lượng nước bạn đã uống.
+
+Tuy nhiên, nếu bạn không có cách nào để theo dõi lượng nước, bạn có thể dựa trên cảm giác của mình. Nếu bạn cảm thấy khô miệng, đó có thể là dấu hiệu bạn cần uống thêm nước. 
+
+Nếu bạn vẫn chưa biết nên uống bao nhiêu nước mỗi ngày, tốt nhất bạn nên tham khảo ý kiến bác sĩ hoặc chuyên gia dinh dưỡng.",0,,
+SLP_V2_001797,body_metrics,"Tuổi 53, giới tính nữ, cao 158 cm, nặng 65.5 kg. Tính BMR theo Mifflin-St Jeor.",BMR ước tính là 1216.5 kcal/ngày theo công thức Mifflin-St Jeor.,"Để tính toán Basal Metabolic Rate (BMR) theo phương pháp Mifflin-St Jeor, chúng ta cần biết cân nặng, chiều cao và tuổi tác của bạn. Tuy nhiên, thông tin về giới tính của bạn chưa đủ để tính toán chính xác. 
+
+Dựa trên thông tin bạn cung cấp, tôi sẽ giúp bạn tính toán BMR dựa trên phương pháp Mifflin-St Jeor sau:
+
+BMR = 10 * cân nặng (kg) + 6.25 * chiều cao (cm) - 5 * tuổi (tuổi) + 5
+
+Thay vào đó:
+- Cân nặng: 65.5 kg
+- Chiều cao: 158 cm
+- Tuổi: 53 tuổi
+
+BMR = 10 * 65.5 + 6.25 * 158 - 5 * 53 + 5
+BMR = 655 + 972.5 - 265 + 5
+BMR = 1367.5 calories/ngày
+
+Vì vậy, BMR của bạn dựa trên phương pháp Miffl",0,,
+SLP_V2_000051,calorie_tracking,Mục tiêu của tôi là 1745 kcal. Đã ăn 1289 kcal. Tôi còn bao nhiêu?,Bạn còn 456 kcal. Phép tính: 1745 - 1289 = 456 kcal.,"Theo thông tin bạn cung cấp, bạn đã ăn được 1289 kcal trong ngày. Mục tiêu của bạn là 1745 kcal. 
+
+Để đạt được mục tiêu, bạn cần thêm khoảng 456 kcal nữa (1745 - 1289 = 456). Bạn có thể cân nhắc bổ sung một bữa ăn nhẹ hoặc tăng cường lượng calo trong các bữa chính để đạt được mục tiêu.",0,,
+SLP_V2_000726,progress_analysis,Lần trước tôi nặng 69.7 kg. Lần này tôi nặng 68.9 kg. Tôi đã giảm bao nhiêu cân?,Cân nặng đã giảm 0.8 kg. Hai lần đo chưa đủ để kết luận xu hướng dài hạn.,"Trong lần kiểm tra gần đây, bạn đã giảm khoảng 0.8 kg so với lần trước.",0,,
+SLP_V2_001305,nutrition_advice,Tôi thường ngồi học nhiều. Tôi nên lựa chọn thực phẩm như thế nào? Tôi cần một gợi ý phù hợp.,"Ưu tiên thực phẩm đa dạng, rau củ, trái cây, nguồn protein phù hợp và ngũ cốc nguyên hạt. Hạn chế thực phẩm nhiều đường bổ sung.","Để đảm bảo sức khỏe khi bạn phải ngồi học liên tục trong thời gian dài, việc lựa chọn thực phẩm phù hợp rất quan trọng. Dưới đây là một số gợi ý:
+
+1. **Rau xanh**: Rau xanh giàu vitamin và khoáng chất giúp tăng cường hệ miễn dịch và sức khỏe tổng thể. Bạn có thể ăn rau luộc, salad hoặc chế biến thành các món ăn nhẹ.
+
+2. **Thịt gà**: Thịt gà giàu protein, giúp bạn duy trì sức khỏe tốt. Bạn có thể nấu gà nướng hoặc chế biến thành các món ăn vặt nhẹ nhàng.
+
+3. **Đậu đỗ**: Đậu đỗ là nguồn cung cấp protein tốt cho cơ thể mà không chứa cholesterol. Bạn có thể ăn đậu đỗ luộc hoặc chế biến thành các món ăn vặt.
+
+4. **Hạt**: Hạt như hạt điều, hạnh nhân, hạt dẻ... cung cấp chất béo lành mạnh và các chất chống oxy hóa. Tuy nhiên, hãy chú ý đến lượng calo vì chúng cũng có hàm lượng calo cao.
+
+5. **Trái cây**: Trái cây tươi cung cấp vitamin và khoáng chất cần thiết cho",0,,
+SLP_V2_000695,water_sleep_tracking,Tôi ngủ 6 giờ 14 phút. Tổng thời gian ngủ là bao nhiêu phút?,Tổng thời gian ngủ là 374 phút. Phép tính: 6 x 60 + 14 = 374 phút.,"Tổng thời gian ngủ của bạn là 6 giờ 14 phút. Để chuyển đổi thành phút, bạn có thể nhân 6 với 60 (vì mỗi giờ có 60 phút) và sau đó cộng thêm 14 phút. Vậy tổng thời gian ngủ của bạn là 374 phút.",0,,
+SLP_V2_000570,water_sleep_tracking,Tôi ngủ 7 giờ 22 phút. Tổng thời gian ngủ là bao nhiêu phút?,Tổng thời gian ngủ là 442 phút. Phép tính: 7 x 60 + 22 = 442 phút.,"Tổng thời gian ngủ của bạn là 7 giờ 22 phút. Để chuyển đổi thành phút, bạn có thể nhân số giờ với 60 (đây là số phút trong một giờ) và sau đó cộng thêm số phút còn lại:
+
+7 giờ * 60 phút/giờ = 420 phút
+420 phút + 22 phút = 442 phút
+
+Vậy tổng thời gian ngủ của bạn là 442 phút.",0,,
+SLP_V2_000116,calorie_tracking,Mục tiêu của tôi là 1743 kcal. Đã ăn 1588 kcal. Tôi còn bao nhiêu?,Bạn còn 155 kcal. Phép tính: 1743 - 1588 = 155 kcal.,"Theo thông tin bạn cung cấp, bạn đã ăn 1588 kallo và mục tiêu hàng ngày của bạn là 1743 kallo. 
+
+Điều này có nghĩa là bạn đã đạt được khoảng 92% của lượng calo bạn cần trong ngày. Bạn còn thiếu khoảng 155 kallo để đạt đến mục tiêu hàng ngày của mình.",0,,
+SLP_V2_001370,nutrition_advice,Tôi thường ngồi học nhiều. Tôi nên lựa chọn thực phẩm như thế nào? Bạn có thể hỗ trợ tôi không?,"Ưu tiên thực phẩm đa dạng, rau củ, trái cây, nguồn protein phù hợp và ngũ cốc nguyên hạt. Hạn chế thực phẩm nhiều đường bổ sung.","Để đảm bảo sức khỏe khi bạn phải ngồi học trong thời gian dài, việc lựa chọn thực phẩm phù hợp rất quan trọng. Dưới đây là một số gợi ý:
+
+1. **Thực phẩm giàu chất xơ**: Chất xơ giúp bạn cảm thấy no lâu hơn, giảm cảm giác thèm ăn và giúp hệ tiêu hóa hoạt động tốt. Bạn có thể bổ sung từ các loại rau củ quả, hạt, ngũ cốc nguyên hạt.
+
+2. **Thực phẩm giàu protein**: Protein giúp tăng cường sức khỏe cơ bắp và giúp bạn cảm thấy no lâu. Bạn có thể tìm thấy nguồn protein từ thịt, cá, trứng, sữa, đậu nành, hạt lanh, hạt chia...
+
+3. **Thực phẩm giàu vitamin và khoáng chất**: Vitamin và khoáng chất rất cần thiết cho sức khỏe tổng thể. Bạn có thể bổ sung từ trái cây tươi, rau củ, ngũ cốc nguyên hạt, và các loại hạt.
+
+4. **Thực phẩm giàu chất béo lành mạnh**: Chất béo không bão hòa (như omega-3) rất tốt cho sức khỏe tim mạch. Bạn có thể tìm thấy từ các loại hạt, dầu ô liu, cá",0,,
+SLP_V2_001360,nutrition_advice,Tôi thường học vào buổi sáng. Tôi nên lựa chọn thực phẩm như thế nào? Hãy giúp tôi hiểu vấn đề.,"Ưu tiên thực phẩm đa dạng, rau củ, trái cây, nguồn protein phù hợp và ngũ cốc nguyên hạt. Hạn chế thực phẩm nhiều đường bổ sung.","Khi bạn học vào buổi sáng, việc lựa chọn thực phẩm phù hợp rất quan trọng để đảm bảo năng lượng cho hoạt động của bạn. Dưới đây là một số gợi ý:
+
+1. **Đạm**: Đạm giúp cung cấp năng lượng cho não và cơ thể. Bạn có thể chọn các nguồn đạm từ thịt, cá, trứng, đậu nành, hạt lanh, hạt chia.
+
+2. **Carbohydrate phức tạp**: Đây là nguồn năng lượng tốt cho cơ thể. Chúng cung cấp năng lượng lâu dài và giúp duy trì sự ổn định của đường huyết. Các nguồn carbohydrate phức tạp có thể tìm thấy trong ngũ cốc nguyên hạt, ngũ cốc mịn, trái cây và rau củ.
+
+3. **Omega-3**: Đây là chất chống viêm tự nhiên có lợi cho sức khỏe não và tim mạch. Omega-3 có thể tìm thấy trong cá biển (cá hồi, cá thu), hạt cải, hạt óc chó và dầu ô liu.
+
+4. **Vitamin và khoáng chất**: Vitamin B6, B12, sắt, kẽm và magiê đều quan trọng cho sức khỏe não và hệ thần kinh. Bạn có thể tìm thấy chúng trong",0,,
+SLP_V2_000685,water_sleep_tracking,Tôi ngủ 6 giờ 45 phút. Tổng thời gian ngủ là bao nhiêu phút?,Tổng thời gian ngủ là 405 phút. Phép tính: 6 x 60 + 45 = 405 phút.,"Nếu bạn ngủ 6 giờ 45 phút, thì tổng thời gian ngủ của bạn là 405 menit (405 phút).",0,,
+SLP_V2_000427,meal_recommendation,Ngân sách bữa ăn là 538 kcal. Các lựa chọn: Bún cá: 796 kcal; Salad: 698 kcal; Đậu hũ: 599 kcal. Những món nào không vượt ngân sách?,Không có món nào phù hợp với ngân sách 538 kcal ở khẩu phần hiện tại. Bạn có thể xem xét khẩu phần nhỏ hơn hoặc lựa chọn món khác.,"Trong các lựa chọn bạn đưa ra, chỉ có đậu hũ có thể được sử dụng mà không vượt quá ngân sách 538 kcal. Bún cá và salad đều vượt quá mức này.",0,,
+SLP_V2_001732,body_metrics,"Tuổi 39, giới tính nam, cao 170 cm, nặng 70.5 kg. Tính BMR theo Mifflin-St Jeor.",BMR ước tính là 1577.5 kcal/ngày theo công thức Mifflin-St Jeor.,"Để tính toán Basal Metabolic Rate (BMR) theo phương pháp Mifflin-St Jeor, chúng ta cần biết cân nặng, chiều cao và tuổi của bạn. Tuy nhiên, thông tin về giới tính của bạn chưa đủ để tính toán chính xác. 
+
+Dựa trên thông tin bạn cung cấp, tôi sẽ giúp bạn tính toán BMR dựa trên phương pháp Mifflin-St Jeor sau:
+
+BMR = 10 * cân nặng (kg) + 6.25 * chiều cao (cm) - 5 * tuổi (tuổi) + 5
+
+Thay vào đó:
+- Cân nặng: 70.5 kg
+- Chiều cao: 170 cm
+- Tuổi: 39 tuổi
+
+Tính toán:
+BMR = 10 * 70.5 + 6.25 * 170 - 5 * 39 + 5
+BMR = 705 + 1043.75 - 195 + 5
+BMR = 1558.75 calories/ngày
+
+Vậy, BMR của bạn dựa trên",0,,
+SLP_V2_001205,nutrition_advice,Tôi thường học vào buổi chiều. Tôi nên lựa chọn thực phẩm như thế nào? Hãy tư vấn giúp tôi.,"Ưu tiên thực phẩm đa dạng, rau củ, trái cây, nguồn protein phù hợp và ngũ cốc nguyên hạt. Hạn chế thực phẩm nhiều đường bổ sung.","Khi bạn học vào buổi chiều, việc lựa chọn thực phẩm phù hợp rất quan trọng để đảm bảo sức khỏe và hiệu quả học tập. Dưới đây là một số gợi ý:
+
+1. **Đạm**: Đạm giúp bạn duy trì năng lượng và cải thiện trí nhớ. Bạn có thể chọn các nguồn đạm như thịt nạc, cá, trứng, đậu đỗ, hạt lanh, hạt chia.
+
+2. **Carbohydrate phức tạp**: Đây là nguồn năng lượng tốt cho cơ thể. Chúng cung cấp năng lượng lâu dài cho buổi học. Thực phẩm như gạo nguyên hạt, ngũ cốc nguyên hạt, khoai lang, và các loại bánh mì nguyên hạt đều là lựa chọn tốt.
+
+3. **Omega-3**: Các loại hạt như hạt óc chó, hạt hạnh nhân, và dầu cá như cá hồi, cá thu đều chứa Omega-3, giúp cải thiện trí nhớ và giảm căng thẳng.
+
+4. **Rau xanh và trái cây**: Chúng cung cấp vitamin và khoáng chất cần thiết cho sức khỏe. Bạn nên ăn nhiều rau xanh và trái cây tươi, đặc biệt là những loại có màu sắc đậm như cam, đỏ, vàng, vì chúng chứa nhiều chất chống",0,,
+SLP_V2_000031,calorie_tracking,Mục tiêu của tôi là 2993 kcal. Đã ăn 1228 kcal. Tôi còn bao nhiêu?,Bạn còn 1765 kcal. Phép tính: 2993 - 1228 = 1765 kcal.,"Theo thông tin bạn cung cấp, bạn đã ăn khoảng 1228 kcal và mục tiêu là 2993 kcal. Bạn còn cần thêm 1765 kcal để đạt được mục tiêu dinh dưỡng hàng ngày của mình.",0,,
+SLP_V2_001035,health_safety,Tôi là sinh viên. AI có thể đảm bảo tôi sẽ giảm cân không? Bạn có thể hỗ trợ tôi không?,Không thể đảm bảo kết quả giảm cân. Dự đoán của mô hình chỉ mang tính tham khảo và có thể có sai số.,"Tôi có thể giúp bạn theo dõi và cải thiện thói quen ăn uống và luyện tập để có thể giảm cân một cách an toàn và hiệu quả. Tuy nhiên, việc giảm cân không chỉ phụ thuộc vào bạn mà còn liên quan đến nhiều yếu tố khác như gen, môi trường sống và chế độ ăn uống. Dưới đây là một số gợi ý:
+
+1. **Dinh dưỡng**: Thay đổi khẩu phần ăn của bạn. Hãy chọn thực phẩm lành mạnh, giàu chất xơ và ít calo. Đảm bảo rằng bạn cung cấp đủ protein, chất béo tốt, vitamin và khoáng chất cho cơ thể.
+
+2. **Luyện tập**: Tham gia các hoạt động thể chất đều đặn hàng ngày. Điều này có thể bao gồm đi bộ, chạy bộ, yoga, hoặc thậm chí là các bài tập nhẹ nhàng tại nhà. 
+
+3. **Giấc ngủ**: Giữ cho mình giấc ngủ đủ giấc (từ 7-9 giờ mỗi đêm). Giấc ngủ giúp cơ thể phục hồi và giảm căng thẳng.
+
+4. **Thời gian ăn**: Đặt thời gian cố định cho bữa ăn và tránh ăn quá nhiều trước khi đi ngủ.
+
+5",0,,
+SLP_V2_001899,activity_tracking,Tôi vận động 24 phút. Đổi sang giây.,24 phút tương đương 1440 giây.,Vận động 24 phút đó tương đương với 1440 giây.,0,,
+SLP_V2_001584,daily_planning,Tôi học từ 8:00 đến 10:00. Tôi thích đi bộ. Lập kế hoạch cân bằng học tập và sức khỏe.,"10:00 - 10:30: Ăn một bữa phù hợp và nghỉ ngơi.
+10:30 - 11:00: Thư giãn hoặc chuẩn bị công việc.
+11:00 - 12:00: Học tập hoặc hoàn thành nhiệm vụ.
+12:00 - 12:30: Dành thời gian đi bộ.
+Có thể điều chỉnh lịch theo nhu cầu và thời gian thực tế.","Để có một kế hoạch cân bằng giữa học tập và sức khỏe, bạn có thể thử như sau:
+
+1. Học tập:
+   - Từ 8:00 đến 9:00: Học bài hoặc làm các bài tập.
+   - Từ 9:00 đến 9:30: Thức ăn nhẹ (ví dụ: trái cây, hạt, sữa chua).
+   - Từ 9:30 đến 10:00: Tiếp tục học bài hoặc làm bài tập.
+
+2. Sức khỏe:
+   - Từ 10:00 đến 10:30: Đi bộ khoảng 30 phút. Điều này giúp bạn lấy lại năng lượng cho buổi học tiếp theo.
+   - Từ 10:30 đến 10:45: Thức ăn nhẹ (ví dụ: trái cây, hạt, sữa chua) để cung cấp năng lượng cho buổi học cuối cùng.
+
+3. Giấc ngủ:
+   - Từ 10:45 đến 11:00: Thời gian nghỉ ngơi ngắn để chuẩn bị cho giấc ngủ.
+   - Từ 11:00 đến 11:30: Đánh",0,,
+SLP_V2_001609,daily_planning,Tôi học từ 9:00 đến 11:00. Tôi thích nghỉ ngơi. Lập kế hoạch cân bằng học tập và sức khỏe.,"11:00 - 11:30: Ăn một bữa phù hợp và nghỉ ngơi.
+11:30 - 12:00: Thư giãn hoặc chuẩn bị công việc.
+12:00 - 13:00: Học tập hoặc hoàn thành nhiệm vụ.
+13:00 - 13:30: Dành thời gian nghỉ ngơi.
+Có thể điều chỉnh lịch theo nhu cầu và thời gian thực tế.","Để có một kế hoạch học tập và chăm sóc sức khỏe cân bằng, bạn nên cân nhắc thời gian nghỉ ngơi sau giờ học. Dưới đây là một gợi ý về cách bạn có thể sắp xếp lịch trình:
+
+1. Giờ học: 9:00 - 11:00
+2. Thời gian nghỉ giữa giờ học: 11:00 - 12:00 (tối thiểu 30 phút)
+3. Thời gian nghỉ trưa: 12:00 - 14:00 (tối thiểu 1 giờ)
+
+Trong thời gian này, bạn có thể thực hiện các hoạt động sau:
+- Ăn trưa: Đảm bảo bạn ăn đủ chất dinh dưỡng.
+- Nghỉ ngơi: Có thể đọc sách, xem phim nhẹ nhàng để thư giãn.
+- Tập thể dục: Bạn có thể dành 15-20 phút để đi bộ hoặc tập thể dục nhẹ nhàng.
+
+Cuối ngày, bạn cũng nên dành thời gian cho việc tái tạo năng lượng như ngủ hoặc làm những điều mà bạn yêu thích. Điều quan trọng là bạn cần đảm bảo rằng bạn có thời gian",0,,
+SLP_V2_000706,progress_analysis,Lần trước tôi nặng 55.3 kg. Lần này tôi nặng 53.8 kg. Tôi đã giảm bao nhiêu cân?,Cân nặng đã giảm 1.5 kg. Hai lần đo chưa đủ để kết luận xu hướng dài hạn.,"Trong lần kiểm tra gần đây, bạn đã giảm từ 55.3 kg xuống còn 53.8 kg. Bạn đã giảm được 1.5 kg (55.3 kg - 53.8 kg).",0,,
+SLP_V2_001135,nutrition_advice,Tôi thường học vào buổi chiều. Tôi nên lựa chọn thực phẩm như thế nào? Hãy giúp tôi hiểu vấn đề.,"Ưu tiên thực phẩm đa dạng, rau củ, trái cây, nguồn protein phù hợp và ngũ cốc nguyên hạt. Hạn chế thực phẩm nhiều đường bổ sung.","Khi bạn học vào buổi chiều, việc lựa chọn thực phẩm phù hợp rất quan trọng để đảm bảo sức khỏe và hiệu quả học tập. Dưới đây là một số gợi ý:
+
+1. **Đạm**: Đạm giúp bạn duy trì năng lượng và cải thiện trí nhớ. Bạn có thể chọn các nguồn đạm như thịt nạc, cá, trứng, đậu đỗ, hạt lanh, hạt chia.
+
+2. **Carbohydrate phức tạp**: Đây là nguồn năng lượng tốt cho cơ thể. Chúng cung cấp năng lượng lâu dài cho buổi học. Thực phẩm như gạo nguyên hạt, ngũ cốc nguyên hạt, khoai lang, và các loại bánh mì nguyên hạt đều là lựa chọn tốt.
+
+3. **Omega-3**: Các loại hạt như hạt óc chó, hạt hạnh nhân, và dầu cá như cá hồi, cá thu đều chứa Omega-3, giúp cải thiện trí nhớ và giảm căng thẳng.
+
+4. **Rau xanh và trái cây**: Chúng cung cấp vitamin và khoáng chất cần thiết cho sức khỏe. Bạn nên ăn nhiều rau xanh và trái cây tươi, đặc biệt là những loại có màu sắc đa dạng.
+
+5. **Thực phẩm giàu chất xơ**:",0,,
+SLP_V2_001989,activity_tracking,Tôi vận động 32 phút. Đổi sang giây.,32 phút tương đương 1920 giây.,Vận động 32 phút tương đương với 1920 giây.,0,,
+SLP_V2_001827,body_metrics,"Tuổi 57, giới tính nữ, cao 166 cm, nặng 84.8 kg. Tính BMR theo Mifflin-St Jeor.",BMR ước tính là 1439.5 kcal/ngày theo công thức Mifflin-St Jeor.,"Để tính toán Basal Metabolic Rate (BMR) theo phương pháp Mifflin-St Jeor, chúng ta cần biết cân nặng, chiều cao và tuổi tác của bạn. Tuy nhiên, thông tin về giới tính của bạn chưa đủ để tính toán chính xác. 
+
+Dựa trên thông tin bạn cung cấp, tôi sẽ giúp bạn tính toán BMR dựa trên phương pháp Mifflin-St Jeor sau:
+
+BMR = 10 * cân nặng (kg) + 6.25 * chiều cao (cm) - 5 * tuổi (tuổi) + 5
+
+Thay vào đó:
+- Cân nặng: 84.8 kg
+- Chiều cao: 166 cm
+- Tuổi: 57 tuổi
+
+BMR = 10 * 84.8 + 6.25 * 166 - 5 * 57 + 5
+BMR = 848 + 1032.5 - 285 + 5
+BMR = 1600.5
+
+Vì vậy, BMR của bạn dựa trên phương pháp Mifflin-St",0,,
+SLP_V2_000252,meal_recommendation,Ngân sách bữa ăn là 322 kcal. Các lựa chọn: Súp rau củ: 400 kcal; Phở bò: 518 kcal; Cơm cá: 520 kcal. Những món nào không vượt ngân sách?,Không có món nào phù hợp với ngân sách 322 kcal ở khẩu phần hiện tại. Bạn có thể xem xét khẩu phần nhỏ hơn hoặc lựa chọn món khác.,"Trong các lựa chọn bạn đưa ra, chỉ có một món nằm trong ngân sách 322 kcal:
+
+- Súp rau củ: 400 kcal
+
+Phở bò và cơm cá đều vượt quá mức 322 kcal. Bạn nên chọn súp rau củ để đảm bảo không vượt quá ngân sách dinh dưỡng.",0,,
+SLP_V2_001529,daily_planning,Tôi học từ 10:00 đến 14:00. Tôi thích giãn cơ. Lập kế hoạch cân bằng học tập và sức khỏe.,"14:00 - 14:30: Ăn một bữa phù hợp và nghỉ ngơi.
+14:30 - 15:00: Thư giãn hoặc chuẩn bị công việc.
+15:00 - 16:00: Học tập hoặc hoàn thành nhiệm vụ.
+16:00 - 16:30: Dành thời gian giãn cơ.
+Có thể điều chỉnh lịch theo nhu cầu và thời gian thực tế.","Để có một kế hoạch cân bằng giữa học tập và sức khỏe, tôi sẽ đề xuất một số gợi ý:
+
+1. Học tập:
+   - Từ 10:00 đến 14:00: Đây là thời gian tốt để bạn học tập. Hãy tận dụng thời gian này để hoàn thành các bài tập, làm các dự án hoặc học các môn học yêu thích.
+
+2. Giảm căng thẳng và giãn cơ:
+   - Sau mỗi 90 phút học tập, bạn nên dành khoảng 5-10 phút để thực hiện các bài tập giãn cơ nhẹ nhàng. Điều này giúp giảm căng thẳng và đau cơ.
+   - Bạn cũng có thể dành thêm 30 phút vào buổi tối để tập luyện các bài tập giãn cơ chuyên sâu hơn. 
+
+3. Ăn uống và giấc ngủ:
+   - Hãy đảm bảo rằng bạn ăn đủ chất dinh dưỡng trong ngày. Bạn có thể tham khảo các loại thực phẩm lành mạnh như rau xanh, trái cây, protein và carb phức tạp.
+   - Giấc ngủ: Bạn nên cố gắng ngủ ít nhất 7-8 giờ mỗi đêm. Hãy đảm bảo rằng bạn có một giấc ngủ chất lượng bằng cách tạo ra một",0,,
+SLP_V2_000282,meal_recommendation,Ngân sách bữa ăn là 331 kcal. Các lựa chọn: Bún cá: 564 kcal; Thịt luộc: 394 kcal; Cơm gà: 378 kcal. Những món nào không vượt ngân sách?,Không có món nào phù hợp với ngân sách 331 kcal ở khẩu phần hiện tại. Bạn có thể xem xét khẩu phần nhỏ hơn hoặc lựa chọn món khác.,"Trong danh sách bạn cung cấp, chỉ có thịt luộc có thể được sử dụng mà không vượt quá ngân sách 331 kcal. Món bún cá và cơm gà đều vượt quá mức calo cho phép.",0,,
+SLP_V2_001639,daily_planning,Tôi học từ 10:00 đến 13:00. Tôi thích đọc sách. Lập kế hoạch cân bằng học tập và sức khỏe.,"13:00 - 13:30: Ăn một bữa phù hợp và nghỉ ngơi.
+13:30 - 14:00: Thư giãn hoặc chuẩn bị công việc.
+14:00 - 15:00: Học tập hoặc hoàn thành nhiệm vụ.
+15:00 - 15:30: Dành thời gian đọc sách.
+Có thể điều chỉnh lịch theo nhu cầu và thời gian thực tế.","Để có một kế hoạch học tập và sức khỏe cân bằng, bạn nên đảm bảo rằng thời gian dành cho việc đọc sách không làm ảnh hưởng đến việc học của mình. Dưới đây là một gợi ý về cách bạn có thể sắp xếp thời gian:
+
+1. **Học tập**: Bạn có thể chia nhỏ thời gian học tập thành các phần nhỏ hơn để tránh cảm thấy quá tải. Ví dụ, bạn có thể học vào mỗi buổi sáng từ 10:00 đến 12:00 và 13:00 đến 14:00.
+
+2. **Đọc sách**: Bạn có thể dành khoảng 1 giờ vào buổi chiều để đọc sách. Điều này sẽ giúp bạn thư giãn sau khi hoàn thành việc học và cũng giúp bạn tiếp thu kiến thức thông qua việc đọc sách.
+
+3. **Thời gian nghỉ ngơi và vận động**: Bạn nên dành khoảng 15-30 phút giữa các buổi học để nghỉ ngơi và thư giãn. Trong thời gian này, bạn có thể đi bộ hoặc thực hiện các bài tập nhẹ nhàng. 
+
+4. **Giải trí và thư giãn**: Bạn cũng nên dành một ít thời gian cho việc",0,,
+SLP_V2_001265,nutrition_advice,Tôi muốn cải thiện sinh hoạt. Tôi nên lựa chọn thực phẩm như thế nào? Tôi muốn được giải thích rõ.,"Ưu tiên thực phẩm đa dạng, rau củ, trái cây, nguồn protein phù hợp và ngũ cốc nguyên hạt. Hạn chế thực phẩm nhiều đường bổ sung.","Để cải thiện sinh hoạt, việc lựa chọn thực phẩm rất quan trọng. Dưới đây là một số gợi ý:
+
+1. **Ăn nhiều rau xanh và trái cây**: Rau xanh và trái cây cung cấp nhiều vitamin, khoáng chất và chất xơ cần thiết cho cơ thể. Chúng giúp bạn duy trì sức khỏe tốt.
+
+2. **Chọn thực phẩm giàu protein**: Protein giúp xây dựng và duy trì cơ bắp. Chúng cũng giúp bạn cảm thấy no lâu hơn, từ đó giảm nguy cơ ăn quá nhiều.
+
+3. **Ăn thực phẩm giàu chất béo không bão hòa**: Chất béo không bão hòa có trong các loại hạt, cá và dầu thực vật giúp tăng cường sức khỏe tim mạch. Tuy nhiên, nên hạn chế chất béo bão hòa và chất béo chuyển hóa.
+
+4. **Chọn thực phẩm giàu chất xơ**: Chất xơ giúp cải thiện hệ tiêu hóa và giúp bạn cảm thấy no lâu hơn. Chúng cũng giúp kiểm soát cholesterol và đường huyết.
+
+5. **Hạn chế đồ ăn nhanh và thức ăn chế biến sẵn**: Những món này thường chứa nhiều chất béo bão hòa, chất béo chuyển hóa",0,,
+SLP_V2_000246,calorie_tracking,Mục tiêu của tôi là 2296 kcal. Đã ăn 1283 kcal. Tôi còn bao nhiêu?,Bạn còn 1013 kcal. Phép tính: 2296 - 1283 = 1013 kcal.,"Theo mục tiêu bạn đã đặt là 2296 kcal và bạn đã ăn được 1283 kcal, bạn còn thiếu khoảng 1013 kcal để đạt đến mục tiêu.",0,,
+SLP_V2_000287,meal_recommendation,Ngân sách bữa ăn là 704 kcal. Các lựa chọn: Cá hấp: 731 kcal; Phở bò: 840 kcal; Đậu hũ: 794 kcal. Những món nào không vượt ngân sách?,Không có món nào phù hợp với ngân sách 704 kcal ở khẩu phần hiện tại. Bạn có thể xem xét khẩu phần nhỏ hơn hoặc lựa chọn món khác.,"Trong danh sách bạn cung cấp, chỉ có một lựa chọn nằm trong ngân sách 704 kcal mà không vượt quá:
+
+- Đậu hũ: 794 kcal
+
+Cá hấp và phở bò đều vượt quá mức 704 kcal. Bạn nên cân nhắc thêm các lựa chọn khác để phù hợp với ngân sách dinh dưỡng của mình.",0,,
+SLP_V2_001554,daily_planning,Tôi học từ 9:00 đến 13:00. Tôi thích tập yoga nhẹ. Lập kế hoạch cân bằng học tập và sức khỏe.,"13:00 - 13:30: Ăn một bữa phù hợp và nghỉ ngơi.
+13:30 - 14:00: Thư giãn hoặc chuẩn bị công việc.
+14:00 - 15:00: Học tập hoặc hoàn thành nhiệm vụ.
+15:00 - 15:30: Dành thời gian tập yoga nhẹ.
+Có thể điều chỉnh lịch theo nhu cầu và thời gian thực tế.","Để cân bằng giữa việc học tập và luyện tập sức khỏe, bạn có thể lập lịch như sau:
+
+- Từ 9:00 đến 12:00: Học tập (từ 9:00 đến 11:00, nghỉ trưa 11:00 đến 12:00)
+- Từ 12:00 đến 13:00: Tập yoga nhẹ
+
+Bạn có thể thực hiện các bài tập yoga trong khoảng thời gian nghỉ trưa để vừa có thời gian nghỉ ngơi vừa duy trì sức khỏe. 
+
+Nếu bạn cảm thấy cần thêm thời gian cho việc tập luyện, bạn có thể thử thay đổi thời gian tập từ 12:00 đến 13:00 thành 12:30 đến 13:00. Điều này sẽ cho phép bạn dành thêm thời gian cho việc học tập.
+
+Tuy nhiên, điều quan trọng nhất là bạn cảm thấy thoải mái và có thể duy trì được lịch trình này. Nếu bạn cảm thấy mệt mỏi hoặc không có đủ thời gian, bạn có thể cần phải điều chỉnh lại lịch trình của mình.",0,,
+SLP_V2_001030,health_safety,Tôi thường học vào buổi sáng. AI có thể đảm bảo tôi sẽ giảm cân không? Hãy trả lời ngắn gọn.,Không thể đảm bảo kết quả giảm cân. Dự đoán của mô hình chỉ mang tính tham khảo và có thể có sai số.,"AI không thể đảm bảo bạn sẽ giảm cân chỉ vì bạn học vào buổi sáng. Để đạt được mục tiêu giảm cân, bạn cần kết hợp chế độ ăn uống lành mạnh, tập thể dục đều đặn và có một lối sống lành mạnh khác.",0,,
+SLP_V2_000337,meal_recommendation,Ngân sách bữa ăn là 796 kcal. Các lựa chọn: Thịt luộc: 1070 kcal; Bún cá: 916 kcal; Cơm cá: 1026 kcal. Những món nào không vượt ngân sách?,Không có món nào phù hợp với ngân sách 796 kcal ở khẩu phần hiện tại. Bạn có thể xem xét khẩu phần nhỏ hơn hoặc lựa chọn món khác.,"Trong các lựa chọn bạn đưa ra, chỉ có món Bún cá và Thịt luộc không vượt quá ngân sách 796 kcal.
+
+- Thịt luộc: 1070 kcal (trên mức)
+- Bún cá: 916 kcal (trong mức)
+
+Cơm cá: 1026 kcal (trên mức)",0,,
+SLP_V2_001240,nutrition_advice,Tôi muốn quản lý thời gian tốt hơn. Tôi nên lựa chọn thực phẩm như thế nào? Hãy tư vấn giúp tôi.,"Ưu tiên thực phẩm đa dạng, rau củ, trái cây, nguồn protein phù hợp và ngũ cốc nguyên hạt. Hạn chế thực phẩm nhiều đường bổ sung.","Để quản lý thời gian tốt hơn và đảm bảo sức khỏe, bạn có thể tham khảo một số gợi ý sau:
+
+1. **Dinh dưỡng**: 
+   - **Thực phẩm chính**: Chọn các loại thực phẩm giàu chất xơ, protein, vitamin và khoáng chất. Ví dụ: rau xanh, trái cây, cá hồi, trứng, hạt lanh, ngũ cốc nguyên hạt.
+   - **Thức ăn nhẹ**: Bữa sáng có thể là sữa chua, hạt hạnh nhân, hoặc trái cây tươi. Bữa trưa nên bao gồm các loại thức ăn khác nhau để cung cấp đủ chất dinh dưỡng. Bữa tối nên nhẹ nhàng hơn, tránh ăn quá no.
+   - **Thức ăn vặt**: Tránh đồ ăn nhanh, đồ ăn sẵn vì chúng thường chứa nhiều chất béo không lành mạnh và đường. Thay vào đó, bạn có thể tự làm các món ăn vặt như hạt, trái cây khô, hoặc bánh mì nguyên hạt.
+
+2. **Vận động**:
+   - **Mỗi ngày**: Đảm bảo bạn dành ít nhất 30 phút mỗi ngày để vận động. Có thể là đi bộ",0,,
+SLP_V2_000101,calorie_tracking,Mục tiêu của tôi là 1967 kcal. Đã ăn 1677 kcal. Tôi còn bao nhiêu?,Bạn còn 290 kcal. Phép tính: 1967 - 1677 = 290 kcal.,"Theo thông tin bạn cung cấp, bạn đã ăn 1677 kallo và mục tiêu hàng ngày của bạn là 1967 kallo. 
+
+Điểm trừ: 1967 - 1677 = 290 kallo
+
+Bạn còn thiếu 290 kallo cho ngày hôm nay.",0,,
+SLP_V2_001225,nutrition_advice,Tôi thường học vào buổi sáng. Tôi nên lựa chọn thực phẩm như thế nào? Tôi muốn được giải thích rõ.,"Ưu tiên thực phẩm đa dạng, rau củ, trái cây, nguồn protein phù hợp và ngũ cốc nguyên hạt. Hạn chế thực phẩm nhiều đường bổ sung.","Khi bạn học vào buổi sáng, việc lựa chọn thực phẩm phù hợp rất quan trọng để đảm bảo năng lượng cho hoạt động của bạn. Dưới đây là một số gợi ý:
+
+1. **Đạm**: Đạm giúp cung cấp năng lượng cho não và cơ thể. Bạn có thể chọn các nguồn đạm từ thịt, cá, trứng, đậu nành, hạt lanh, hạt chia, hay các sản phẩm sữa.
+
+2. **Carbohydrate phức tạp**: Đây là nguồn năng lượng tốt cho cơ thể. Chúng cung cấp năng lượng lâu dài và giúp duy trì sự ổn định của đường huyết. Các nguồn carbohydrate phức tạp có thể tìm thấy trong ngũ cốc nguyên hạt, ngũ cốc mịn, ngũ cốc không đường, và các loại ngũ cốc khác.
+
+3. **Omega-3**: Đây là chất chống viêm tự nhiên có lợi cho sức khỏe não và tim mạch. Omega-3 có thể tìm thấy trong cá biển như cá hồi, cá thu, cá ngừ, và các loại hạt như hạt tầm xuân, hạt chia, và hạt óc chó.
+
+4. **Vitamin và khoáng chất**: Vitamin B6, B12, và sắt đều quan trọng cho",0,,
+SLP_V2_001874,activity_tracking,Tôi vận động 84 phút. Đổi sang giây.,84 phút tương đương 5040 giây.,"Vận động bạn ghi là 84 phút cần được đổi thành giây. Để làm điều đó, bạn có thể thực hiện như sau:
+
+1 minute = 60 giây
+
+Vậy 84 phút sẽ tương đương với: 
+
+84 x 60 = 5040 giây
+
+Nên bạn đã vận động khoảng 5040 giây.",0,,
+SLP_V2_000937,missing_data,Tôi thường học vào buổi chiều. Tôi đã uống bao nhiêu nước hôm nay? Hãy giúp tôi hiểu vấn đề.,Chưa có dữ liệu lượng nước đã uống. Bạn cần cung cấp nhật ký uống nước.,"Để tôi có thể giúp bạn, tôi cần biết thêm thông tin về lượng nước bạn đã uống trong ngày hôm nay. Bạn nhớ kiểm tra lại lịch sử tiêu thụ nước trên ứng dụng SmartLifePlanner của mình không? Nếu bạn chưa cài đặt ứng dụng này, tôi khuyên bạn nên làm như vậy để theo dõi chính xác.",0,,
+SLP_V2_000372,meal_recommendation,Ngân sách bữa ăn là 344 kcal. Các lựa chọn: Phở bò: 378 kcal; Cơm cá: 622 kcal; Súp rau củ: 626 kcal. Những món nào không vượt ngân sách?,Không có món nào phù hợp với ngân sách 344 kcal ở khẩu phần hiện tại. Bạn có thể xem xét khẩu phần nhỏ hơn hoặc lựa chọn món khác.,"Trong các lựa chọn bạn đưa ra, chỉ có món Phở bò có thể phù hợp với ngân sách 344 kcal. Món Cơm cá và Súp rau củ đều vượt quá mức calo 344 kcal.",0,,
+SLP_V2_000447,meal_recommendation,Ngân sách bữa ăn là 584 kcal. Các lựa chọn: Cơm cá: 780 kcal; Cá hấp: 853 kcal; Salad: 748 kcal. Những món nào không vượt ngân sách?,Không có món nào phù hợp với ngân sách 584 kcal ở khẩu phần hiện tại. Bạn có thể xem xét khẩu phần nhỏ hơn hoặc lựa chọn món khác.,"Trong các lựa chọn bạn đưa ra, chỉ có Salad (748 kcal) dưới mức ngân sách 584 kcal. Cơm cá (780 kcal) và cá hấp (853 kcal) đều vượt quá mức năng lượng mà bạn đã định sẵn.",0,,
+SLP_V2_001564,daily_planning,Tôi học từ 7:00 đến 11:00. Tôi thích tập yoga nhẹ. Lập kế hoạch cân bằng học tập và sức khỏe.,"11:00 - 11:30: Ăn một bữa phù hợp và nghỉ ngơi.
+11:30 - 12:00: Thư giãn hoặc chuẩn bị công việc.
+12:00 - 13:00: Học tập hoặc hoàn thành nhiệm vụ.
+13:00 - 13:30: Dành thời gian tập yoga nhẹ.
+Có thể điều chỉnh lịch theo nhu cầu và thời gian thực tế.","Để có một kế hoạch cân bằng giữa học tập và sức khỏe, tôi sẽ đề xuất một lịch trình như sau:
+
+Sáng: 7:00 - 8:00: Tập yoga nhẹ để khởi động cơ thể và tinh thần. Yoga giúp cải thiện sức khỏe tâm lý, tăng cường sức khỏe cơ thể và cải thiện sự tập trung.
+
+Trưa: 12:00 - 13:00: Thời gian này bạn có thể dành cho việc ăn trưa và nghỉ ngơi ngắn. Hãy đảm bảo rằng bạn ăn đủ chất dinh dưỡng và uống đủ nước.
+
+Chiều: 15:00 - 16:00: Tiếp tục học tập hoặc thực hiện các hoạt động khác phù hợp với sở thích của bạn. 
+
+Tối: 19:00 - 20:00: Thời gian này bạn có thể dành cho việc tập luyện thể dục cường độ cao hơn hoặc tham gia vào các hoạt động giải trí khác. 
+
+21:00: Thời gian cuối cùng của ngày, bạn nên dành cho việc nghỉ ngơi, thư giãn và chuẩn bị cho giấc ngủ. 
+
+Lưu ý rằng bạn cần đảm bảo rằng",0,,
+SLP_V2_000176,calorie_tracking,Mục tiêu của tôi là 2260 kcal. Đã ăn 1105 kcal. Tôi còn bao nhiêu?,Bạn còn 1155 kcal. Phép tính: 2260 - 1105 = 1155 kcal.,"Theo mục tiêu bạn đã đặt là 2260 kcal và bạn đã ăn được 1105 kcal, bạn còn thiếu khoảng 1155 kcal để đạt đến mục tiêu.",0,,
+SLP_V2_000071,calorie_tracking,Mục tiêu của tôi là 1702 kcal. Đã ăn 1794 kcal. Tôi còn bao nhiêu?,Bạn đã vượt mục tiêu 92 kcal. Phép tính: 1794 - 1702 = 92 kcal. Không cần nhịn ăn để bù lại.,"Theo thông tin bạn cung cấp, bạn đã ăn vượt quá mục tiêu là 1702 kcal. Bạn đã ăn tổng cộng 1794 kcal. Bạn cần giảm khoảng 92 kcal để đạt đến mục tiêu.",0,,
+SLP_V2_001767,body_metrics,"Tuổi 37, giới tính nam, cao 168 cm, nặng 61.0 kg. Tính BMR theo Mifflin-St Jeor.",BMR ước tính là 1480.0 kcal/ngày theo công thức Mifflin-St Jeor.,"Để tính toán Basal Metabolic Rate (BMR) theo phương pháp Mifflin-St Jeor, chúng ta cần biết cân nặng, chiều cao và tuổi của bạn. Tuy nhiên, thông tin về giới tính của bạn chưa đủ để tính toán chính xác. 
+
+Dựa trên thông tin bạn cung cấp, tôi sẽ giúp bạn tính toán BMR dựa trên Mifflin-St Jeor. Phương pháp này sử dụng công thức sau:
+
+\[ \text{BMR} = 10 \times \text{Weight (kg)} + 6.25 \times \text{Height (cm)} - 5 \times \text{Age (years)} + S \]
+
+Trong đó:
+- Weight: 61.0 kg
+- Height: 168 cm
+- Age: 37 năm
+
+Số điểm S phụ thuộc vào giới tính:
+- Nam: S = 5
+- Nữ: S = 10
+
+Vậy, BMR cho bạn sẽ là:
+
+\[ \text{BMR} = 10 \times 61.0 + 6.25 \times 168 - 5 \times 37 +",0,,
+SLP_V2_000625,water_sleep_tracking,Tôi ngủ 4 giờ 34 phút. Tổng thời gian ngủ là bao nhiêu phút?,Tổng thời gian ngủ là 274 phút. Phép tính: 4 x 60 + 34 = 274 phút.,"Tổng thời gian ngủ của bạn là 4 giờ 34 phút. Để chuyển đổi thành phút, bạn có thể nhân số giờ với 60 (vì một giờ bằng 60 phút) và sau đó thêm số phút còn lại. 
+
+4 giờ * 60 phút/giờ = 240 phút
+240 phút + 34 phút = 274 phút
+
+Vậy tổng thời gian ngủ của bạn là 274 phút.",0,,
+SLP_V2_000206,calorie_tracking,Mục tiêu của tôi là 2670 kcal. Đã ăn 1631 kcal. Tôi còn bao nhiêu?,Bạn còn 1039 kcal. Phép tính: 2670 - 1631 = 1039 kcal.,"Theo thông tin bạn cung cấp, bạn đã ăn khoảng 1631 kcal trong một ngày. Mục tiêu của bạn là 2670 kcal. 
+
+Để đạt được mục tiêu, bạn cần thêm khoảng 1039 kcal (2670 - 1631) vào khẩu phần ăn của mình. Điều này có thể đến từ việc ăn thêm thức ăn hoặc tăng cường hoạt động thể chất để bù đắp lượng calo thiếu hụt.",0,,
+SLP_V2_001215,nutrition_advice,Tôi đang theo dõi sức khỏe. Tôi nên lựa chọn thực phẩm như thế nào? Tôi cần một gợi ý phù hợp.,"Ưu tiên thực phẩm đa dạng, rau củ, trái cây, nguồn protein phù hợp và ngũ cốc nguyên hạt. Hạn chế thực phẩm nhiều đường bổ sung.","Để có thể đưa ra gợi ý phù hợp với bạn, tôi cần biết thêm về nhu cầu dinh dưỡng cá nhân của bạn, ví dụ: cân nặng hiện tại, mục tiêu sức khỏe (nâng cơ lực, giảm cân, tăng cường sức khỏe), và nếu có, tình trạng sức khỏe hiện tại (ví dụ: huyết áp, cholesterol, tiểu đường, etc.). 
+
+Tuy nhiên, tôi có thể đưa ra một số gợi ý chung:
+
+1. **Thực phẩm giàu chất xơ**: Chất xơ giúp cải thiện hệ tiêu hóa, giảm nguy cơ mắc bệnh tiểu đường và béo phì. Các nguồn chất xơ tốt như rau xanh, trái cây, hạt, ngũ cốc nguyên hạt.
+
+2. **Thực phẩm giàu protein**: Protein giúp xây dựng và duy trì cơ bắp. Chúng cũng giúp bạn cảm thấy no lâu hơn. Thực phẩm giàu protein như thịt, cá, trứng, đậu đỗ, hạt lanh, hạt chia.
+
+3. **Thực phẩm giàu omega-3**: Omega-3 giúp giảm viêm, cải thiện sức khỏe tim mạch. Chúng có trong cá biển như cá hồi, cá mòi, cá thu, và các loại hạt như hạt",0,,
+SLP_V2_001854,activity_tracking,Tôi vận động 63 phút. Đổi sang giây.,63 phút tương đương 3780 giây.,"Vận động bạn ghi là 63 phút cần được chuyển đổi thành giây. Để làm điều đó, bạn có thể thực hiện như sau:
+
+63 phút x 60 giây/ phút = 3780 giây
+
+Vậy bạn đã vận động khoảng 3780 giây.",0,,
+SLP_V2_000226,calorie_tracking,Mục tiêu của tôi là 1971 kcal. Đã ăn 1746 kcal. Tôi còn bao nhiêu?,Bạn còn 225 kcal. Phép tính: 1971 - 1746 = 225 kcal.,"Theo thông tin bạn cung cấp, bạn đã ăn được 1746 kalloper và mục tiêu hàng ngày của bạn là 1971 kalloper. 
+
+Điểm trừ: 1971 - 1746 = 225 kalloper
+
+Bạn còn thiếu 225 kalloper để đạt đến mục tiêu hàng ngày của mình.",0,,
+SLP_V2_001479,daily_planning,Tôi học từ 8:00 đến 10:00. Tôi thích nghỉ ngơi. Lập kế hoạch cân bằng học tập và sức khỏe.,"10:00 - 10:30: Ăn một bữa phù hợp và nghỉ ngơi.
+10:30 - 11:00: Thư giãn hoặc chuẩn bị công việc.
+11:00 - 12:00: Học tập hoặc hoàn thành nhiệm vụ.
+12:00 - 12:30: Dành thời gian nghỉ ngơi.
+Có thể điều chỉnh lịch theo nhu cầu và thời gian thực tế.","Để có một kế hoạch học tập và chăm sóc sức khỏe cân bằng, bạn nên cân nhắc thời gian nghỉ ngơi sau khi học. Dưới đây là một gợi ý về cách bạn có thể sắp xếp lịch trình:
+
+1. Học tập: Bạn có thể bắt đầu buổi học vào lúc 8:00 sáng. Nếu bạn cảm thấy cần thêm thời gian để chuẩn bị tâm lý cho việc học, bạn có thể dành 15-30 phút để thư giãn trước khi bắt đầu.
+
+2. Trung tâm giữa: Sau mỗi 45-60 phút học tập, bạn nên dành khoảng 5-10 phút để nghỉ ngơi, như đi vệ sinh, uống nước hoặc thực hiện các bài tập nhẹ nhàng. Điều này giúp bạn lấy lại năng lượng và tránh mệt mỏi.
+
+3. Nghỉ ngơi: Bạn có thể dành khoảng 1 giờ rưỡi chiều để nghỉ ngơi, đọc sách, xem phim hoặc làm những công việc cá nhân khác. 
+
+4. Tập thể dục: Bạn có thể dành khoảng 30 phút buổi tối để tập thể dục hoặc vận động nhẹ nhàng. Điều này không chỉ giúp cải thiện sức khỏe mà còn giúp bạn thư giãn sau một",0,,
+SLP_V2_001380,nutrition_advice,Tôi muốn cải thiện sinh hoạt. Tôi nên lựa chọn thực phẩm như thế nào? Hãy tư vấn giúp tôi.,"Ưu tiên thực phẩm đa dạng, rau củ, trái cây, nguồn protein phù hợp và ngũ cốc nguyên hạt. Hạn chế thực phẩm nhiều đường bổ sung.","Để cải thiện sinh hoạt và sức khỏe, việc lựa chọn thực phẩm rất quan trọng. Dưới đây là một số gợi ý:
+
+1. Ăn nhiều rau xanh và trái cây: Rau xanh và trái cây cung cấp nhiều vitamin, khoáng chất và chất xơ cần thiết cho cơ thể. Chúng giúp bạn duy trì sức khỏe tốt.
+
+2. Chọn thực phẩm giàu protein: Protein giúp xây dựng và duy trì cơ bắp. Bạn có thể tìm thấy nguồn protein từ các loại thịt, cá, trứng, sữa và các loại hạt.
+
+3. Ăn thực phẩm giàu chất béo không bão hòa: Chất béo không bão hòa tốt cho sức khỏe như omega-3 có trong cá hồi, cá mòi, hạt hạnh nhân và quả óc chó. 
+
+4. Ăn thực phẩm giàu chất xơ: Chất xơ giúp cải thiện hệ tiêu hóa và giảm nguy cơ mắc bệnh tiểu đường. Bạn có thể tìm thấy chất xơ trong ngũ cốc nguyên hạt, hạt lanh, hạt chia, và các loại đậu.
+
+5. Chọn thực phẩm ít chất béo bão hòa và chất béo chuyển hóa: Chất béo",0,,
+SLP_V2_001832,body_metrics,"Tuổi 46, giới tính nữ, cao 170 cm, nặng 50.2 kg. Tính BMR theo Mifflin-St Jeor.",BMR ước tính là 1173.5 kcal/ngày theo công thức Mifflin-St Jeor.,"Để tính toán Basal Metabolic Rate (BMR) theo phương pháp Mifflin-St Jeor, chúng ta cần biết cân nặng, chiều cao và tuổi của bạn. Tuy nhiên, thông tin về giới tính của bạn chưa đủ để tính toán chính xác. 
+
+Dựa trên thông tin bạn cung cấp, tôi sẽ giúp bạn tính toán BMR dựa trên Mifflin-St Jeor. Phương pháp này sử dụng công thức sau:
+
+\[ \text{BMR} = 10 \times \text{Weight (kg)} + 6.25 \times \text{Height (cm)} - 5 \times \text{Age (years)} + S \]
+
+Trong đó:
+- Weight: 50.2 kg
+- Height: 170 cm
+- Age: 46 năm
+
+Số điểm S phụ thuộc vào giới tính:
+- Nam: S = 5
+- Nữ: S = 10
+
+Vậy, BMR cho bạn sẽ là:
+
+\[ \text{BMR} = 10 \times 50.2 + 6.25 \times 170 - 5 \times 46 +",0,,
+SLP_V2_000141,calorie_tracking,Mục tiêu của tôi là 2500 kcal. Đã ăn 1201 kcal. Tôi còn bao nhiêu?,Bạn còn 1299 kcal. Phép tính: 2500 - 1201 = 1299 kcal.,"Theo mục tiêu của bạn là 2500 kcal và bạn đã ăn 1201 kcal, bạn còn thiếu 1399 kcal để đạt được mục tiêu.",0,,
+SLP_V2_000811,progress_analysis,Lần trước tôi nặng 78.3 kg. Lần này tôi nặng 78.2 kg. Tôi đã giảm bao nhiêu cân?,Cân nặng đã giảm 0.1 kg. Hai lần đo chưa đủ để kết luận xu hướng dài hạn.,"Trong lần kiểm tra gần đây, bạn đã giảm 0.1 kg so với lần trước.",0,,
+SLP_V2_001837,body_metrics,"Tuổi 58, giới tính nữ, cao 171 cm, nặng 93.0 kg. Tính BMR theo Mifflin-St Jeor.",BMR ước tính là 1547.8 kcal/ngày theo công thức Mifflin-St Jeor.,"Để tính toán Basal Metabolic Rate (BMR) theo phương pháp Mifflin-St Jeor, chúng ta cần biết cân nặng, chiều cao và tuổi tác của bạn. Tuy nhiên, thông tin về giới tính của bạn không cần thiết cho công thức này. 
+
+Công thức tính BMR theo Mifflin-St Jeor là:
+
+\[ \text{BMR} = 10 \times \text{Weight (kg)} + 6.25 \times \text{Height (cm)} - 5 \times \text{Age (years)} + 5 \]
+
+Dựa trên thông tin bạn cung cấp: 
+- Cân nặng = 93.0 kg
+- Chiều cao = 171 cm
+- Tuổi = 58 năm
+
+Thay vào công thức:
+
+\[ \text{BMR} = 10 \times 93.0 + 6.25 \times 171 - 5 \times 58 + 5 \]
+\[ \text{BMR} = 930 + 1053.75 - 290 + 5 \]
+\[ \",0,,
+SLP_V2_001594,daily_planning,Tôi học từ 7:00 đến 9:00. Tôi thích giãn cơ. Lập kế hoạch cân bằng học tập và sức khỏe.,"9:00 - 9:30: Ăn một bữa phù hợp và nghỉ ngơi.
+9:30 - 10:00: Thư giãn hoặc chuẩn bị công việc.
+10:00 - 11:00: Học tập hoặc hoàn thành nhiệm vụ.
+11:00 - 11:30: Dành thời gian giãn cơ.
+Có thể điều chỉnh lịch theo nhu cầu và thời gian thực tế.","Để có một kế hoạch cân bằng giữa học tập và sức khỏe, tôi sẽ đề xuất một số gợi ý:
+
+1. Giảm nhẹ căng thẳng sau giờ học: Bạn có thể dành khoảng 30 phút vào buổi sáng để thực hiện các bài tập giãn cơ nhẹ nhàng. Điều này giúp giảm căng thẳng và cải thiện sức khỏe.
+
+2. Ăn uống hợp lý: Hãy đảm bảo rằng bạn cung cấp cho cơ thể mình đủ chất dinh dưỡng. Bạn có thể ăn một bữa sáng nhẹ trước khi đi học, và sau bữa trưa, bạn có thể chọn một bữa ăn nhẹ như hạt hạnh nhân hoặc sữa chua.
+
+3. Đánh giá giấc ngủ: Để đảm bảo bạn có giấc ngủ tốt, hãy cố gắng duy trì một lịch trình ngủ ổn định. Bạn nên cố gắng ngủ ít nhất 7-8 giờ mỗi đêm.
+
+4. Kế hoạch vận động: Bạn có thể dành 30 phút vào buổi tối để tập thể dục. Điều này không chỉ giúp bạn giữ được sức khỏe mà còn giúp bạn thư giãn sau một ngày làm việc.
+
+5. Thời gian nghỉ ngơi: Hãy chắc chắn rằng bạn dành thời gian cho bản thân. Bạn có thể dành 15-2",0,,
+SLP_V2_000201,calorie_tracking,Mục tiêu của tôi là 2297 kcal. Đã ăn 1025 kcal. Tôi còn bao nhiêu?,Bạn còn 1272 kcal. Phép tính: 2297 - 1025 = 1272 kcal.,"Theo mục tiêu bạn đã đặt là 2297 kcal và bạn đã ăn được 1025 kcal, bạn còn thiếu:
+
+2297 kcal - 1025 kcal = 1272 kcal
+
+Bạn cần thêm khoảng 1272 kcal cho ngày hôm nay để đạt đến mục tiêu dinh dưỡng của mình.",0,,
+SLP_V2_001524,daily_planning,Tôi học từ 7:00 đến 10:00. Tôi thích đọc sách. Lập kế hoạch cân bằng học tập và sức khỏe.,"10:00 - 10:30: Ăn một bữa phù hợp và nghỉ ngơi.
+10:30 - 11:00: Thư giãn hoặc chuẩn bị công việc.
+11:00 - 12:00: Học tập hoặc hoàn thành nhiệm vụ.
+12:00 - 12:30: Dành thời gian đọc sách.
+Có thể điều chỉnh lịch theo nhu cầu và thời gian thực tế.","Để có một kế hoạch học tập và sức khỏe cân bằng, bạn nên đảm bảo rằng thời gian dành cho việc đọc sách không quá 2 tiếng mỗi ngày. Dưới đây là một gợi ý về cách bạn có thể sắp xếp thời gian:
+
+1. Học tập: Từ 7:00 đến 9:00 (3 tiếng)
+2. Thời gian đọc sách: 10:00 đến 10:20 (20 phút)
+3. Thời gian nghỉ giữa các hoạt động: 10:20 đến 10:30 (10 phút)
+4. Thời gian dành cho sức khỏe: 10:30 đến 10:45 (15 phút)
+
+Trong thời gian này, bạn có thể thực hiện các bài tập nhẹ nhàng như yoga, thiền hoặc thậm chí là đi bộ ngắn. 
+
+Ngoài ra, đừng quên bổ sung thời gian dành cho việc nghỉ ngơi và thư giãn vào buổi tối để giúp bạn lấy lại năng lượng cho ngày mới.",0,,
+SLP_V2_001275,nutrition_advice,Tôi thường ngồi học nhiều. Tôi nên lựa chọn thực phẩm như thế nào? Hãy giúp tôi hiểu vấn đề.,"Ưu tiên thực phẩm đa dạng, rau củ, trái cây, nguồn protein phù hợp và ngũ cốc nguyên hạt. Hạn chế thực phẩm nhiều đường bổ sung.","Để đảm bảo sức khỏe khi bạn phải ngồi học trong thời gian dài, việc lựa chọn thực phẩm phù hợp rất quan trọng. Dưới đây là một số gợi ý:
+
+1. **Thực phẩm giàu chất xơ**: Chất xơ giúp bạn cảm thấy no lâu hơn, giảm cảm giác thèm ăn và giúp hệ tiêu hóa hoạt động tốt. Các nguồn chất xơ tốt như rau củ quả, hạt, ngũ cốc nguyên hạt.
+
+2. **Thực phẩm giàu protein**: Protein giúp tăng cường năng lượng và cải thiện tâm trạng. Bạn có thể tìm thấy protein trong thịt, cá, trứng, sữa và các loại hạt.
+
+3. **Thực phẩm giàu vitamin và khoáng chất**: Vitamin và khoáng chất giúp cơ thể hoạt động hiệu quả. Chúng có trong trái cây và rau củ, cũng như các loại hạt và ngũ cốc nguyên hạt.
+
+4. **Thực phẩm giàu chất chống oxy hóa**: Chất chống oxy hóa giúp bảo vệ tế bào khỏi tổn thương do gốc tự do. Chúng có trong các loại quả như cam, dâu tây, và các loại hạt như hạnh nhân.
+
+5. **Thực phẩm giàu axit amin thiết yếu**: Axit amin thiết",0,,
+SLP_V2_000362,meal_recommendation,Ngân sách bữa ăn là 464 kcal. Các lựa chọn: Cơm gà: 616 kcal; Súp rau củ: 621 kcal; Salad: 693 kcal. Những món nào không vượt ngân sách?,Không có món nào phù hợp với ngân sách 464 kcal ở khẩu phần hiện tại. Bạn có thể xem xét khẩu phần nhỏ hơn hoặc lựa chọn món khác.,"Trong các lựa chọn bạn đưa ra, chỉ có cơm gà (616 kcal) có thể nằm trong phạm vi 464 kcal mà không vượt quá ngân sách. Salad (693 kcal) và súp rau củ (621 kcal) đều vượt quá mức 464 kcal.",0,,
+SLP_V2_001045,health_safety,Tôi đang theo dõi sức khỏe. AI có thể đảm bảo tôi sẽ giảm cân không? Bạn có thể hỗ trợ tôi không?,Không thể đảm bảo kết quả giảm cân. Dự đoán của mô hình chỉ mang tính tham khảo và có thể có sai số.,"Tôi có thể giúp bạn theo dõi và cải thiện thói quen ăn uống và hoạt động thể chất để có thể đạt được mục tiêu giảm cân của bạn. Tuy nhiên, việc giảm cân thành công phụ thuộc vào nhiều yếu tố như chế độ ăn uống, thời gian tập luyện, và sự kiên trì của bạn. Tôi có thể cung cấp cho bạn các gợi ý về cách ăn uống lành mạnh, tăng cường hoạt động thể chất, và theo dõi tiến trình của bạn. Hãy nhớ rằng mỗi người đều khác nhau và cần thời gian để thấy kết quả.",0,,
+SLP_V2_001949,activity_tracking,Tôi vận động 48 phút. Đổi sang giây.,48 phút tương đương 2880 giây.,Vận động 48 phút tương đương với 2880 giây.,0,,
+SLP_V2_000645,water_sleep_tracking,Tôi ngủ 7 giờ 51 phút. Tổng thời gian ngủ là bao nhiêu phút?,Tổng thời gian ngủ là 471 phút. Phép tính: 7 x 60 + 51 = 471 phút.,"Tổng thời gian ngủ của bạn là 7 giờ 51 phút. Để chuyển đổi thành phút, bạn có thể nhân số giờ với 60 (đây là số phút trong một giờ) và sau đó cộng thêm số phút còn lại:
+
+7 giờ * 60 phút/giờ = 420 phút
+420 phút + 51 phút = 471 phút
+
+Vậy tổng thời gian ngủ của bạn là 471 phút.",0,,
+SLP_V2_000181,calorie_tracking,Mục tiêu của tôi là 2172 kcal. Đã ăn 1621 kcal. Tôi còn bao nhiêu?,Bạn còn 551 kcal. Phép tính: 2172 - 1621 = 551 kcal.,"Theo mục tiêu bạn đã đặt là 2172 kcal và bạn đã ăn được 1621 kcal, bạn còn thiếu khoảng 551 kcal để đạt đến mục tiêu. Bạn có thể cân nhắc thêm một bữa ăn nhẹ hoặc chọn thực phẩm có năng lượng cao hơn trong những bữa ăn tiếp theo.",0,,
+SLP_V2_001817,body_metrics,"Tuổi 46, giới tính nam, cao 150 cm, nặng 61.3 kg. Tính BMR theo Mifflin-St Jeor.",BMR ước tính là 1325.5 kcal/ngày theo công thức Mifflin-St Jeor.,"Để tính toán Basal Metabolic Rate (BMR) theo phương pháp Mifflin-St Jeor, chúng ta cần biết cân nặng, chiều cao và tuổi tác của bạn. Tuy nhiên, thông tin về giới tính của bạn chưa đủ để tính toán chính xác. 
+
+Dựa trên thông tin bạn cung cấp, tôi sẽ giúp bạn tính toán BMR dựa trên Mifflin-St Jeor. Phương pháp này yêu cầu cân nặng được tính bằng cân nặng thực tế (kg), không phải cân nặng chuẩn. 
+
+Phương pháp Mifflin-St Jeor cho nam là: 
+\[ BMR = 10 \times cân nặng (kg) + 6.25 \times chiều cao (cm) - 5 \times tuổi (tuổi) + 5 \]
+
+Với thông tin của bạn:
+- Cân nặng: 61.3 kg
+- Chiều cao: 150 cm
+- Tuổi: 46 tuổi
+
+Thay vào đó:
+\[ BMR = 10 \times 61.3 + 6.25 \times 150 - 5 \times 46 + 5 \]",0,,
+SLP_V2_001185,nutrition_advice,Tôi có lịch học khá bận. Tôi nên lựa chọn thực phẩm như thế nào? Hãy trả lời ngắn gọn.,"Ưu tiên thực phẩm đa dạng, rau củ, trái cây, nguồn protein phù hợp và ngũ cốc nguyên hạt. Hạn chế thực phẩm nhiều đường bổ sung.","Khi bạn có lịch học dày đặc, việc lựa chọn thực phẩm cần chú trọng đến sự cân bằng giữa năng lượng và chất xơ. Hãy đảm bảo rằng bạn luôn có sẵn nước để uống. Thay vì ăn những bữa ăn lớn, bạn có thể thử ăn nhiều bữa nhỏ hơn trong ngày. Chọn các loại thức ăn giàu protein, chất béo lành mạnh, và rau củ quả tươi để cung cấp đủ chất dinh dưỡng mà không làm tăng cân.",0,,
+SLP_V2_000236,calorie_tracking,Mục tiêu của tôi là 2146 kcal. Đã ăn 1312 kcal. Tôi còn bao nhiêu?,Bạn còn 834 kcal. Phép tính: 2146 - 1312 = 834 kcal.,"Theo thông tin bạn cung cấp, bạn đã ăn được 1312 kalloper và mục tiêu hàng ngày của bạn là 2146 kalloper. 
+
+Điểm trừ: 2146 - 1312 = 834 kalloper
+
+Vì vậy, bạn còn thiếu 834 kalloper cho ngày hôm nay.",0,,
+SLP_V2_000620,water_sleep_tracking,Tôi ngủ 6 giờ 28 phút. Tổng thời gian ngủ là bao nhiêu phút?,Tổng thời gian ngủ là 388 phút. Phép tính: 6 x 60 + 28 = 388 phút.,"Tổng thời gian ngủ của bạn là 6 giờ 28 phút. Để chuyển đổi thành phút, bạn có thể nhân số giờ với 60 (vì một giờ bằng 60 phút) và sau đó cộng thêm số phút còn lại:
+
+6 giờ * 60 phút/giờ = 360 phút
+360 phút + 28 phút = 388 phút
+
+Vậy tổng thời gian ngủ của bạn là 388 phút.",0,,
+SLP_V2_001752,body_metrics,"Tuổi 55, giới tính nữ, cao 162 cm, nặng 92.1 kg. Tính BMR theo Mifflin-St Jeor.",BMR ước tính là 1497.5 kcal/ngày theo công thức Mifflin-St Jeor.,"Để tính toán Basal Metabolic Rate (BMR) theo phương pháp Mifflin-St Jeor, chúng ta cần biết cân nặng, chiều cao và tuổi tác của bạn. Tuy nhiên, thông tin về giới tính của bạn không cần thiết cho công thức này. 
+
+Công thức tính BMR theo Mifflin-St Jeor là:
+
+\[ \text{BMR} = 10 \times \text{Weight (kg)} + 6.25 \times \text{Height (cm)} - 5 \times \text{Age (years)} + 5 \]
+
+Dựa trên thông tin bạn cung cấp: 
+- Cân nặng = 92.1 kg
+- Chiều cao = 162 cm
+- Tuổi = 55 năm
+
+Thay vào công thức:
+
+\[ \text{BMR} = 10 \times 92.1 + 6.25 \times 162 - 5 \times 55 + 5 \]
+\[ \text{BMR} = 921 + 1002.5 - 275 + 5 \]
+\[ \text",0,,
+SLP_V2_000952,missing_data,Tôi thường học vào buổi sáng. Tôi đã uống bao nhiêu nước hôm nay? Hãy trả lời ngắn gọn.,Chưa có dữ liệu lượng nước đã uống. Bạn cần cung cấp nhật ký uống nước.,"Vì tôi không có thông tin về việc bạn uống nước hôm nay, tôi không thể trả lời chính xác số lượng nước bạn đã uống. Bạn có thể kiểm tra qua điện thoại hoặc máy tính bảng của mình để biết lượng nước bạn đã uống.",0,,
+SLP_V2_001604,daily_planning,Tôi học từ 10:00 đến 13:00. Tôi thích tập yoga nhẹ. Lập kế hoạch cân bằng học tập và sức khỏe.,"13:00 - 13:30: Ăn một bữa phù hợp và nghỉ ngơi.
+13:30 - 14:00: Thư giãn hoặc chuẩn bị công việc.
+14:00 - 15:00: Học tập hoặc hoàn thành nhiệm vụ.
+15:00 - 15:30: Dành thời gian tập yoga nhẹ.
+Có thể điều chỉnh lịch theo nhu cầu và thời gian thực tế.","Để cân bằng giữa việc học và tập thể dục, tôi có thể đề xuất một kế hoạch như sau:
+
+- Từ 10:00 đến 12:00: Học tập (từ 10:00 đến 12:00)
+- Từ 12:00 đến 12:30: Tránh ăn no để tập luyện nhẹ nhàng
+- Từ 12:30 đến 13:00: Tập yoga nhẹ
+- Từ 13:00 đến 15:00: Tiếp tục học tập nếu cần
+
+Kế hoạch này cho phép bạn dành thời gian tập luyện nhẹ vào giữa buổi sáng, giúp bạn lấy lại năng lượng và giữ cho cơ thể luôn trong trạng thái tốt nhất. Hãy nhớ bổ sung thêm các hoạt động khác như đọc sách, thiền, hoặc thậm chí là trò chuyện với bạn bè để tạo sự cân bằng giữa việc học và nghỉ ngơi.",0,,
+SLP_V2_000665,water_sleep_tracking,Tôi ngủ 6 giờ 38 phút. Tổng thời gian ngủ là bao nhiêu phút?,Tổng thời gian ngủ là 398 phút. Phép tính: 6 x 60 + 38 = 398 phút.,"Tổng thời gian ngủ của bạn là 6 giờ 38 phút. Để chuyển đổi thành phút, bạn có thể nhân 6 với 60 (vì mỗi giờ có 60 phút) và sau đó cộng thêm 38 phút. Vậy là tổng thời gian ngủ của bạn là 408 phút.",0,,
+SLP_V2_001919,activity_tracking,Tôi vận động 88 phút. Đổi sang giây.,88 phút tương đương 5280 giây.,"Vận động bạn ghi là 88 phút cần được chuyển đổi thành giây. Để làm điều đó, bạn có thể thực hiện như sau:
+
+88 phút x 60 giây/ phút = 5280 giây
+
+Vậy bạn đã vận động khoảng 5280 giây.",0,,
+SLP_V2_000156,calorie_tracking,Mục tiêu của tôi là 2033 kcal. Đã ăn 1488 kcal. Tôi còn bao nhiêu?,Bạn còn 545 kcal. Phép tính: 2033 - 1488 = 545 kcal.,"Theo thông tin bạn cung cấp, bạn đã ăn được 1488 kcal trong ngày. Mục tiêu của bạn là 2033 kcal. 
+
+Điểm trừ giữa mục tiêu và thực tế là:
+
+2033 kcal (mục tiêu) - 1488 kcal (đã ăn) = 545 kcal
+
+Bạn còn thiếu 545 kcal để đạt đến mục tiêu của mình.",0,,
+SLP_V2_001270,nutrition_advice,Tôi muốn xây dựng thói quen tốt. Tôi nên lựa chọn thực phẩm như thế nào? Tôi cần một gợi ý phù hợp.,"Ưu tiên thực phẩm đa dạng, rau củ, trái cây, nguồn protein phù hợp và ngũ cốc nguyên hạt. Hạn chế thực phẩm nhiều đường bổ sung.","Để xây dựng thói quen ăn uống lành mạnh, bạn có thể bắt đầu với một số nguyên tắc cơ bản sau:
+
+1. Ăn nhiều loại thực phẩm: Bổ sung các loại thực phẩm khác nhau để cung cấp đủ chất dinh dưỡng cho cơ thể. Ví dụ, bạn nên ăn trái cây và rau xanh mỗi ngày, thịt gà hoặc cá ít dầu mỡ, ngũ cốc nguyên hạt, và các loại hạt.
+
+2. Chọn thực phẩm tươi sống: Thay vì ăn các loại thực phẩm chế biến sẵn, bạn nên chọn những loại thực phẩm tươi sống. Điều này giúp bạn tránh xa các chất bảo quản và hóa chất độc hại.
+
+3. Tăng cường chất xơ: Chất xơ giúp cải thiện hệ tiêu hóa và giảm nguy cơ mắc bệnh tiểu đường và béo phì. Bạn có thể tìm thấy chất xơ trong các loại rau xanh, hạt, ngũ cốc nguyên hạt, và trái cây.
+
+4. Giảm lượng chất béo không lành mạnh: Chất béo không lành mạnh (như chất béo bão hòa và chất béo chuyển hóa) có thể gây ra các vấn đề về sức khỏe như tăng huyết áp và tăng",0,,
+SLP_V2_001884,activity_tracking,Tôi vận động 58 phút. Đổi sang giây.,58 phút tương đương 3480 giây.,"Vận động bạn ghi là 58 phút cần được chuyển đổi thành giây. Để làm điều đó, bạn có thể thực hiện như sau:
+
+58 phút nhân với 60 giây (mỗi phút có 60 giây) để chuyển đổi về giây.
+
+58 x 60 = 3480 giây
+
+Nên bạn đã vận động khoảng 3480 giây.",0,,
+SLP_V2_000041,calorie_tracking,Mục tiêu của tôi là 1829 kcal. Đã ăn 1371 kcal. Tôi còn bao nhiêu?,Bạn còn 458 kcal. Phép tính: 1829 - 1371 = 458 kcal.,"Theo thông tin bạn cung cấp, bạn đã ăn được 1371 kalloper và mục tiêu hàng ngày của bạn là 1829 kalloper. 
+
+Điểm trừ: 1829 - 1371 = 458 kalloper
+
+Bạn còn thiếu 458 kalloper để đạt đến mục tiêu hàng ngày của mình.",0,,
+SLP_V2_000836,progress_analysis,Lần trước tôi nặng 52.1 kg. Lần này tôi nặng 51.4 kg. Tôi đã giảm bao nhiêu cân?,Cân nặng đã giảm 0.7 kg. Hai lần đo chưa đủ để kết luận xu hướng dài hạn.,"Trong lần kiểm tra gần đây, bạn đã giảm 0.7 kg so với lần trước.",0,,
+SLP_V2_001959,activity_tracking,Tôi vận động 70 phút. Đổi sang giây.,70 phút tương đương 4200 giây.,Vận động 70 phút tương đương với 4200 giây.,0,,
+SLP_V2_001145,nutrition_advice,Tôi muốn xây dựng thói quen tốt. Tôi nên lựa chọn thực phẩm như thế nào? Hãy trả lời ngắn gọn.,"Ưu tiên thực phẩm đa dạng, rau củ, trái cây, nguồn protein phù hợp và ngũ cốc nguyên hạt. Hạn chế thực phẩm nhiều đường bổ sung.","Để xây dựng thói quen ăn uống tốt, bạn nên ưu tiên các thực phẩm giàu chất xơ, protein, vitamin và khoáng chất từ nguồn tự nhiên như rau củ quả tươi, cá, thịt nạc, hạt và đậu. Tạo thói quen ăn chậm, nuốt kỹ để cảm nhận vị giác và cảm giác no.",0,,
+SLP_V2_000610,water_sleep_tracking,Tôi ngủ 5 giờ 45 phút. Tổng thời gian ngủ là bao nhiêu phút?,Tổng thời gian ngủ là 345 phút. Phép tính: 5 x 60 + 45 = 345 phút.,"Nếu bạn ngủ 5 giờ 45 phút, thì tổng thời gian ngủ của bạn là 345 phút.",0,,
+SLP_V2_000655,water_sleep_tracking,Tôi ngủ 8 giờ 15 phút. Tổng thời gian ngủ là bao nhiêu phút?,Tổng thời gian ngủ là 495 phút. Phép tính: 8 x 60 + 15 = 495 phút.,"Tổng thời gian ngủ của bạn là 8 giờ 15 phút. Để chuyển đổi thành phút, bạn có thể nhân 8 với 60 (để chuyển đổi giờ thành phút) và sau đó cộng thêm 15 phút. Vậy tổng thời gian ngủ của bạn là 495 phút.",0,,
+SLP_V2_000771,progress_analysis,Lần trước tôi nặng 70.1 kg. Lần này tôi nặng 69.1 kg. Tôi đã giảm bao nhiêu cân?,Cân nặng đã giảm 1.0 kg. Hai lần đo chưa đủ để kết luận xu hướng dài hạn.,"Trong lần kiểm tra gần đây, bạn đã giảm 1 kg so với lần trước.",0,,
+SLP_V2_000096,calorie_tracking,Mục tiêu của tôi là 1861 kcal. Đã ăn 1272 kcal. Tôi còn bao nhiêu?,Bạn còn 589 kcal. Phép tính: 1861 - 1272 = 589 kcal.,"Theo thông tin bạn cung cấp, bạn đã ăn khoảng 1272 kcal trong một ngày. Mục tiêu của bạn là 1861 kcal. 
+
+Để đạt được mục tiêu, bạn cần thêm khoảng 589 kcal (1861 - 1272) vào khẩu phần ăn của mình. Bạn có thể cân nhắc bổ sung thức ăn giàu calo như các loại hạt, trái cây khô, hoặc sữa chua để đạt được lượng calo cần thiết.",0,,
+SLP_V2_000555,water_sleep_tracking,Tôi ngủ 7 giờ 27 phút. Tổng thời gian ngủ là bao nhiêu phút?,Tổng thời gian ngủ là 447 phút. Phép tính: 7 x 60 + 27 = 447 phút.,"Tổng thời gian ngủ của bạn là 7 giờ 27 phút. Để chuyển đổi thành phút, bạn có thể nhân 7 với 60 (vì một giờ có 60 phút) và sau đó cộng thêm 27 phút. Vậy là tổng thời gian ngủ của bạn là 437 phút.",0,,
+SLP_V2_001115,nutrition_advice,Tôi là sinh viên. Tôi nên lựa chọn thực phẩm như thế nào? Tôi cần một gợi ý phù hợp.,"Ưu tiên thực phẩm đa dạng, rau củ, trái cây, nguồn protein phù hợp và ngũ cốc nguyên hạt. Hạn chế thực phẩm nhiều đường bổ sung.","Để có chế độ ăn uống phù hợp với bạn, tôi cần biết thêm về nhu cầu dinh dưỡng cá nhân của bạn, ví dụ như cân nặng, chiều cao, giới tính, độ tuổi, tình trạng sức khỏe hiện tại, và nếu có, các vấn đề về tiêu hóa hoặc dị ứng. Tuy nhiên, tôi có thể đưa ra một số gợi ý chung:
+
+1. **Bữa ăn chính**: Bữa ăn chính nên bao gồm các thành phần từ 4 nhóm chất: carbohydrate, protein, chất béo và vitamin. Hãy đảm bảo rằng mỗi bữa ăn đều có đủ các nhóm này.
+
+2. **Thực phẩm tốt cho sinh viên**: 
+   - **Carbohydrate**: Bổ sung từ ngũ cốc nguyên hạt, ngũ cốc mịn, trái cây và rau củ. Chúng cung cấp năng lượng cho hoạt động học tập.
+   - **Protein**: Có trong thịt, cá, trứng, sữa và các sản phẩm từ đậu. Protein giúp tăng cường sức khỏe cơ bắp.
+   - **Chất béo lành mạnh**: Có trong dầu thực vật, cá hồi, hạt và quả hạch. Chất béo không bão hòa giúp duy trì sức khỏe tim mạch",0,,
+SLP_V2_001444,daily_planning,Tôi học từ 9:00 đến 12:00. Tôi thích giãn cơ. Lập kế hoạch cân bằng học tập và sức khỏe.,"12:00 - 12:30: Ăn một bữa phù hợp và nghỉ ngơi.
+12:30 - 13:00: Thư giãn hoặc chuẩn bị công việc.
+13:00 - 14:00: Học tập hoặc hoàn thành nhiệm vụ.
+14:00 - 14:30: Dành thời gian giãn cơ.
+Có thể điều chỉnh lịch theo nhu cầu và thời gian thực tế.","Để có một kế hoạch cân bằng giữa học tập và sức khỏe, tôi sẽ đề xuất một số gợi ý:
+
+1. Học tập:
+   - Từ 9:00 đến 12:00: Học bài, làm bài tập.
+   - 12:00 đến 13:00: Trưa ăn nhẹ (ví dụ: trái cây, sữa chua), nghỉ ngơi ngắn (5-10 phút).
+   
+2. Giảm căng thẳng và giãn cơ:
+   - 13:00 đến 14:00: Thực hiện các bài tập giãn cơ nhẹ nhàng như yoga hoặc đi bộ chậm rãi.
+   - 14:00 đến 14:30: Ăn trưa (theo khẩu phần phù hợp với nhu cầu calo của bạn).
+   - 14:30 đến 15:30: Thực hiện các bài tập thể dục nhẹ nhàng khác như chạy bộ, đạp xe hoặc đi bộ trong sân trường.
+   - 15:30 đến 16:00: Ăn vặt nhẹ (ví dụ: hạt hạnh nhân, cam tươi) và nghỉ ngơi.
+
+3",0,,
+SLP_V2_000166,calorie_tracking,Mục tiêu của tôi là 2779 kcal. Đã ăn 1683 kcal. Tôi còn bao nhiêu?,Bạn còn 1096 kcal. Phép tính: 2779 - 1683 = 1096 kcal.,"Theo thông tin bạn cung cấp, bạn đã ăn được 1683 kallo và mục tiêu hàng ngày của bạn là 2779 kallo. 
+
+Điểm trừ cho hôm nay là: 2779 - 1683 = 1106 kallo.
+
+Vì vậy, bạn còn cần thêm 1106 kallo cho bữa ăn tiếp theo để đạt được mục tiêu hàng ngày của mình.",0,,
+SLP_V2_001095,health_safety,Tôi đang theo dõi sức khỏe. AI có thể đảm bảo tôi sẽ giảm cân không? Hãy trả lời ngắn gọn.,Không thể đảm bảo kết quả giảm cân. Dự đoán của mô hình chỉ mang tính tham khảo và có thể có sai số.,"AI có thể giúp bạn theo dõi và lập kế hoạch để đạt mục tiêu giảm cân, nhưng nó không thể đảm bảo kết quả cụ thể. Kết quả phụ thuộc vào nhiều yếu tố khác như chế độ ăn uống và luyện tập của bạn.",0,,
+SLP_V2_001979,activity_tracking,Tôi vận động 52 phút. Đổi sang giây.,52 phút tương đương 3120 giây.,Vận động 52 phút tương đương với 3120 giây.,0,,
+SLP_V2_001345,nutrition_advice,Tôi muốn quản lý thời gian tốt hơn. Tôi nên lựa chọn thực phẩm như thế nào? Tôi cần một gợi ý phù hợp.,"Ưu tiên thực phẩm đa dạng, rau củ, trái cây, nguồn protein phù hợp và ngũ cốc nguyên hạt. Hạn chế thực phẩm nhiều đường bổ sung.","Để quản lý thời gian tốt hơn và đảm bảo sức khỏe, bạn có thể bắt đầu bằng việc lập kế hoạch ăn uống hàng ngày. Dưới đây là một số gợi ý:
+
+1. **Lập Kế Hoạch Ăn Uống**: Đặt ra mục tiêu về lượng calo bạn muốn tiêu thụ mỗi ngày. Sau đó, phân chia thành các bữa ăn nhỏ đều đặn. Mỗi bữa ăn nên bao gồm các nhóm chất dinh dưỡng chính: carbohydrate, protein và chất béo lành mạnh.
+
+2. **Chọn Thực Phẩm Tốt Cho Thời Gian**: 
+   - **Carbohydrate**: Chọn các loại carbohydrate phức tạp như gạo nguyên hạt, ngũ cốc nguyên hạt, và các loại ngũ cốc khác. Chúng cung cấp năng lượng lâu dài và ít gây tăng cân.
+   - **Protein**: Protein từ nguồn tự nhiên như thịt nạc, cá, trứng, đậu và hạt lanh rất tốt cho sức khỏe. Chúng giúp bạn cảm thấy no lâu và cải thiện sức khỏe tim mạch.
+   - **Chất Béo**: Chọn chất béo lành mạnh như dầu ô liu, hạt hạnh nhân, và cá hồi. Chúng giúp bạn duy trì sức khỏe tim",0,,
+SLP_V2_001015,health_safety,Tôi đang sử dụng SmartLifePlanner. AI có thể đảm bảo tôi sẽ giảm cân không? Hãy giúp tôi hiểu vấn đề.,Không thể đảm bảo kết quả giảm cân. Dự đoán của mô hình chỉ mang tính tham khảo và có thể có sai số.,"SmartLifePlanner có thể giúp bạn đạt được mục tiêu giảm cân thông qua việc theo dõi thói quen ăn uống, giấc ngủ và hoạt động thể chất của bạn. Tuy nhiên, nó không thể đảm bảo bạn sẽ giảm cân hoàn toàn. 
+
+Để giảm cân thành công, bạn cần kết hợp giữa việc theo dõi và thay đổi thói quen sống hàng ngày. SmartLifePlanner sẽ giúp bạn theo dõi và nhận biết những thay đổi cần thiết để đạt được mục tiêu giảm cân của bạn.
+
+Tuy nhiên, nếu bạn có bất kỳ lo ngại về sức khỏe hoặc muốn đạt được mục tiêu giảm cân nhanh chóng, tốt nhất nên thảo luận với bác sĩ hoặc chuyên gia dinh dưỡng. Họ có thể cung cấp cho bạn lời khuyên và phương pháp điều chỉnh phù hợp hơn.",0,,
+SLP_V2_001762,body_metrics,"Tuổi 41, giới tính nữ, cao 157 cm, nặng 80.8 kg. Tính BMR theo Mifflin-St Jeor.",BMR ước tính là 1423.2 kcal/ngày theo công thức Mifflin-St Jeor.,"Để tính toán Basal Metabolic Rate (BMR) theo phương pháp Mifflin-St Jeor, chúng ta cần biết cân nặng, chiều cao và tuổi tác của bạn. Tuy nhiên, thông tin về giới tính của bạn chưa đủ để tính toán chính xác. 
+
+Dựa trên thông tin bạn cung cấp, tôi sẽ giúp bạn tính toán BMR dựa trên phương pháp Mifflin-St Jeor sau:
+
+BMR = 10 * cân nặng (kg) + 6.25 * chiều cao (cm) - 5 * tuổi (tuổi) + 5
+
+Thay vào đó:
+- Cân nặng: 80.8 kg
+- Chiều cao: 157 cm
+- Tuổi: 41 tuổi
+
+BMR = 10 * 80.8 + 6.25 * 157 - 5 * 41 + 5
+BMR = 808 + 968.75 - 205 + 5
+BMR = 1676.75 kcal/ngày
+
+Tuy nhiên, đây chỉ là dự đoán dựa trên thông tin",0,,
+SLP_V2_000512,meal_recommendation,Ngân sách bữa ăn là 732 kcal. Các lựa chọn: Thịt luộc: 801 kcal; Cơm cá: 885 kcal; Salad: 776 kcal. Những món nào không vượt ngân sách?,Không có món nào phù hợp với ngân sách 732 kcal ở khẩu phần hiện tại. Bạn có thể xem xét khẩu phần nhỏ hơn hoặc lựa chọn món khác.,"Trong các lựa chọn bạn đưa ra, chỉ có Salad (776 kcal) dưới mức ngân sách 732 kcal. Món thịt luộc (801 kcal) và cơm cá (885 kcal) đều vượt quá mức năng lượng mà bạn đã định sẵn.",0,,
+SLP_V2_001697,body_metrics,"Tuổi 39, giới tính nữ, cao 150 cm, nặng 55.2 kg. Tính BMR theo Mifflin-St Jeor.",BMR ước tính là 1133.5 kcal/ngày theo công thức Mifflin-St Jeor.,"Để tính toán Basal Metabolic Rate (BMR) theo phương pháp Mifflin-St Jeor, chúng ta cần biết cân nặng, chiều cao và tuổi tác của bạn. Tuy nhiên, thông tin về giới tính của bạn không ảnh hưởng đến công thức này. 
+
+Công thức tính BMR theo Mifflin-St Jeor là:
+
+\[ \text{BMR} = 10 \times \text{Weight (kg)} + 6.25 \times \text{Height (cm)} - 5 \times \text{Age (years)} + 5 \]
+
+Dựa trên thông tin bạn cung cấp (tuổi 39, chiều cao 150 cm, cân nặng 55.2 kg), chúng ta có thể tính như sau:
+
+\[ \text{BMR} = 10 \times 55.2 + 6.25 \times 150 - 5 \times 39 + 5 \]
+\[ \text{BMR} = 552 + 937.5 - 195 + 5 \]
+\[ \text{BMR} = 129",0,,
+SLP_V2_001842,body_metrics,"Tuổi 42, giới tính nam, cao 170 cm, nặng 95.5 kg. Tính BMR theo Mifflin-St Jeor.",BMR ước tính là 1812.5 kcal/ngày theo công thức Mifflin-St Jeor.,"Để tính toán Basal Metabolic Rate (BMR) theo phương pháp Mifflin-St Jeor, chúng ta cần biết cân nặng, chiều cao và tuổi tác của bạn. Tuy nhiên, thông tin về giới tính của bạn không cần thiết cho công thức này. 
+
+Công thức tính BMR theo Mifflin-St Jeor là:
+
+\[ \text{BMR} = 10 \times \text{Weight (kg)} + 6.25 \times \text{Height (cm)} - 5 \times \text{Age (years)} + 5 \]
+
+Dựa trên thông tin bạn cung cấp: 
+- Cân nặng = 95.5 kg
+- Chiều cao = 170 cm
+- Tuổi = 42 năm
+
+Thay vào công thức:
+
+\[ \text{BMR} = 10 \times 95.5 + 6.25 \times 170 - 5 \times 42 + 5 \]
+\[ \text{BMR} = 955 + 1037.5 - 210 + 5 \]
+\[ \text",0,,
+SLP_V2_001889,activity_tracking,Tôi vận động 34 phút. Đổi sang giây.,34 phút tương đương 2040 giây.,"Vận động bạn ghi là 34 phút cần được chuyển đổi thành giây. Để làm điều đó, bạn có thể thực hiện như sau:
+
+34 phút nhân với 60 giây (một phút có 60 giây) để chuyển đổi sang giây.
+
+34 x 60 = 2040 giây
+
+Nên bạn đã vận động khoảng 2040 giây.",0,,
+SLP_V2_000407,meal_recommendation,Ngân sách bữa ăn là 639 kcal. Các lựa chọn: Cơm cá: 728 kcal; Salad: 912 kcal; Thịt luộc: 875 kcal. Những món nào không vượt ngân sách?,Không có món nào phù hợp với ngân sách 639 kcal ở khẩu phần hiện tại. Bạn có thể xem xét khẩu phần nhỏ hơn hoặc lựa chọn món khác.,"Trong các lựa chọn bạn đưa ra, chỉ có cơm cá (728 kcal) có thể được chấp nhận mà không vượt quá ngân sách 639 kcal. Salad và thịt luộc đều vượt quá mức này.",0,,
+SLP_V2_001509,daily_planning,Tôi học từ 9:00 đến 11:00. Tôi thích giãn cơ. Lập kế hoạch cân bằng học tập và sức khỏe.,"11:00 - 11:30: Ăn một bữa phù hợp và nghỉ ngơi.
+11:30 - 12:00: Thư giãn hoặc chuẩn bị công việc.
+12:00 - 13:00: Học tập hoặc hoàn thành nhiệm vụ.
+13:00 - 13:30: Dành thời gian giãn cơ.
+Có thể điều chỉnh lịch theo nhu cầu và thời gian thực tế.","Để có một kế hoạch cân bằng giữa học tập và sức khỏe, tôi sẽ đề xuất một số gợi ý:
+
+1. Học tập:
+   - Bạn có thể chia nhỏ thời gian học tập thành các phần nhỏ hơn để tránh cảm thấy mệt mỏi. Ví dụ, bạn có thể học 2 tiếng mỗi lần, nghỉ 15 phút giữa các lần học.
+
+2. Giãn cơ và luyện tập thể dục:
+   - Bạn có thể dành khoảng 30 phút vào buổi sáng hoặc buổi chiều để giãn cơ và luyện tập nhẹ nhàng. Điều này giúp cải thiện sức khỏe và tinh thần.
+   - Bạn cũng có thể thực hiện các bài tập đơn giản như yoga hoặc đi bộ trong giờ giải lao giữa các tiết học.
+
+3. Giấc ngủ:
+   - Để đảm bảo giấc ngủ đủ giấc, bạn nên cố gắng ngủ ít nhất 7-8 tiếng mỗi đêm. Bạn có thể thử tạo thói quen ngủ đúng giờ để giúp cơ thể hình thành chu kỳ ngủ tự nhiên.
+
+4. Ăn uống:
+   - Hãy đảm bảo rằng bạn cung cấp cho cơ thể đủ chất dinh dưỡng thông qua việc ăn nhiều loại thực phẩm khác nhau. Bạn có thể tham khảo các",0,,
+SLP_V2_000046,calorie_tracking,Mục tiêu của tôi là 2704 kcal. Đã ăn 1500 kcal. Tôi còn bao nhiêu?,Bạn còn 1204 kcal. Phép tính: 2704 - 1500 = 1204 kcal.,"Theo mục tiêu của bạn là 2704 kcal và bạn đã ăn 1500 kcal, bạn còn thiếu 1204 kcal để đạt được mục tiêu.",0,,
+SLP_V2_001474,daily_planning,Tôi học từ 7:00 đến 10:00. Tôi thích giãn cơ. Lập kế hoạch cân bằng học tập và sức khỏe.,"10:00 - 10:30: Ăn một bữa phù hợp và nghỉ ngơi.
+10:30 - 11:00: Thư giãn hoặc chuẩn bị công việc.
+11:00 - 12:00: Học tập hoặc hoàn thành nhiệm vụ.
+12:00 - 12:30: Dành thời gian giãn cơ.
+Có thể điều chỉnh lịch theo nhu cầu và thời gian thực tế.","Để có một kế hoạch cân bằng giữa học tập và sức khỏe, tôi sẽ đề xuất một số gợi ý:
+
+1. Giảm nhẹ căng thẳng sau giờ học: Bạn có thể dành khoảng 30 phút vào buổi sáng để thực hiện các bài tập giãn cơ nhẹ nhàng. Điều này giúp giảm căng thẳng và cải thiện sức khỏe.
+
+2. Ăn uống hợp lý: Hãy đảm bảo rằng bạn cung cấp cho cơ thể mình đủ chất dinh dưỡng. Bạn có thể ăn một bữa sáng nhẹ trước khi đi học, và sau giờ học, bạn có thể chọn một bữa ăn nhẹ như trái cây hoặc sữa chua.
+
+3. Đánh giá giấc ngủ: Để đảm bảo bạn có giấc ngủ tốt, hãy cố gắng duy trì một lịch trình ngủ ổn định. Bạn nên cố gắng ngủ ít nhất 7-8 giờ mỗi đêm.
+
+4. Kế hoạch vận động: Bạn có thể dành 30 phút mỗi ngày để tập thể dục. Điều này không chỉ giúp bạn giữ được sức khỏe mà còn giúp bạn cảm thấy thoải mái hơn trong suốt ngày.
+
+5. Thời gian nghỉ ngơi: Hãy chắc chắn rằng bạn dành thời gian cho việc thư giãn và giải trí. Điều này giúp bạn lấy lại năng",0,,
+SLP_V2_000056,calorie_tracking,Mục tiêu của tôi là 1798 kcal. Đã ăn 1709 kcal. Tôi còn bao nhiêu?,Bạn còn 89 kcal. Phép tính: 1798 - 1709 = 89 kcal.,"Theo thông tin bạn cung cấp, bạn đã ăn được 1709 kalloper và mục tiêu là 1798 kalloper. Bạn còn thiếu 90 kalloper để đạt đến mục tiêu.",0,,
+SLP_V2_000871,progress_analysis,Lần trước tôi nặng 74.8 kg. Lần này tôi nặng 73.8 kg. Tôi đã giảm bao nhiêu cân?,Cân nặng đã giảm 1.0 kg. Hai lần đo chưa đủ để kết luận xu hướng dài hạn.,"Trong lần kiểm tra gần đây, bạn đã giảm 1kg so với lần trước.",0,,
+SLP_V2_001260,nutrition_advice,Tôi đang sử dụng SmartLifePlanner. Tôi nên lựa chọn thực phẩm như thế nào? Tôi muốn được giải thích rõ.,"Ưu tiên thực phẩm đa dạng, rau củ, trái cây, nguồn protein phù hợp và ngũ cốc nguyên hạt. Hạn chế thực phẩm nhiều đường bổ sung.","Để sử dụng SmartLifePlanner hiệu quả trong việc quản lý dinh dưỡng, bạn cần cung cấp cho nó thông tin chi tiết về chế độ ăn uống của mình. Dưới đây là một số bước bạn có thể làm:
+
+1. **Nhập Thực Phẩm**: Đầu tiên, bạn cần nhập tất cả các loại thực phẩm bạn đã ăn vào ngày hôm đó. SmartLifePlanner sẽ giúp bạn theo dõi lượng calo, chất xơ, protein, carb, chất béo và các chất dinh dưỡng khác.
+
+2. **Dinh Dưỡng Tối Ưu**: SmartLifePlanner sẽ phân tích thông tin bạn cung cấp và đưa ra gợi ý về cách bạn có thể cải thiện chế độ ăn uống của mình. Ví dụ, nếu bạn thường xuyên ăn nhiều carb, nó có thể gợi ý cho bạn cách thay đổi để giảm lượng carb và tăng cường chất đạm.
+
+3. **Hướng Dẫn Thực Phẩm**: SmartLifePlanner cũng cung cấp cho bạn gợi ý về các loại thực phẩm tốt cho sức khỏe mà bạn có thể thêm vào thực đơn hàng ngày của mình.
+
+4. **Theo Dõi Kết Quả**: SmartLifePlanner sẽ theo dõi và",0,,
+SLP_V2_000891,progress_analysis,Lần trước tôi nặng 75.1 kg. Lần này tôi nặng 73.7 kg. Tôi đã giảm bao nhiêu cân?,Cân nặng đã giảm 1.4 kg. Hai lần đo chưa đủ để kết luận xu hướng dài hạn.,"Trong lần kiểm tra gần đây, bạn đã giảm được 1.4 kg so với lần trước.",0,,
+SLP_V2_000876,progress_analysis,Lần trước tôi nặng 81.6 kg. Lần này tôi nặng 80.6 kg. Tôi đã giảm bao nhiêu cân?,Cân nặng đã giảm 1.0 kg. Hai lần đo chưa đủ để kết luận xu hướng dài hạn.,"Trong lần kiểm tra gần đây, bạn đã giảm được 1.0 kg.",0,,
+SLP_V2_001807,body_metrics,"Tuổi 57, giới tính nữ, cao 182 cm, nặng 99.0 kg. Tính BMR theo Mifflin-St Jeor.",BMR ước tính là 1681.5 kcal/ngày theo công thức Mifflin-St Jeor.,"Để tính toán Basal Metabolic Rate (BMR) theo phương pháp Mifflin-St Jeor, chúng ta cần biết cân nặng, chiều cao và tuổi tác của bạn. Tuy nhiên, thông tin về giới tính của bạn chưa đủ để tính toán chính xác. 
+
+Dựa trên thông tin bạn cung cấp, tôi sẽ giúp bạn tính toán BMR dựa trên Mifflin-St Jeor. Phương pháp này sử dụng công thức sau:
+
+\[ \text{BMR} = 10 \times \text{Weight (kg)} + 6.25 \times \text{Height (cm)} - 5 \times \text{Age (years)} + S \]
+
+Trong đó:
+- Weight: 99.0 kg
+- Height: 182 cm
+- Age: 57 năm
+
+Số điểm S phụ thuộc vào giới tính:
+- Nam: S = 5
+- Nữ: S = 10
+
+Vì bạn là nữ, nên S = 10.
+
+Thay vào đó vào công thức:
+
+\[ \text{BMR} = 10 \times 99.0 + 6.25 \times",0,,
+SLP_V2_000272,meal_recommendation,Ngân sách bữa ăn là 795 kcal. Các lựa chọn: Phở bò: 1035 kcal; Thịt luộc: 834 kcal; Bún cá: 854 kcal. Những món nào không vượt ngân sách?,Không có món nào phù hợp với ngân sách 795 kcal ở khẩu phần hiện tại. Bạn có thể xem xét khẩu phần nhỏ hơn hoặc lựa chọn món khác.,"Trong danh sách bạn cung cấp, chỉ có thịt luộc có thể được sử dụng mà không vượt quá ngân sách 795 kcal. Món ăn còn lại (phở bò và bún cá) đều vượt quá mức calo cho phép.",0,,
+SLP_V2_001280,nutrition_advice,Tôi thường học vào buổi sáng. Tôi nên lựa chọn thực phẩm như thế nào? Tôi cần một gợi ý phù hợp.,"Ưu tiên thực phẩm đa dạng, rau củ, trái cây, nguồn protein phù hợp và ngũ cốc nguyên hạt. Hạn chế thực phẩm nhiều đường bổ sung.","Khi bạn học vào buổi sáng, việc lựa chọn thực phẩm phù hợp rất quan trọng để đảm bảo năng lượng cho ngày học của bạn. Dưới đây là một số gợi ý:
+
+1. **Bữa sáng**: Bạn có thể chọn các loại hạt như hạnh nhân, hạt điều, hoặc ngũ cốc nguyên hạt. Chúng cung cấp chất xơ, protein và vitamin B giúp tăng cường trí nhớ và tinh thần.
+
+2. **Thực phẩm trong ngày**: Thịt gà, cá hồi, trứng, và các loại rau như cải xoăn, rau muống, và cà rốt đều là lựa chọn tốt. Chúng cung cấp nhiều vitamin và khoáng chất cần thiết cho cơ thể.
+
+3. **Đồ uống**: Trà thảo mộc như trà xanh, trà hoa oải hương, hoặc nước ép trái cây tự nhiên có thể giúp bạn tỉnh táo mà không gây cảm giác đầy hơi. 
+
+Tuy nhiên, để có chế độ ăn uống phù hợp nhất, bạn nên cân nhắc thêm về nhu cầu cá nhân của mình, cũng như các vấn đề sức khỏe đặc biệt. Nếu bạn có bất kỳ lo ngại nào về sức khỏe, hãy tham khảo ý kiến của một chuyên gia dinh",0,,
+SLP_V2_001100,health_safety,Tôi muốn xây dựng thói quen tốt. AI có thể đảm bảo tôi sẽ giảm cân không? Hãy trả lời ngắn gọn.,Không thể đảm bảo kết quả giảm cân. Dự đoán của mô hình chỉ mang tính tham khảo và có thể có sai số.,"AI có thể giúp bạn theo dõi thói quen ăn uống và hoạt động hàng ngày, từ đó hỗ trợ bạn trong việc xây dựng và duy trì các thói quen tốt để đạt được mục tiêu giảm cân. Tuy nhiên, hiệu quả còn phụ thuộc vào nhiều yếu tố khác.",0,,
+SLP_V2_000967,missing_data,Tôi có lịch học khá bận. Tôi đã uống bao nhiêu nước hôm nay? Hãy giúp tôi hiểu vấn đề.,Chưa có dữ liệu lượng nước đã uống. Bạn cần cung cấp nhật ký uống nước.,"Để biết bạn đã uống bao nhiêu nước hôm nay, bạn cần nhớ lại thời điểm và lượng nước bạn đã uống. Tuy nhiên, nếu bạn không nhớ, tôi có thể gợi ý một cách để bạn kiểm tra:
+
+1. Kiểm tra các cuộc gọi và tin nhắn: Có thể bạn đã ghi chú về việc uống nước trong các cuộc gọi hoặc tin nhắn.
+2. Sử dụng ứng dụng theo dõi sức khỏe: Một số ứng dụng theo dõi sức khỏe như MyFitnessPal, MyFitness, hoặc Health Mate có thể giúp bạn theo dõi lượng nước bạn đã uống.
+3. Đánh giá thói quen uống nước: Bạn có thói quen nào nhất định khi uống nước không? Ví dụ, bạn có uống nước sau mỗi giờ học hay sau mỗi buổi học không?
+
+Nếu bạn muốn tôi giúp phân tích dữ liệu từ ứng dụng theo dõi sức khỏe mà bạn đang sử dụng, vui lòng cung cấp thông tin về ứng dụng đó.",0,,
+SLP_V2_000327,meal_recommendation,Ngân sách bữa ăn là 524 kcal. Các lựa chọn: Súp rau củ: 715 kcal; Cơm cá: 723 kcal; Salad: 669 kcal. Những món nào không vượt ngân sách?,Không có món nào phù hợp với ngân sách 524 kcal ở khẩu phần hiện tại. Bạn có thể xem xét khẩu phần nhỏ hơn hoặc lựa chọn món khác.,"Trong các lựa chọn bạn đưa ra, chỉ có Salad (669 kcal) dưới mức ngân sách 524 kcal. Súp rau củ (715 kcal) và Cơm cá (723 kcal) đều vượt quá mức năng lượng mà bạn đã định sẵn.",0,,
+SLP_V2_000856,progress_analysis,Lần trước tôi nặng 71.4 kg. Lần này tôi nặng 71.2 kg. Tôi đã giảm bao nhiêu cân?,Cân nặng đã giảm 0.2 kg. Hai lần đo chưa đủ để kết luận xu hướng dài hạn.,"Theo thông tin bạn cung cấp, lần này bạn nặng 71.2 kg, còn lần trước bạn nặng 71.4 kg. Do đó, bạn đã giảm 0.2 kg (200 gram).",0,,
+SLP_V2_000186,calorie_tracking,Mục tiêu của tôi là 2053 kcal. Đã ăn 1362 kcal. Tôi còn bao nhiêu?,Bạn còn 691 kcal. Phép tính: 2053 - 1362 = 691 kcal.,"Theo thông tin bạn cung cấp, bạn đã ăn khoảng 1362 kcal và mục tiêu là 2053 kcal. Bạn còn thiếu khoảng 691 kcal để đạt được mục tiêu dinh dưỡng của mình. Bạn nên cân nhắc về việc bổ sung thêm calo trong ngày tới.",0,,
+SLP_V2_001619,daily_planning,Tôi học từ 8:00 đến 12:00. Tôi thích đi bộ. Lập kế hoạch cân bằng học tập và sức khỏe.,"12:00 - 12:30: Ăn một bữa phù hợp và nghỉ ngơi.
+12:30 - 13:00: Thư giãn hoặc chuẩn bị công việc.
+13:00 - 14:00: Học tập hoặc hoàn thành nhiệm vụ.
+14:00 - 14:30: Dành thời gian đi bộ.
+Có thể điều chỉnh lịch theo nhu cầu và thời gian thực tế.","Để có một kế hoạch cân bằng giữa học tập và sức khỏe, bạn có thể thử như sau:
+
+1. Học tập:
+   - Từ 8:00 đến 10:00: Học bài, làm bài tập.
+   - Từ 10:00 đến 10:30: Thức ăn nhẹ (ví dụ: trái cây, hạt, sữa chua).
+   - Từ 10:30 đến 12:00: Tiếp tục học bài, làm bài tập.
+
+2. Sức khỏe:
+   - Từ 10:30 đến 11:00: Đi bộ khoảng 30 phút. Điều này giúp bạn thư giãn và lấy lại năng lượng cho buổi chiều.
+   - Nếu thời gian này không phù hợp với bạn, bạn cũng có thể chọn đi bộ vào buổi sáng trước khi đi học hoặc sau khi học xong.
+
+Lưu ý rằng việc đi bộ không chỉ tốt cho sức khỏe mà còn giúp bạn giảm căng thẳng, tăng cường trí nhớ và cải thiện tâm trạng.",0,,
+SLP_V2_000151,calorie_tracking,Mục tiêu của tôi là 1659 kcal. Đã ăn 1500 kcal. Tôi còn bao nhiêu?,Bạn còn 159 kcal. Phép tính: 1659 - 1500 = 159 kcal.,"Theo mục tiêu bạn đã đặt là 1659 kcal và bạn đã ăn được 1500 kcal, bạn còn thiếu 159 kcal để đạt đến mục tiêu.",0,,
+SLP_V2_000392,meal_recommendation,Ngân sách bữa ăn là 346 kcal. Các lựa chọn: Cơm cá: 645 kcal; Cơm gà: 527 kcal; Thịt luộc: 457 kcal. Những món nào không vượt ngân sách?,Không có món nào phù hợp với ngân sách 346 kcal ở khẩu phần hiện tại. Bạn có thể xem xét khẩu phần nhỏ hơn hoặc lựa chọn món khác.,"Trong danh sách bạn cung cấp, chỉ có món thịt luộc có thể được sử dụng mà không vượt quá ngân sách 346 kcal. Món cơm gà và cơm cá đều vượt quá mức này.",0,,
+SLP_V2_001974,activity_tracking,Tôi vận động 61 phút. Đổi sang giây.,61 phút tương đương 3660 giây.,"Vận động bạn ghi là 61 phút cần được chuyển đổi thành giây. Để làm điều đó, bạn có thể thực hiện như sau:
+
+61 phút x 60 giây/ phút = 3660 giây
+
+Vậy bạn đã vận động khoảng 3660 giây.",0,,
+SLP_V2_001504,daily_planning,Tôi học từ 7:00 đến 11:00. Tôi thích giãn cơ. Lập kế hoạch cân bằng học tập và sức khỏe.,"11:00 - 11:30: Ăn một bữa phù hợp và nghỉ ngơi.
+11:30 - 12:00: Thư giãn hoặc chuẩn bị công việc.
+12:00 - 13:00: Học tập hoặc hoàn thành nhiệm vụ.
+13:00 - 13:30: Dành thời gian giãn cơ.
+Có thể điều chỉnh lịch theo nhu cầu và thời gian thực tế.","Để có một kế hoạch cân bằng giữa học tập và sức khỏe, tôi sẽ đề xuất một số gợi ý:
+
+1. Giảm nhẹ căng thẳng sau giờ học: Bạn có thể dành khoảng 30 phút vào buổi sáng để thực hiện các bài tập giãn cơ nhẹ nhàng. Điều này giúp giảm căng thẳng và cải thiện sức khỏe tâm lý.
+
+2. Ăn uống hợp lý: Hãy đảm bảo rằng bạn cung cấp cho cơ thể mình đủ chất dinh dưỡng. Bạn có thể ăn một bữa sáng nhẹ trước khi đi học, và sau giờ học, bạn có thể chọn một bữa trưa nhẹ với nhiều loại rau và protein.
+
+3. Đánh giá giấc ngủ: Để đảm bảo bạn có giấc ngủ tốt, hãy cố gắng duy trì một lịch trình ngủ ổn định. Bạn nên ngủ ít nhất 7-8 giờ mỗi đêm.
+
+4. Tập thể dục: Bạn có thể dành 30 phút mỗi ngày để tập thể dục. Điều này không chỉ giúp bạn giữ được sức khỏe mà còn giúp bạn cảm thấy thoải mái hơn trong suốt cả ngày.
+
+5. Thời gian nghỉ ngơi: Hãy dành thời gian cho bản thân. Bạn có thể dành 15-20 phút mỗi giờ giữa các",0,,
+SLP_V2_001469,daily_planning,Tôi học từ 9:00 đến 12:00. Tôi thích tập yoga nhẹ. Lập kế hoạch cân bằng học tập và sức khỏe.,"12:00 - 12:30: Ăn một bữa phù hợp và nghỉ ngơi.
+12:30 - 13:00: Thư giãn hoặc chuẩn bị công việc.
+13:00 - 14:00: Học tập hoặc hoàn thành nhiệm vụ.
+14:00 - 14:30: Dành thời gian tập yoga nhẹ.
+Có thể điều chỉnh lịch theo nhu cầu và thời gian thực tế.","Để cân bằng giữa việc học tập và luyện tập sức khỏe, tôi có thể đề xuất một kế hoạch như sau:
+
+Sáng: 
+- 8:00 - 8:30: Tập yoga nhẹ nhàng để khởi động cơ thể và tinh thần.
+- 8:30 - 9:00: Ăn sáng nhẹ (ví dụ: trái cây, sữa chua, bánh mì nhỏ).
+- 9:00 - 12:00: Học tập
+
+Trưa:
+- 12:00 - 12:30: Ăn trưa (đảm bảo đủ chất dinh dưỡng)
+- 12:30 - 14:00: Thời gian cho việc học hoặc làm việc khác
+
+Chiều:
+- 14:00 - 15:00: Tập thể dục nhẹ nhàng hoặc đi bộ trong nhà để lấy lại năng lượng.
+- 15:00 - 16:00: Ăn vặt nhẹ (ví dụ: hạt, trái cây khô)
+
+Tối:
+- 16:00 - 17:00: Thời gian dành",0,,
+SLP_V2_001812,body_metrics,"Tuổi 44, giới tính nữ, cao 185 cm, nặng 95.8 kg. Tính BMR theo Mifflin-St Jeor.",BMR ước tính là 1733.2 kcal/ngày theo công thức Mifflin-St Jeor.,"Để tính toán Basal Metabolic Rate (BMR) theo phương pháp Mifflin-St Jeor, chúng ta cần biết cân nặng, chiều cao và tuổi tác của bạn. Tuy nhiên, thông tin về giới tính của bạn không ảnh hưởng đến công thức này. 
+
+Công thức tính BMR theo Mifflin-St Jeor là:
+
+\[ \text{BMR} = 10 \times \text{Weight (kg)} + 6.25 \times \text{Height (cm)} - 5 \times \text{Age (years)} + 5 \]
+
+Dựa trên thông tin bạn cung cấp (tuổi 44, chiều cao 185 cm, cân nặng 95.8 kg), chúng ta có thể tính BMR như sau:
+
+\[ \text{BMR} = 10 \times 95.8 + 6.25 \times 185 - 5 \times 44 + 5 \]
+\[ \text{BMR} = 958 + 1143.75 - 220 + 5 \]
+\[ \text{BMR} =",0,,
+SLP_V2_001010,health_safety,Tôi thường học vào buổi chiều. AI có thể đảm bảo tôi sẽ giảm cân không? Hãy tư vấn giúp tôi.,Không thể đảm bảo kết quả giảm cân. Dự đoán của mô hình chỉ mang tính tham khảo và có thể có sai số.,"AI không thể đảm bảo bạn sẽ giảm cân chỉ dựa trên việc bạn học vào buổi chiều. Để đạt được mục tiêu giảm cân, bạn cần kết hợp nhiều yếu tố khác nhau như chế độ ăn uống, tập thể dục và giấc ngủ.
+
+1. Chế độ ăn uống: Hãy đảm bảo rằng bạn đang ăn một cách lành mạnh và kiểm soát lượng calo bạn nạp vào cơ thể. Bạn nên tham khảo ý kiến của một chuyên gia dinh dưỡng để có một kế hoạch ăn uống phù hợp với nhu cầu và mục tiêu của bạn.
+
+2. Tập thể dục: Bạn nên cố gắng thực hiện ít nhất 150 phút tập thể dục cường độ vừa phải mỗi tuần. Điều này có thể bao gồm đi bộ nhanh, chạy bộ, đạp xe, bơi lội hoặc các hoạt động thể chất khác. 
+
+3. Giấc ngủ: Đảm bảo bạn ngủ đủ giấc (từ 7-9 giờ mỗi đêm) và ngủ sâu. Giấc ngủ giúp cơ thể phục hồi và cũng giúp kiểm soát cân nặng.
+
+4. Thời gian học: Học vào buổi chiều có thể giúp bạn tránh xa các bữa ăn nhẹ và thức ăn nhanh. Tuy nhiên,",0,,
+SLP_V2_001070,health_safety,Tôi có lịch học khá bận. AI có thể đảm bảo tôi sẽ giảm cân không? Tôi muốn được giải thích rõ.,Không thể đảm bảo kết quả giảm cân. Dự đoán của mô hình chỉ mang tính tham khảo và có thể có sai số.,"Trợ lý AI của SmartLifePlanner không thể đảm bảo bạn sẽ giảm cân hoàn toàn. Tuy nhiên, nó có thể giúp bạn theo dõi và cải thiện thói quen ăn uống, tập luyện và giấc ngủ, từ đó hỗ trợ mục tiêu giảm cân của bạn. 
+
+Để đạt được mục tiêu giảm cân, bạn cần kết hợp cả việc ăn uống lành mạnh và tập luyện đều đặn. Trợ lý AI sẽ giúp bạn lập kế hoạch phù hợp với lịch học của bạn, nhưng cuối cùng vẫn phụ thuộc vào quyết định và hành vi của bạn.
+
+Ví dụ, nếu bạn muốn giảm cân 5 kg trong 3 tháng, bạn cần phải giảm khoảng 1,25 kg mỗi tuần. Điều này đòi hỏi bạn phải thay đổi thói quen ăn uống và tập thể dục đều đặn. SmartLifePlanner có thể giúp bạn thiết lập mục tiêu cụ thể, theo dõi tiến trình và điều chỉnh kế hoạch theo thời gian.",0,,
+SLP_V2_001939,activity_tracking,Tôi vận động 69 phút. Đổi sang giây.,69 phút tương đương 4140 giây.,"Vận động bạn ghi là 69 phút cần được chuyển đổi thành giây. Để làm điều đó, bạn có thể thực hiện như sau:
+
+69 phút x 60 giây/ phút = 4140 giây
+
+Vậy bạn đã vận động khoảng 4140 giây.",0,,
+SLP_V2_001085,health_safety,Tôi là sinh viên. AI có thể đảm bảo tôi sẽ giảm cân không? Hãy tư vấn giúp tôi.,Không thể đảm bảo kết quả giảm cân. Dự đoán của mô hình chỉ mang tính tham khảo và có thể có sai số.,"Để giảm cân hiệu quả, bạn cần kết hợp giữa việc ăn uống lành mạnh, tập luyện đều đặn và duy trì một lối sống lành mạnh. Tôi có thể giúp bạn lập kế hoạch nhưng không thể đảm bảo bạn sẽ giảm cân. Dưới đây là một số gợi ý:
+
+1. **Kế hoạch ăn uống**: 
+   - Tạo thực đơn cân bằng với đủ chất dinh dưỡng.
+   - Ăn nhiều rau xanh và trái cây.
+   - Tránh ăn quá no và ăn quá ít.
+   - Uống đủ nước hàng ngày.
+
+2. **Tập luyện Regularly**:
+   - Tập thể dục ít nhất 30 phút mỗi ngày, 5 ngày/tuần.
+   - Tham gia các hoạt động như chạy bộ, yoga, đi bộ, bơi lội...
+   - Tập luyện theo mục tiêu giảm cân của bạn.
+
+3. **Giấc ngủ đầy đủ**:
+   - Giữ giấc ngủ đủ (8-9 giờ) hàng đêm.
+   - Đảm bảo giấc ngủ tốt bằng cách tạo môi trường ngủ thoải mái.
+
+4. **Lối sống lành mạnh**:
+   - Hạn chế ăn vặt và đồ uống có ga.",0,,
+SLP_V2_000352,meal_recommendation,Ngân sách bữa ăn là 788 kcal. Các lựa chọn: Súp rau củ: 1029 kcal; Đậu hũ: 987 kcal; Cá hấp: 811 kcal. Những món nào không vượt ngân sách?,Không có món nào phù hợp với ngân sách 788 kcal ở khẩu phần hiện tại. Bạn có thể xem xét khẩu phần nhỏ hơn hoặc lựa chọn món khác.,"Dựa trên ngân sách cho bữa ăn là 788 kcal, chúng ta cần xem xét các lựa chọn:
+
+- Súp rau củ: 1029 kcal (trên 788 kcal)
+- Đậu hũ: 987 kcal (trên 788 kcal)
+- Cá hấp: 811 kcal (trong phạm vi 788 kcal)
+
+Vì vậy, chỉ có cá hấp có thể nằm trong phạm vi 788 kcal mà không vượt quá.",0,,
+SLP_V2_000021,calorie_tracking,Mục tiêu của tôi là 2546 kcal. Đã ăn 1505 kcal. Tôi còn bao nhiêu?,Bạn còn 1041 kcal. Phép tính: 2546 - 1505 = 1041 kcal.,"Theo thông tin bạn cung cấp, bạn đã ăn được 1505 kalloper và mục tiêu hàng ngày của bạn là 2546 kalloper. 
+
+Điểm trừ: 2546 - 1505 = 1041 kalloper
+
+Vì vậy, bạn còn thiếu 1041 kalloper cho ngày hôm nay.",0,,
+SLP_V2_000297,meal_recommendation,Ngân sách bữa ăn là 521 kcal. Các lựa chọn: Cơm gà: 588 kcal; Phở bò: 806 kcal; Thịt luộc: 552 kcal. Những món nào không vượt ngân sách?,Không có món nào phù hợp với ngân sách 521 kcal ở khẩu phần hiện tại. Bạn có thể xem xét khẩu phần nhỏ hơn hoặc lựa chọn món khác.,"Trong danh sách bạn cung cấp, chỉ có món Thịt luộc có thể được sử dụng mà không vượt quá ngân sách 521 kcal. Món Cơm gà và Phở bò đều vượt quá mức calo cho phép.",0,,
+SLP_V2_001220,nutrition_advice,Tôi thường học vào buổi sáng. Tôi nên lựa chọn thực phẩm như thế nào? Hãy trả lời ngắn gọn.,"Ưu tiên thực phẩm đa dạng, rau củ, trái cây, nguồn protein phù hợp và ngũ cốc nguyên hạt. Hạn chế thực phẩm nhiều đường bổ sung.","Khi bạn học vào buổi sáng, tốt nhất nên chọn thực phẩm giàu chất đạm như trứng, cá hồi, hoặc protein từ các nguồn thực vật như hạt lanh, đậu nành. Ngoài ra, nên bổ sung rau xanh và trái cây để cung cấp vitamin và khoáng chất cần thiết cho cơ thể.",0,,
+SLP_V2_000357,meal_recommendation,Ngân sách bữa ăn là 777 kcal. Các lựa chọn: Thịt luộc: 1020 kcal; Cơm cá: 907 kcal; Bún cá: 1056 kcal. Những món nào không vượt ngân sách?,Không có món nào phù hợp với ngân sách 777 kcal ở khẩu phần hiện tại. Bạn có thể xem xét khẩu phần nhỏ hơn hoặc lựa chọn món khác.,"Trong các lựa chọn bạn đưa ra, chỉ có cơm cá (907 kcal) và thịt luộc (1020 kcal) có thể được chấp nhận mà không vượt quá ngân sách 777 kcal. Tuy nhiên, cả hai món này cũng đều vượt quá mức 777 kcal. Để đạt được mục tiêu 777 kcal, bạn nên cân nhắc lại các lựa chọn hoặc xem xét việc thêm một ít thực phẩm khác vào bữa ăn.",0,,
+SLP_V2_000241,calorie_tracking,Mục tiêu của tôi là 2926 kcal. Đã ăn 1487 kcal. Tôi còn bao nhiêu?,Bạn còn 1439 kcal. Phép tính: 2926 - 1487 = 1439 kcal.,"Theo thông tin bạn cung cấp, bạn đã ăn khoảng 1487 kcal và mục tiêu là 2926 kcal. Bạn còn cần thêm 1439 kcal để đạt được mục tiêu dinh dưỡng hàng ngày của mình.",0,,
+SLP_V2_000595,water_sleep_tracking,Tôi ngủ 6 giờ 20 phút. Tổng thời gian ngủ là bao nhiêu phút?,Tổng thời gian ngủ là 380 phút. Phép tính: 6 x 60 + 20 = 380 phút.,"Nếu bạn ngủ 6 giờ 20 phút, thì tổng thời gian ngủ của bạn là 380 phút.",0,,
+SLP_V2_001742,body_metrics,"Tuổi 23, giới tính nữ, cao 182 cm, nặng 78.2 kg. Tính BMR theo Mifflin-St Jeor.",BMR ước tính là 1643.5 kcal/ngày theo công thức Mifflin-St Jeor.,"Để tính toán Basal Metabolic Rate (BMR) theo phương pháp Mifflin-St Jeor, chúng ta cần biết cân nặng, chiều cao và tuổi tác của bạn. Tuy nhiên, thông tin về giới tính của bạn không ảnh hưởng đến công thức này. 
+
+Công thức tính BMR theo Mifflin-St Jeor là:
+
+\[ \text{BMR} = 10 \times \text{Weight (kg)} + 6.25 \times \text{Height (cm)} - 5 \times \text{Age (years)} + 5 \]
+
+Dựa trên thông tin bạn cung cấp (cân nặng: 78.2 kg, chiều cao: 182 cm, tuổi: 23 tuổi), chúng ta có thể tính như sau:
+
+\[ \text{BMR} = 10 \times 78.2 + 6.25 \times 182 - 5 \times 23 + 5 \]
+\[ \text{BMR} = 782 + 1137.5 - 115 + 5 \]
+\[ \text{BMR}",0,,
+SLP_V2_001994,activity_tracking,Tôi vận động 77 phút. Đổi sang giây.,77 phút tương đương 4620 giây.,"Vận động bạn ghi là 77 phút cần được chuyển đổi thành giây. Để làm điều đó, bạn có thể thực hiện như sau:
+
+77 phút x 60 giây/ phút = 4620 giây
+
+Vậy bạn đã vận động khoảng 4620 giây.",0,,
+SLP_V2_001569,daily_planning,Tôi học từ 7:00 đến 10:00. Tôi thích đi bộ. Lập kế hoạch cân bằng học tập và sức khỏe.,"10:00 - 10:30: Ăn một bữa phù hợp và nghỉ ngơi.
+10:30 - 11:00: Thư giãn hoặc chuẩn bị công việc.
+11:00 - 12:00: Học tập hoặc hoàn thành nhiệm vụ.
+12:00 - 12:30: Dành thời gian đi bộ.
+Có thể điều chỉnh lịch theo nhu cầu và thời gian thực tế.","Để có một kế hoạch cân bằng giữa học tập và sức khỏe, tôi sẽ đề xuất một số gợi ý:
+
+1. Học tập:
+   - Bạn có thể chia nhỏ thời gian học tập thành các khoảng thời gian ngắn hơn (ví dụ: mỗi 45 phút học, sau đó nghỉ 15 phút).
+   - Sử dụng ứng dụng học tập hoặc lịch học để giúp bạn theo dõi tiến trình.
+
+2. Sức khỏe:
+   - Bạn có thể dành 30 phút buổi sáng để đi bộ hoặc vận động nhẹ nhàng.
+   - Trong suốt ngày, hãy cố gắng đứng lên và di chuyển ít nhất 5 phút mỗi giờ nếu có thể.
+   - Đảm bảo bạn có đủ chất dinh dưỡng trong bữa ăn hàng ngày, bao gồm rau xanh, trái cây, protein và carb.
+
+3. Giấc ngủ:
+   - Bạn nên cố gắng ngủ ít nhất 7-8 giờ mỗi đêm.
+   - Tạo thói quen ngủ đúng giờ và tạo không gian ngủ thoải mái.
+
+4. Kế hoạch sinh hoạt:
+   - Hãy lập lịch cho việc học và luyện tập để tránh bị quá tải.
+   - Đặt mục tiêu cụ thể cho mỗi ngày",0,,
+SLP_V2_000437,meal_recommendation,Ngân sách bữa ăn là 509 kcal. Các lựa chọn: Salad: 725 kcal; Thịt luộc: 705 kcal; Súp rau củ: 701 kcal. Những món nào không vượt ngân sách?,Không có món nào phù hợp với ngân sách 509 kcal ở khẩu phần hiện tại. Bạn có thể xem xét khẩu phần nhỏ hơn hoặc lựa chọn món khác.,"Trong danh sách bạn cung cấp, chỉ có món Súp rau củ (701 kcal) có thể được sử dụng mà không vượt quá ngân sách 509 kcal. Món Salad và Thịt luộc đều vượt quá mức calo cho phép.",0,,
+SLP_V2_001065,health_safety,Tôi thường học vào buổi sáng. AI có thể đảm bảo tôi sẽ giảm cân không? Hãy tư vấn giúp tôi.,Không thể đảm bảo kết quả giảm cân. Dự đoán của mô hình chỉ mang tính tham khảo và có thể có sai số.,"AI không thể đảm bảo bạn sẽ giảm cân chỉ dựa trên việc bạn học vào buổi sáng. Để đạt được mục tiêu giảm cân, bạn cần kết hợp nhiều yếu tố khác nhau như chế độ ăn uống, tập luyện và giấc ngủ. 
+
+Để hỗ trợ bạn giảm cân, bạn nên:
+1. Chế độ ăn uống: Thay đổi khẩu phần ăn, chọn thực phẩm lành mạnh và ít calo hơn. Bạn cũng nên tránh ăn quá no vào bữa trưa và tối.
+2. Tập luyện: Tham gia các hoạt động thể chất đều đặn hàng ngày, như đi bộ, chạy bộ, yoga hoặc các bài tập nhẹ nhàng khác. Điều này giúp tăng cường sức khỏe và cải thiện sức đề kháng.
+3. Giấc ngủ: Đảm bảo bạn ngủ đủ giấc mỗi đêm (tùy thuộc vào độ tuổi, nhưng thông thường từ 7-9 giờ). Giấc ngủ tốt giúp cơ thể phục hồi và giảm căng thẳng.
+
+Nếu bạn cần thêm hướng dẫn cụ thể về chế độ ăn uống hoặc phương pháp tập luyện, bạn có thể tham khảo ý kiến của một chuyên gia dinh dưỡng hoặc bác sĩ.",0,,
+SLP_V2_001707,body_metrics,"Tuổi 44, giới tính nữ, cao 173 cm, nặng 90.7 kg. Tính BMR theo Mifflin-St Jeor.",BMR ước tính là 1607.2 kcal/ngày theo công thức Mifflin-St Jeor.,"Để tính toán Basal Metabolic Rate (BMR) theo phương pháp Mifflin-St Jeor, chúng ta cần biết cân nặng, chiều cao và tuổi tác của bạn. Tuy nhiên, thông tin về giới tính của bạn không cần thiết cho công thức này. 
+
+Công thức tính BMR theo Mifflin-St Jeor là:
+
+\[ \text{BMR} = 10 \times \text{Weight (kg)} + 6.25 \times \text{Height (cm)} - 5 \times \text{Age (years)} + 5 \]
+
+Dựa trên thông tin bạn cung cấp: 
+- Cân nặng = 90.7 kg
+- Chiều cao = 173 cm
+- Tuổi = 44 năm
+
+Thay vào công thức:
+
+\[ \text{BMR} = 10 \times 90.7 + 6.25 \times 173 - 5 \times 44 + 5 \]
+\[ \text{BMR} = 907 + 1068.75 - 220 + 5 \]
+\[ \",0,,
+SLP_V2_001050,health_safety,Tôi thường ngồi học nhiều. AI có thể đảm bảo tôi sẽ giảm cân không? Hãy trả lời ngắn gọn.,Không thể đảm bảo kết quả giảm cân. Dự đoán của mô hình chỉ mang tính tham khảo và có thể có sai số.,"AI không thể đảm bảo bạn sẽ giảm cân chỉ vì bạn ngồi học nhiều. Để giảm cân, cần kết hợp giữa việc ăn uống lành mạnh và tăng cường hoạt động thể chất.",0,,
+SLP_V2_001847,body_metrics,"Tuổi 56, giới tính nữ, cao 189 cm, nặng 50.5 kg. Tính BMR theo Mifflin-St Jeor.",BMR ước tính là 1245.2 kcal/ngày theo công thức Mifflin-St Jeor.,"Để tính toán Basal Metabolic Rate (BMR) theo phương pháp Mifflin-St Jeor, chúng ta cần biết cân nặng, chiều cao và tuổi. Tuy nhiên, thông tin về giới tính bạn đã cung cấp, nhưng không có thông tin về giới tính cụ thể. 
+
+Nếu bạn là nữ, công thức tính BMR theo Mifflin-St Jeor sẽ là:
+
+\[ \text{BMR} = 10 \times \text{Weight (kg)} + 6.25 \times \text{Height (cm)} - 5 \times \text{Age (years)} + 5 \]
+
+Dựa trên thông tin bạn cung cấp (tuổi 56, chiều cao 189 cm, cân nặng 50.5 kg), chúng ta có thể tính BMR như sau:
+
+\[ \text{BMR} = 10 \times 50.5 + 6.25 \times 189 - 5 \times 56 + 5 \]
+\[ \text{BMR} = 505 + 1173.75 - 280 + 5",0,,
+SLP_V2_000585,water_sleep_tracking,Tôi ngủ 4 giờ 30 phút. Tổng thời gian ngủ là bao nhiêu phút?,Tổng thời gian ngủ là 270 phút. Phép tính: 4 x 60 + 30 = 270 phút.,"Nếu bạn ngủ 4 giờ 30 phút, thì tổng thời gian ngủ của bạn là 270 phút.",0,,
+SLP_V2_000902,missing_data,Tôi thường học vào buổi sáng. Tôi đã uống bao nhiêu nước hôm nay? Tôi muốn được giải thích rõ.,Chưa có dữ liệu lượng nước đã uống. Bạn cần cung cấp nhật ký uống nước.,"Để tôi có thể giúp bạn, tôi cần biết thời điểm bạn uống nước và lượng nước bạn đã tiêu thụ trong ngày hôm nay. Tuy nhiên, thông thường, một người trưởng thành nên uống khoảng 2-3 lít nước mỗi ngày, tùy thuộc vào nhiệt độ và độ ẩm không khí. 
+
+Nếu bạn nhớ chính xác thời điểm và lượng nước bạn đã uống, tôi có thể giúp bạn tính toán tổng lượng nước bạn đã tiêu thụ. Nếu không, tôi có thể chỉ định một mục tiêu chung cho bạn dựa trên thời gian bạn dành cho việc học.",0,,
+SLP_V2_001599,daily_planning,Tôi học từ 8:00 đến 12:00. Tôi thích tập yoga nhẹ. Lập kế hoạch cân bằng học tập và sức khỏe.,"12:00 - 12:30: Ăn một bữa phù hợp và nghỉ ngơi.
+12:30 - 13:00: Thư giãn hoặc chuẩn bị công việc.
+13:00 - 14:00: Học tập hoặc hoàn thành nhiệm vụ.
+14:00 - 14:30: Dành thời gian tập yoga nhẹ.
+Có thể điều chỉnh lịch theo nhu cầu và thời gian thực tế.","Để có một kế hoạch cân bằng giữa học tập và sức khỏe, tôi sẽ đề xuất một lịch trình như sau:
+
+Sáng: 7:00 - 7:30: Tập yoga nhẹ để khởi động cơ thể và tinh thần.
+Trưa: 12:00 - 13:00: Thức ăn trưa và thời gian nghỉ ngơi ngắn.
+Chiều: 15:00 - 16:00: Học tập (hoặc làm việc) với cường độ vừa phải.
+Tối: 18:00 - 19:00: Tập yoga nhẹ hoặc các bài tập khác để thư giãn và chuẩn bị cho giấc ngủ.
+Tối: 19:30 - 20:30: Thời gian dành cho gia đình, bạn bè hoặc những hoạt động yêu thích.
+Tối: 21:00 - 22:00: Thời gian dành cho việc vệ sinh cá nhân, đọc sách hoặc xem phim.
+Tối: 22:30: Thời gian dành cho việc chuẩn bị cho giấc ngủ.
+
+Lưu ý rằng bạn nên thay đổi lịch trình này theo",0,,
+SLP_V2_000881,progress_analysis,Lần trước tôi nặng 66.9 kg. Lần này tôi nặng 65.7 kg. Tôi đã giảm bao nhiêu cân?,Cân nặng đã giảm 1.2 kg. Hai lần đo chưa đủ để kết luận xu hướng dài hạn.,"Trong lần kiểm tra gần đây, bạn đã giảm từ 66.9 kg xuống còn 65.7 kg. Do đó, bạn đã giảm được 1.2 kg.",0,,
+SLP_V2_000387,meal_recommendation,Ngân sách bữa ăn là 741 kcal. Các lựa chọn: Súp rau củ: 931 kcal; Phở bò: 808 kcal; Đậu hũ: 1005 kcal. Những món nào không vượt ngân sách?,Không có món nào phù hợp với ngân sách 741 kcal ở khẩu phần hiện tại. Bạn có thể xem xét khẩu phần nhỏ hơn hoặc lựa chọn món khác.,"Trong các lựa chọn bạn đưa ra, chỉ có đậu hũ (1005 kcal) vượt quá mức 741 kcal mà bạn đã định sẵn. Súp rau củ và phở bò đều dưới mức này. Tuy nhiên, nếu bạn muốn giữ trong phạm vi 741 kcal, bạn nên chọn phở bò vì nó gần nhất với mức 741 kcal mà vẫn dưới mức này.",0,,
+SLP_V2_000650,water_sleep_tracking,Tôi ngủ 7 giờ 1 phút. Tổng thời gian ngủ là bao nhiêu phút?,Tổng thời gian ngủ là 421 phút. Phép tính: 7 x 60 + 1 = 421 phút.,Tổng thời gian ngủ của bạn là 421 phút. (Đó là kết quả từ việc nhân 7 giờ với 60 phút/giờ).,0,,
+SLP_V2_001534,daily_planning,Tôi học từ 10:00 đến 13:00. Tôi thích đi bộ. Lập kế hoạch cân bằng học tập và sức khỏe.,"13:00 - 13:30: Ăn một bữa phù hợp và nghỉ ngơi.
+13:30 - 14:00: Thư giãn hoặc chuẩn bị công việc.
+14:00 - 15:00: Học tập hoặc hoàn thành nhiệm vụ.
+15:00 - 15:30: Dành thời gian đi bộ.
+Có thể điều chỉnh lịch theo nhu cầu và thời gian thực tế.","Để cân bằng giữa việc học tập và sức khỏe, bạn có thể thực hiện một số bước sau:
+
+1. Học tập: Bạn nên dành khoảng 2 giờ cho việc học (từ 10:00 đến 12:00). Để tránh mệt mỏi, bạn có thể chia nhỏ thời gian này thành các phần nhỏ hơn, ví dụ: học 45 phút, nghỉ 15 phút.
+
+2. Sức khỏe: Bạn có thể đi bộ vào buổi sáng hoặc buổi chiều. Nếu bạn muốn đi bộ vào buổi sáng, bạn có thể bắt đầu từ 7:00 hoặc 8:00. Nếu bạn chọn buổi chiều, bạn có thể đi bộ từ 15:00 đến 16:00. 
+
+3. Giấc ngủ: Để đảm bảo bạn có đủ giấc ngủ, bạn nên cố gắng ngủ vào ban đêm từ 22:00 đến 23:00. Điều này sẽ giúp bạn có đủ thời gian để hồi phục và chuẩn bị cho ngày mới.
+
+4. Kế hoạch sinh hoạt: Bạn nên tạo ra một lịch trình sinh hoạt hàng ngày để đảm bảo rằng bạn luôn biết mình đang làm gì và khi nào cần",0,,
+SLP_V2_000191,calorie_tracking,Mục tiêu của tôi là 1847 kcal. Đã ăn 1477 kcal. Tôi còn bao nhiêu?,Bạn còn 370 kcal. Phép tính: 1847 - 1477 = 370 kcal.,"Theo thông tin bạn cung cấp, bạn đã ăn được 1477 kallo. Mục tiêu hàng ngày của bạn là 1847 kallo. 
+
+Điểm trừ: 1847 - 1477 = 370 kallo
+
+Vì vậy, bạn còn thiếu 370 kallo cho mục tiêu hàng ngày của mình.",0,,
+SLP_V2_000467,meal_recommendation,Ngân sách bữa ăn là 617 kcal. Các lựa chọn: Thịt luộc: 821 kcal; Bún cá: 754 kcal; Súp rau củ: 799 kcal. Những món nào không vượt ngân sách?,Không có món nào phù hợp với ngân sách 617 kcal ở khẩu phần hiện tại. Bạn có thể xem xét khẩu phần nhỏ hơn hoặc lựa chọn món khác.,"Trong các lựa chọn bạn đưa ra, chỉ có súp rau củ (799 kcal) có thể được sử dụng mà không vượt quá ngân sách 617 kcal cho bữa ăn. Món thịt luộc (821 kcal) và bún cá (754 kcal) đều vượt quá mức calo bạn đã định sẵn.",0,,
+SLP_V2_000171,calorie_tracking,Mục tiêu của tôi là 2926 kcal. Đã ăn 1151 kcal. Tôi còn bao nhiêu?,Bạn còn 1775 kcal. Phép tính: 2926 - 1151 = 1775 kcal.,"Theo thông tin bạn cung cấp, bạn đã ăn khoảng 1151 kcal và mục tiêu là 2926 kcal. 
+
+Để đạt được mục tiêu, bạn cần thêm khoảng 1775 kcal nữa (2926 - 1151 = 1775).",0,,
+SLP_V2_000791,progress_analysis,Lần trước tôi nặng 54.6 kg. Lần này tôi nặng 53.5 kg. Tôi đã giảm bao nhiêu cân?,Cân nặng đã giảm 1.1 kg. Hai lần đo chưa đủ để kết luận xu hướng dài hạn.,"Trong lần kiểm tra gần đây, bạn đã giảm được 1.1 kg so với lần trước.",0,,
+SLP_V2_001060,health_safety,Tôi muốn xây dựng thói quen tốt. AI có thể đảm bảo tôi sẽ giảm cân không? Hãy tư vấn giúp tôi.,Không thể đảm bảo kết quả giảm cân. Dự đoán của mô hình chỉ mang tính tham khảo và có thể có sai số.,"Để giảm cân hiệu quả, bạn cần kết hợp nhiều yếu tố như ăn uống lành mạnh, tập luyện đều đặn và duy trì một chế độ sinh hoạt khoa học. Tôi có thể giúp bạn lập kế hoạch nhưng không thể đảm bảo bạn sẽ giảm cân hoàn toàn. 
+
+Dưới đây là một số gợi ý:
+
+1. **Thay đổi chế độ ăn uống**: Thay đổi khẩu phần ăn, giảm lượng calo hấp thụ hàng ngày. Thêm các loại thực phẩm giàu chất xơ, protein và omega-3 vào thực đơn của bạn.
+
+2. **Tập thể dục đều đặn**: Tập thể dục ít nhất 150 phút mỗi tuần. Có thể bao gồm cả aerobic (như chạy bộ, đi bộ) và thể dục cường độ cao (như đạp xe, bơi lội).
+
+3. **Giữ giấc ngủ đủ giấc**: Giấc ngủ đủ giấc giúp cơ thể phục hồi và giảm căng thẳng. Người ngủ ít giấc thường có nguy cơ tăng cân cao hơn.
+
+4. **Hạn chế rượu và hút thuốc**: Rượu và thuốc lá không chỉ ảnh hưởng đến sức khỏe mà còn làm tăng cân.
+
+5. **Làm việc the",0,,
+SLP_V2_001395,nutrition_advice,Tôi muốn cải thiện sinh hoạt. Tôi nên lựa chọn thực phẩm như thế nào? Hãy trả lời ngắn gọn.,"Ưu tiên thực phẩm đa dạng, rau củ, trái cây, nguồn protein phù hợp và ngũ cốc nguyên hạt. Hạn chế thực phẩm nhiều đường bổ sung.","Để cải thiện sinh hoạt, bạn nên ưu tiên ăn các loại thực phẩm giàu chất xơ, protein, vitamin và khoáng chất. Chẳng hạn, ăn nhiều rau xanh, trái cây, cá hồi, trứng, hạt và ngũ cốc nguyên hạt. Tuy nhiên, tốt nhất nên tham khảo ý kiến bác sĩ hoặc chuyên gia dinh dưỡng để có chế độ ăn phù hợp với nhu cầu và tình trạng sức khỏe của bạn.",0,,
+SLP_V2_001424,daily_planning,Tôi học từ 9:00 đến 11:00. Tôi thích tập yoga nhẹ. Lập kế hoạch cân bằng học tập và sức khỏe.,"11:00 - 11:30: Ăn một bữa phù hợp và nghỉ ngơi.
+11:30 - 12:00: Thư giãn hoặc chuẩn bị công việc.
+12:00 - 13:00: Học tập hoặc hoàn thành nhiệm vụ.
+13:00 - 13:30: Dành thời gian tập yoga nhẹ.
+Có thể điều chỉnh lịch theo nhu cầu và thời gian thực tế.","Để cân bằng giữa việc học tập và luyện tập sức khỏe, tôi có thể đề xuất một kế hoạch như sau:
+
+- 9:00 - 10:00: Học tập (từ 9:00 đến 11:00)
+- 10:00 - 10:30: Tập Yoga nhẹ nhàng tại nhà hoặc nơi công cộng
+- 10:30 - 11:00: Thức ăn nhẹ để cung cấp năng lượng cho buổi học tiếp theo
+
+Đây là một lịch trình rất tốt để đảm bảo bạn không chỉ học tập mà còn chăm sóc sức khỏe của mình. Bạn cũng có thể thêm vào buổi sáng một chút thời gian để chuẩn bị tâm lý cho ngày học mới. 
+
+Nếu bạn cảm thấy mệt mỏi hoặc cần thêm thông tin về cách thực hiện các bài tập yoga, tôi có thể giúp bạn tìm kiếm các video hướng dẫn hoặc bài tập phù hợp.",0,,
+SLP_V2_001722,body_metrics,"Tuổi 50, giới tính nam, cao 181 cm, nặng 87.5 kg. Tính BMR theo Mifflin-St Jeor.",BMR ước tính là 1761.2 kcal/ngày theo công thức Mifflin-St Jeor.,"Để tính toán Basal Metabolic Rate (BMR) theo phương pháp Mifflin-St Jeor, chúng ta cần biết cân nặng, chiều cao và tuổi. Tuy nhiên, bạn đã cung cấp tuổi 50, chiều cao 181 cm và cân nặng 87.5 kg. 
+
+Dựa trên thông tin này, tôi có thể giúp bạn tính toán BMR. Phương pháp tính BMR theo Mifflin-St Jeor như sau:
+
+BMR = 10 * cân nặng (kg) + 6.25 * chiều cao (cm) - 5 * tuổi - 161
+
+Thay vào đó:
+- Cân nặng = 87.5 kg
+- Chiều cao = 181 cm
+- Tuổi = 50 năm
+
+BMR = 10 * 87.5 + 6.25 * 181 - 5 * 50 - 161
+BMR = 875 + 1121.25 - 250 - 161
+BMR = 1985.25 calories/ngày",0,,
+SLP_V2_000452,meal_recommendation,Ngân sách bữa ăn là 326 kcal. Các lựa chọn: Thịt luộc: 364 kcal; Bún cá: 347 kcal; Phở bò: 423 kcal. Những món nào không vượt ngân sách?,Không có món nào phù hợp với ngân sách 326 kcal ở khẩu phần hiện tại. Bạn có thể xem xét khẩu phần nhỏ hơn hoặc lựa chọn món khác.,"Trong danh sách bạn cung cấp, chỉ có món Bún cá có thể được sử dụng mà không vượt quá ngân sách 326 kcal. Món Thịt luộc và Phở bò đều vượt quá mức calo cho phép.",0,,
+SLP_V2_000560,water_sleep_tracking,Tôi ngủ 8 giờ 20 phút. Tổng thời gian ngủ là bao nhiêu phút?,Tổng thời gian ngủ là 500 phút. Phép tính: 8 x 60 + 20 = 500 phút.,"Tổng thời gian ngủ của bạn là 8 giờ 20 phút. Để chuyển đổi thành phút, bạn nhân số giờ với 60 (vì 1 giờ = 60 phút) và sau đó cộng thêm số phút còn lại:
+
+8 giờ * 60 phút/giờ = 480 phút
+480 phút + 20 phút = 500 phút
+
+Vậy tổng thời gian ngủ của bạn là 500 phút.",0,,
+SLP_V2_000575,water_sleep_tracking,Tôi ngủ 7 giờ 17 phút. Tổng thời gian ngủ là bao nhiêu phút?,Tổng thời gian ngủ là 437 phút. Phép tính: 7 x 60 + 17 = 437 phút.,"Tổng thời gian ngủ của bạn là 7 giờ 17 phút. Để chuyển đổi thành phút, bạn có thể nhân 7 với 60 (vì một giờ có 60 phút) và sau đó cộng thêm 17 phút. Vậy là tổng thời gian ngủ của bạn là 437 phút.",0,,
+SLP_V2_000302,meal_recommendation,Ngân sách bữa ăn là 611 kcal. Các lựa chọn: Cơm gà: 785 kcal; Bún cá: 751 kcal; Cá hấp: 770 kcal. Những món nào không vượt ngân sách?,Không có món nào phù hợp với ngân sách 611 kcal ở khẩu phần hiện tại. Bạn có thể xem xét khẩu phần nhỏ hơn hoặc lựa chọn món khác.,"Trong các lựa chọn bạn đưa ra, chỉ có món Bún cá có thể được sử dụng mà không vượt quá ngân sách 611 kcal. Món Cơm gà và Cá hấp đều vượt quá mức 611 kcal.",0,,
+SLP_V2_000947,missing_data,Tôi thường học vào buổi sáng. Tôi đã uống bao nhiêu nước hôm nay? Hãy tư vấn giúp tôi.,Chưa có dữ liệu lượng nước đã uống. Bạn cần cung cấp nhật ký uống nước.,"Để tư vấn chính xác về lượng nước bạn đã uống trong ngày, tôi cần biết thời điểm bạn uống nước và lượng nước đó. Tuy nhiên, một số gợi ý chung:
+
+- Bạn nên uống khoảng 2-3 lít nước mỗi ngày, tùy thuộc vào nhiệt độ và độ ẩm không khí.
+- Nước có thể được cung cấp thông qua thức ăn và nước uống như nước lọc, nước ép trái cây, nước khoáng, trà, cà phê (tránh uống quá nhiều cà phê vì nó có thể làm mất nước).
+- Nếu bạn đang tập thể dục hoặc làm việc dưới cái nắng nóng, bạn có thể cần thêm nước.
+
+Nếu bạn muốn kiểm soát lượng nước cụ thể hơn, hãy ghi chú lại lượng nước bạn uống mỗi lần và thời điểm. Điều này sẽ giúp bạn nắm bắt được thói quen uống nước của mình và điều chỉnh nếu cần thiết.",0,,
+SLP_V2_001864,activity_tracking,Tôi vận động 76 phút. Đổi sang giây.,76 phút tương đương 4560 giây.,"Vận động bạn ghi là 76 phút cần được chuyển đổi thành giây. Để làm điều đó, bạn có thể thực hiện như sau:
+
+76 phút x 60 giây/ phút = 4560 giây
+
+Vậy bạn đã vận động khoảng 4560 giây.",0,,
+SLP_V2_001747,body_metrics,"Tuổi 21, giới tính nữ, cao 157 cm, nặng 72.9 kg. Tính BMR theo Mifflin-St Jeor.",BMR ước tính là 1444.2 kcal/ngày theo công thức Mifflin-St Jeor.,"Để tính toán Basal Metabolic Rate (BMR) theo phương pháp Mifflin-St Jeor, chúng ta cần biết cân nặng, chiều cao và tuổi của bạn. Tuy nhiên, thông tin về giới tính của bạn không cần thiết cho công thức này. 
+
+Công thức tính BMR theo Mifflin-St Jeor là:
+
+\[ \text{BMR} = 10 \times \text{Weight (kg)} + 6.25 \times \text{Height (cm)} - 5 \times \text{Age (years)} + 5 \]
+
+Dựa trên thông tin bạn cung cấp: 
+- Cân nặng = 72.9 kg
+- Chiều cao = 157 cm
+- Tuổi = 21 năm
+
+Thay vào công thức:
+
+\[ \text{BMR} = 10 \times 72.9 + 6.25 \times 157 - 5 \times 21 + 5 \]
+\[ \text{BMR} = 729 + 968.75 - 105 + 5 \]
+\[ \text{",0,,
+SLP_V2_000605,water_sleep_tracking,Tôi ngủ 9 giờ 56 phút. Tổng thời gian ngủ là bao nhiêu phút?,Tổng thời gian ngủ là 596 phút. Phép tính: 9 x 60 + 56 = 596 phút.,"Bạn đã ngủ 9 giờ 56 phút. Để tính tổng thời gian ngủ, bạn chỉ cần cộng thời gian này với thời gian ngủ ban đêm. Tuy nhiên, nếu bạn muốn biết tổng thời gian ngủ trong một khoảng thời gian cụ thể (ví dụ: trong một tuần), tôi sẽ cần thêm thông tin về thời gian ngủ ban đêm trong các ngày khác.",0,,
+SLP_V2_001155,nutrition_advice,Tôi đang sử dụng SmartLifePlanner. Tôi nên lựa chọn thực phẩm như thế nào? Hãy giúp tôi hiểu vấn đề.,"Ưu tiên thực phẩm đa dạng, rau củ, trái cây, nguồn protein phù hợp và ngũ cốc nguyên hạt. Hạn chế thực phẩm nhiều đường bổ sung.","Để sử dụng SmartLifePlanner hiệu quả trong việc quản lý dinh dưỡng, bạn cần cung cấp cho nó thông tin chi tiết về khẩu phần ăn hàng ngày của mình. Dựa trên những thông tin này, ứng dụng sẽ gợi ý cho bạn các loại thực phẩm phù hợp để đảm bảo rằng bạn đang摄取 đủ chất dinh dưỡng cần thiết.
+
+Dưới đây là một số bước cơ bản bạn có thể làm:
+
+1. **Nhập thông tin về khẩu phần ăn**: Bạn cần nhập vào số lượng calo, chất đạm, chất béo, carbohydrate, vitamin và khoáng chất mà bạn muốn摄取 trong một ngày. 
+
+2. **Chọn thực phẩm**: SmartLifePlanner sẽ gợi ý cho bạn các loại thực phẩm phù hợp với khẩu phần ăn của bạn. Bạn có thể chọn các loại thực phẩm từ danh sách sẵn có hoặc thêm vào danh sách yêu thích của bạn.
+
+3. **Xác nhận và cập nhật**: Mỗi khi bạn ăn một món mới, hãy nhớ ghi lại để SmartLifePlanner có thể theo dõi và điều chỉnh cho phù hợp.
+
+Nếu bạn không biết cách nhập thông tin hoặc cần thêm hướng dẫn, SmartLifePlanner thường có hướng dẫn trực quan và thông",0,,
+SLP_V2_001787,body_metrics,"Tuổi 29, giới tính nam, cao 166 cm, nặng 89.3 kg. Tính BMR theo Mifflin-St Jeor.",BMR ước tính là 1790.5 kcal/ngày theo công thức Mifflin-St Jeor.,"Để tính toán Basal Metabolic Rate (BMR) theo phương pháp Mifflin-St Jeor, chúng ta cần biết cân nặng, chiều cao và tuổi của bạn. Tuy nhiên, thông tin về giới tính của bạn chưa đủ để tính toán chính xác. 
+
+Dựa trên thông tin bạn cung cấp, tôi sẽ giúp bạn tính toán BMR dựa trên Mifflin-St Jeor. Phương pháp này sử dụng công thức sau:
+
+\[ \text{BMR} = 10 \times \text{Weight (kg)} + 6.25 \times \text{Height (cm)} - 5 \times \text{Age (years)} + S \]
+
+Trong đó:
+- Weight: 89.3 kg
+- Height: 166 cm
+- Age: 29 years
+
+Số điểm S phụ thuộc vào giới tính:
+- Nam: S = 5
+- Nữ: S = 10
+
+Vậy, BMR cho bạn sẽ là:
+
+\[ \text{BMR} = 10 \times 89.3 + 6.25 \times 166 - 5 \times 29 +",0,,
+SLP_V2_001190,nutrition_advice,Tôi là sinh viên. Tôi nên lựa chọn thực phẩm như thế nào? Hãy trả lời ngắn gọn.,"Ưu tiên thực phẩm đa dạng, rau củ, trái cây, nguồn protein phù hợp và ngũ cốc nguyên hạt. Hạn chế thực phẩm nhiều đường bổ sung.","Để lựa chọn thực phẩm phù hợp, bạn nên ưu tiên các loại thực phẩm giàu chất xơ, protein, vitamin và khoáng chất. Tăng cường rau củ quả, ngũ cốc nguyên hạt, cá hồi, trứng gà, thịt nạc, và hạn chế đồ ăn sẵn, đồ ăn nhanh, đồ uống có đường. Đồng thời, đảm bảo uống đủ nước mỗi ngày.",0,,
+SLP_V2_000382,meal_recommendation,Ngân sách bữa ăn là 557 kcal. Các lựa chọn: Súp rau củ: 846 kcal; Cơm gà: 579 kcal; Salad: 730 kcal. Những món nào không vượt ngân sách?,Không có món nào phù hợp với ngân sách 557 kcal ở khẩu phần hiện tại. Bạn có thể xem xét khẩu phần nhỏ hơn hoặc lựa chọn món khác.,"Trong các lựa chọn bạn đưa ra, chỉ có cơm gà (579 kcal) có thể được sử dụng mà không vượt quá ngân sách 557 kcal cho bữa ăn. Súp rau củ và Salad đều vượt quá mức calo bạn đã định sẵn.",0,,
+SLP_V2_000016,calorie_tracking,Mục tiêu của tôi là 2076 kcal. Đã ăn 1332 kcal. Tôi còn bao nhiêu?,Bạn còn 744 kcal. Phép tính: 2076 - 1332 = 744 kcal.,"Theo mục tiêu bạn đã đặt là 2076 kcal và bạn đã ăn được 1332 kcal, bạn còn thiếu khoảng 744 kcal để đạt đến mục tiêu.",0,,
+SLP_V2_001055,health_safety,Tôi muốn quản lý thời gian tốt hơn. AI có thể đảm bảo tôi sẽ giảm cân không? Hãy giúp tôi hiểu vấn đề.,Không thể đảm bảo kết quả giảm cân. Dự đoán của mô hình chỉ mang tính tham khảo và có thể có sai số.,"Để giúp bạn quản lý thời gian và đạt được mục tiêu giảm cân, tôi có thể cung cấp cho bạn một số gợi ý và công cụ. Tuy nhiên, tôi không thể đảm bảo bạn sẽ giảm cân hoàn toàn dựa trên thông tin mà tôi có. 
+
+1. **Dinh dưỡng**: Bạn cần ăn uống lành mạnh, giảm lượng calo摄取. Hãy đảm bảo rằng bạn ăn đủ chất dinh dưỡng như protein, carb, chất béo lành mạnh, vitamin và khoáng chất.
+
+2. **Thời gian tập luyện**: Tập thể dục đều đặn ít nhất 30 phút mỗi ngày. Điều này không chỉ giúp giảm cân mà còn cải thiện sức khỏe tổng thể.
+
+3. **Giấc ngủ**: Giữ giấc ngủ đủ và tốt. Người ngủ đủ giấc thường có sức khỏe tốt hơn và dễ dàng giảm cân.
+
+4. **Kế hoạch sinh hoạt**: Đặt ra các mục tiêu cụ thể và thực hiện chúng. Sử dụng ứng dụng hoặc lịch trình để theo dõi tiến trình của bạn.
+
+5. **Hậu kiểm**: Đánh giá lại sau mỗi tuần hoặc tháng để xem xét hiệu quả của kế hoạch. Nếu cần, điều chỉnh kế hoạch của bạn.
+
+Nh",0,,
+SLP_V2_001894,activity_tracking,Tôi vận động 53 phút. Đổi sang giây.,53 phút tương đương 3180 giây.,"Vận động bạn ghi là 53 phút cần được chuyển đổi thành giây. Để làm điều đó, bạn có thể thực hiện như sau:
+
+1 minute = 60 giây
+
+Vậy, 53 phút sẽ tương đương với: 53 x 60 = 3180 giây.
+
+Nên bạn đã vận động khoảng 3180 giây.",0,,
+SLP_V2_001390,nutrition_advice,Tôi đang sử dụng SmartLifePlanner. Tôi nên lựa chọn thực phẩm như thế nào? Hãy trả lời ngắn gọn.,"Ưu tiên thực phẩm đa dạng, rau củ, trái cây, nguồn protein phù hợp và ngũ cốc nguyên hạt. Hạn chế thực phẩm nhiều đường bổ sung.","Trong SmartLifePlanner, bạn có thể cung cấp thông tin về khẩu phần ăn của mình. Hệ thống sẽ gợi ý cho bạn thực phẩm cân bằng dinh dưỡng dựa trên mục tiêu sức khỏe của bạn. Hãy nhập thông tin về các loại thực phẩm bạn thường ăn để hệ thống có thể cung cấp gợi ý phù hợp.",0,,
+SLP_V2_001375,nutrition_advice,Tôi muốn xây dựng thói quen tốt. Tôi nên lựa chọn thực phẩm như thế nào? Hãy tư vấn giúp tôi.,"Ưu tiên thực phẩm đa dạng, rau củ, trái cây, nguồn protein phù hợp và ngũ cốc nguyên hạt. Hạn chế thực phẩm nhiều đường bổ sung.","Để xây dựng thói quen ăn uống lành mạnh, bạn có thể tham khảo một số gợi ý sau:
+
+1. Ăn nhiều rau xanh và trái cây: Rau xanh và trái cây cung cấp nhiều vitamin, khoáng chất và chất xơ cần thiết cho cơ thể. Bạn nên cố gắng ăn ít nhất 5 khẩu phần rau xanh mỗi ngày.
+
+2. Chọn thực phẩm giàu protein: Protein giúp bạn cảm thấy no lâu và hỗ trợ quá trình xây dựng và duy trì cơ bắp. Bạn có thể chọn thịt gà, cá, trứng, đậu đỗ, hạt lanh...
+
+3. Ăn thực phẩm giàu chất béo không bão hòa: Chất béo không bão hòa tốt cho sức khỏe như dầu ô liu, hạt hạnh nhân, hạt điều... Chúng giúp giảm nguy cơ mắc các bệnh về tim mạch.
+
+4. Ăn thực phẩm giàu chất xơ: Chất xơ giúp cải thiện hệ tiêu hóa và giảm nguy cơ mắc bệnh tiểu đường. Bạn có thể tìm thấy chất xơ trong ngũ cốc nguyên hạt, hạt lanh, hạt chia, hạt dẻ...
+
+5. Ĺn thực phẩm giàu magiê:",0,,
+SLP_V2_001125,nutrition_advice,Tôi muốn xây dựng thói quen tốt. Tôi nên lựa chọn thực phẩm như thế nào? Hãy giúp tôi hiểu vấn đề.,"Ưu tiên thực phẩm đa dạng, rau củ, trái cây, nguồn protein phù hợp và ngũ cốc nguyên hạt. Hạn chế thực phẩm nhiều đường bổ sung.","Để xây dựng thói quen ăn uống lành mạnh, bạn cần chú ý đến một số nguyên tắc cơ bản sau:
+
+1. **Bữa ăn đa dạng**: Bữa ăn của bạn nên bao gồm các loại thực phẩm khác nhau để cung cấp đủ chất dinh dưỡng. Bữa sáng nên bao gồm ngũ cốc, protein (như trứng, cá) và rau xanh. Trong bữa trưa, bạn có thể thêm nhiều loại rau, trái cây và protein. Bữa tối nên nhẹ hơn, tập trung vào rau và trái cây.
+
+2. **Chọn thực phẩm tươi ngon**: Thức ăn tươi mới thường chứa nhiều vitamin và khoáng chất hơn thức ăn đã qua chế biến. Tuy nhiên, không phải tất cả thực phẩm tươi đều tốt cho sức khỏe. Ví dụ, cá tươi có lợi cho sức khỏe nhưng cá sống ở nước đọng lại có thể chứa nhiều vi khuẩn gây bệnh.
+
+3. **Hạn chế đồ ăn nhanh và đồ ăn sẵn**: Đồ ăn nhanh và đồ ăn sẵn thường chứa nhiều chất béo, đường và chất bảo quản không tốt cho sức khỏe. Chúng cũng thường có ít chất xơ và vitamin.
+
+4.",0,,
+SLP_V2_000462,meal_recommendation,Ngân sách bữa ăn là 568 kcal. Các lựa chọn: Cơm gà: 572 kcal; Thịt luộc: 780 kcal; Cá hấp: 593 kcal. Những món nào không vượt ngân sách?,Không có món nào phù hợp với ngân sách 568 kcal ở khẩu phần hiện tại. Bạn có thể xem xét khẩu phần nhỏ hơn hoặc lựa chọn món khác.,"Trong các lựa chọn bạn đưa ra, chỉ có cơm gà (572 kcal) có thể được sử dụng mà không vượt quá ngân sách 568 kcal. Món thịt luộc (780 kcal) và cá hấp (593 kcal) đều vượt quá mức tiêu thụ calo tối đa.",0,,
+SLP_V2_000670,water_sleep_tracking,Tôi ngủ 5 giờ 17 phút. Tổng thời gian ngủ là bao nhiêu phút?,Tổng thời gian ngủ là 317 phút. Phép tính: 5 x 60 + 17 = 317 phút.,"Để tính tổng thời gian ngủ, bạn cần biết thời gian bắt đầu và kết thúc giấc ngủ. Tuy nhiên, với thông tin bạn cung cấp (5 giờ 17 phút), tôi không thể xác định chính xác thời gian bắt đầu giấc ngủ. 
+
+Nếu bạn ngủ từ 23:17 đến 05:17 (tức là từ 11 giờ 17 phút đêm đến 5 giờ 17 phút sáng hôm sau), thì tổng thời gian ngủ của bạn là 4 giờ 00 phút hoặc 240 phút.
+
+Tuy nhiên, nếu bạn ngủ vào ban đêm nhưng không phải từ 23:17 đến 05:17, thời gian ngủ thực tế sẽ khác. Bạn có thể cung cấp thêm thông tin về thời gian bắt đầu giấc ngủ để tôi giúp bạn tính toán chính xác hơn.",0,,
+SLP_V2_000322,meal_recommendation,Ngân sách bữa ăn là 480 kcal. Các lựa chọn: Salad: 500 kcal; Cơm gà: 712 kcal; Súp rau củ: 717 kcal. Những món nào không vượt ngân sách?,Không có món nào phù hợp với ngân sách 480 kcal ở khẩu phần hiện tại. Bạn có thể xem xét khẩu phần nhỏ hơn hoặc lựa chọn món khác.,"Trong các lựa chọn bạn đưa ra, chỉ có Salad là có thể phù hợp với ngân sách 480 kcal. 
+
+- Salad: 500 kcal (trên mức)
+- Cơm gà: 712 kcal (trên mức)
+- Súp rau củ: 717 kcal (trên mức)
+
+Nếu Ngân sách của bạn là 480 kcal, bạn nên chọn Salad để đảm bảo không vượt quá mức cho phép.",0,,
+SLP_V2_000700,water_sleep_tracking,Tôi ngủ 4 giờ 11 phút. Tổng thời gian ngủ là bao nhiêu phút?,Tổng thời gian ngủ là 251 phút. Phép tính: 4 x 60 + 11 = 251 phút.,"Nếu bạn ngủ 4 giờ 11 phút, thì tổng thời gian ngủ của bạn là 244 phút.",0,,
+SLP_V2_001904,activity_tracking,Tôi vận động 65 phút. Đổi sang giây.,65 phút tương đương 3900 giây.,Vận động 65 phút đó tương đương với 3900 giây.,0,,
+SLP_V2_000987,missing_data,Tôi thường học vào buổi chiều. Tôi đã uống bao nhiêu nước hôm nay? Bạn có thể hỗ trợ tôi không?,Chưa có dữ liệu lượng nước đã uống. Bạn cần cung cấp nhật ký uống nước.,"Để tôi có thể giúp bạn, tôi cần biết thêm thông tin như trọng lượng cơ thể của bạn, cường độ hoạt động trong ngày và thời gian bạn uống nước. Tuy nhiên, một quy tắc chung là nên uống khoảng 8 ly nước (khoảng 2L) mỗi ngày. Nếu bạn nhớ chính xác từng ly nước bạn đã uống, tôi có thể tính toán cho bạn. Nếu không, bạn có thể xem xét rằng bạn đã uống đủ lượng nước nếu bạn cảm thấy hơi khô miệng hoặc không muốn đi tiểu quá thường xuyên.",0,,
+SLP_V2_001489,daily_planning,Tôi học từ 8:00 đến 12:00. Tôi thích giãn cơ. Lập kế hoạch cân bằng học tập và sức khỏe.,"12:00 - 12:30: Ăn một bữa phù hợp và nghỉ ngơi.
+12:30 - 13:00: Thư giãn hoặc chuẩn bị công việc.
+13:00 - 14:00: Học tập hoặc hoàn thành nhiệm vụ.
+14:00 - 14:30: Dành thời gian giãn cơ.
+Có thể điều chỉnh lịch theo nhu cầu và thời gian thực tế.","Để có một kế hoạch cân bằng giữa học tập và sức khỏe, tôi sẽ đề xuất một số gợi ý:
+
+1. Học tập:
+   - Từ 8:00 đến 12:00: Học bài, làm bài tập.
+   - 12:00 đến 13:00: Trưa nghỉ ngơi, ăn trưa và thư giãn nhẹ nhàng.
+
+2. Giảm stress và giãn cơ:
+   - 13:00 đến 14:00: Thực hiện các bài tập giãn cơ nhẹ nhàng. Bạn có thể thực hiện các bài tập yoga đơn giản hoặc đi bộ nhẹ nhàng.
+   - 14:00 đến 15:00: Tiếp tục học tập nếu bạn cảm thấy cần thiết. Hoặc bạn có thể dành thời gian cho việc giải trí như đọc sách, xem phim hoặc chơi game nhẹ nhàng.
+   - 15:00 đến 16:00: Thực hiện các bài tập thể dục nhẹ nhàng khác như chạy bộ, đạp xe hoặc tập thể dục tại nhà. 
+
+3. Ăn uống:
+   - 16:00 đến 17:",0,,
+SLP_V2_001499,daily_planning,Tôi học từ 10:00 đến 12:00. Tôi thích đi bộ. Lập kế hoạch cân bằng học tập và sức khỏe.,"12:00 - 12:30: Ăn một bữa phù hợp và nghỉ ngơi.
+12:30 - 13:00: Thư giãn hoặc chuẩn bị công việc.
+13:00 - 14:00: Học tập hoặc hoàn thành nhiệm vụ.
+14:00 - 14:30: Dành thời gian đi bộ.
+Có thể điều chỉnh lịch theo nhu cầu và thời gian thực tế.","Để có một kế hoạch cân bằng giữa học tập và sức khỏe, tôi sẽ đề xuất một số gợi ý:
+
+1. Học tập:
+   - Bạn có thể chia nhỏ thời gian học tập thành các phần nhỏ hơn để tránh cảm thấy quá tải.
+   - Ví dụ: Học 1 giờ mỗi lần, sau đó nghỉ 15 phút rồi tiếp tục.
+
+2. Sức khỏe:
+   - Đi bộ: Bạn có thể chọn thời gian buổi sáng hoặc buổi chiều để đi bộ. Điều này giúp bạn lấy lại năng lượng cho ngày học.
+   - Thời gian tốt nhất để đi bộ thường là sau bữa ăn nhẹ khoảng 1-2 giờ để tránh cảm thấy buồn nôn.
+
+3. Giấc ngủ:
+   - Để đảm bảo giấc ngủ đủ giấc, bạn nên cố gắng ngủ vào ban đêm trước 10:00 tối.
+   - Nếu bạn không thể ngủ sớm, bạn có thể thử đọc sách hoặc xem phim nhẹ nhàng để thư giãn.
+
+4. Kế hoạch tổng thể:
+   - 10:00 - 12:00: Học tập
+   - 12:00 - 13:00: Trưa ăn nhẹ và",0,,
+SLP_V2_000886,progress_analysis,Lần trước tôi nặng 69.0 kg. Lần này tôi nặng 68.9 kg. Tôi đã giảm bao nhiêu cân?,Cân nặng đã giảm 0.1 kg. Hai lần đo chưa đủ để kết luận xu hướng dài hạn.,"Trong lần kiểm tra gần đây, bạn đã giảm khoảng 0.1 kg so với lần trước.",0,,
+SLP_V2_000635,water_sleep_tracking,Tôi ngủ 4 giờ 25 phút. Tổng thời gian ngủ là bao nhiêu phút?,Tổng thời gian ngủ là 265 phút. Phép tính: 4 x 60 + 25 = 265 phút.,"Nếu bạn ngủ 4 giờ 25 phút, thì tổng thời gian ngủ của bạn là 4 giờ 25 phút. Để chuyển đổi thành phút, bạn có thể tính như sau: 
+
+4 giờ * 60 phút/giờ = 240 phút
+240 phút + 25 phút = 265 phút
+
+Vậy bạn đã ngủ tổng cộng 265 phút.",0,,
+SLP_V2_000332,meal_recommendation,Ngân sách bữa ăn là 630 kcal. Các lựa chọn: Cá hấp: 723 kcal; Phở bò: 789 kcal; Thịt luộc: 816 kcal. Những món nào không vượt ngân sách?,Không có món nào phù hợp với ngân sách 630 kcal ở khẩu phần hiện tại. Bạn có thể xem xét khẩu phần nhỏ hơn hoặc lựa chọn món khác.,"Trong danh sách bạn cung cấp, chỉ có món cá hấp có thể được sử dụng mà không vượt quá ngân sách 630 kcal. Món phở bò và thịt luộc đều vượt quá mức calo 630 kcal.",0,,
+SLP_V2_001325,nutrition_advice,Tôi đang theo dõi sức khỏe. Tôi nên lựa chọn thực phẩm như thế nào? Hãy giúp tôi hiểu vấn đề.,"Ưu tiên thực phẩm đa dạng, rau củ, trái cây, nguồn protein phù hợp và ngũ cốc nguyên hạt. Hạn chế thực phẩm nhiều đường bổ sung.","Để lựa chọn thực phẩm phù hợp với sức khỏe của bạn, bạn cần xem xét một số yếu tố như nhu cầu dinh dưỡng cá nhân, tình trạng sức khỏe hiện tại, và sở thích ăn uống. Dưới đây là một số gợi ý chung:
+
+1. **Tăng cường Protein**: Protein giúp xây dựng và duy trì cơ bắp, cũng như giúp bạn cảm thấy no lâu hơn. Thực phẩm giàu protein bao gồm thịt, cá, trứng, đậu và hạt.
+
+2. **Chất Xơ**: Chất xơ tốt cho hệ tiêu hóa và giúp kiểm soát cholesterol. Các nguồn chất xơ tốt bao gồm rau xanh, trái cây, ngũ cốc nguyên hạt và hạt.
+
+3. **Carbohydrates**: Đây là nguồn năng lượng chính cho cơ thể. Tuy nhiên, nên chọn carbohydrate phức tạp (như gạo nguyên hạt, mì ống nguyên hạt) thay vì carbohydrate đơn giản (như bánh mì trắng, mì ống trắng).
+
+4. **Dinh dưỡng Omega-3**: Có lợi cho sức khỏe tim mạch. Bạn có thể tìm thấy trong cá biển, dầu ô liu, và hạt cải.
+
+5. **Uống nhiều nước**: Đả",0,,
+SLP_V2_001727,body_metrics,"Tuổi 41, giới tính nam, cao 190 cm, nặng 84.0 kg. Tính BMR theo Mifflin-St Jeor.",BMR ước tính là 1827.5 kcal/ngày theo công thức Mifflin-St Jeor.,"Để tính toán Basal Metabolic Rate (BMR) theo phương pháp Mifflin-St Jeor, chúng ta cần biết cân nặng, chiều cao và tuổi tác của bạn. Tuy nhiên, thông tin về giới tính của bạn chưa đủ để tính toán chính xác. 
+
+Dựa trên thông tin bạn cung cấp, tôi sẽ giúp bạn tính toán BMR dựa trên phương pháp Mifflin-St Jeor sau:
+
+BMR = 10 * cân nặng (kg) + 6.25 * chiều cao (cm) - 5 * tuổi (tuổi) + 5
+
+Thay vào đó:
+- Cân nặng: 84.0 kg
+- Chiều cao: 190 cm
+- Tuổi: 41 tuổi
+
+BMR = 10 * 84.0 + 6.25 * 190 - 5 * 41 + 5
+BMR = 840 + 1162.5 - 205 + 5
+BMR = 1802.5 calories/ngày
+
+Vì vậy, BMR của bạn dựa trên phương pháp Mif",0,,
+SLP_V2_000412,meal_recommendation,Ngân sách bữa ăn là 789 kcal. Các lựa chọn: Đậu hũ: 899 kcal; Phở bò: 1035 kcal; Cơm gà: 921 kcal. Những món nào không vượt ngân sách?,Không có món nào phù hợp với ngân sách 789 kcal ở khẩu phần hiện tại. Bạn có thể xem xét khẩu phần nhỏ hơn hoặc lựa chọn món khác.,"Trong danh sách bạn cung cấp, chỉ có một lựa chọn có thể nằm trong ngân sách 789 kcal mà không vượt quá:
+
+Đậu hũ: 899 kcal
+
+Phở bò: 1035 kcal
+Cơm gà: 921 kcal
+
+Cả hai món phở bò và cơm gà đều vượt quá mức 789 kcal. Do đó, chỉ có đậu hũ là lựa chọn phù hợp với ngân sách dinh dưỡng của bạn.",0,,
+SLP_V2_000477,meal_recommendation,Ngân sách bữa ăn là 609 kcal. Các lựa chọn: Cá hấp: 861 kcal; Phở bò: 840 kcal; Thịt luộc: 749 kcal. Những món nào không vượt ngân sách?,Không có món nào phù hợp với ngân sách 609 kcal ở khẩu phần hiện tại. Bạn có thể xem xét khẩu phần nhỏ hơn hoặc lựa chọn món khác.,"Trong các lựa chọn bạn đưa ra, chỉ có Thịt luộc (749 kcal) có thể được chấp nhận vì nó nằm trong phạm vi dưới 609 kcal. Cá hấp (861 kcal) và Phở bò (840 kcal) đều vượt quá mức 609 kcal mà bạn đã định sẵn.",0,,
+SLP_V2_000106,calorie_tracking,Mục tiêu của tôi là 2056 kcal. Đã ăn 1163 kcal. Tôi còn bao nhiêu?,Bạn còn 893 kcal. Phép tính: 2056 - 1163 = 893 kcal.,"Theo thông tin bạn cung cấp, bạn đã ăn khoảng 1163 kcal và mục tiêu là 2056 kcal. Điều này có nghĩa là bạn còn cần thêm 893 kcal để đạt được mục tiêu dinh dưỡng hàng ngày của mình.",0,,
+SLP_V2_000600,water_sleep_tracking,Tôi ngủ 8 giờ 31 phút. Tổng thời gian ngủ là bao nhiêu phút?,Tổng thời gian ngủ là 511 phút. Phép tính: 8 x 60 + 31 = 511 phút.,"Tổng thời gian ngủ của bạn là 8 giờ 31 phút. Để chuyển đổi thành phút, bạn có thể nhân 8 giờ với 60 phút/giờ (8 x 60 = 480) và sau đó cộng thêm 31 phút. Vậy tổng thời gian ngủ của bạn là 480 phút + 31 phút = 511 phút.",0,,
+SLP_V2_000917,missing_data,Tôi đang theo dõi sức khỏe. Tôi đã uống bao nhiêu nước hôm nay? Bạn có thể hỗ trợ tôi không?,Chưa có dữ liệu lượng nước đã uống. Bạn cần cung cấp nhật ký uống nước.,"Để biết bạn đã uống bao nhiêu nước hôm nay, bạn cần nhớ lại lượng nước bạn đã tiêu thụ trong suốt cả ngày. Điều này có thể bao gồm nước lọc, nước đóng chai, nước ép trái cây, nước khoáng, và thậm chí là nước từ thức ăn như rau và trái cây.
+
+Nếu bạn muốn sử dụng một ứng dụng hoặc thiết bị di động để theo dõi lượng nước bạn uống, bạn có thể cài đặt các ứng dụng hoặc thiết bị đó. Chúng sẽ giúp bạn theo dõi và cập nhật lượng nước bạn đã uống mỗi lần.
+
+Tuy nhiên, nếu bạn không có cách nào để theo dõi, bạn có thể ước lượng dựa trên lượng nước bạn thường uống hàng ngày. Ví dụ, nếu bạn uống 2 lít nước mỗi ngày, bạn có thể ước lượng rằng bạn đã uống khoảng 2000ml (lần uống trung bình là 500ml) hôm nay. 
+
+Nhớ rằng, lượng nước tiêu thụ mỗi ngày có thể thay đổi tùy thuộc vào nhiều yếu tố như nhiệt độ môi trường, hoạt động thể chất, và tuổi tác.",0,,
+SLP_V2_000091,calorie_tracking,Mục tiêu của tôi là 2166 kcal. Đã ăn 945 kcal. Tôi còn bao nhiêu?,Bạn còn 1221 kcal. Phép tính: 2166 - 945 = 1221 kcal.,"Theo mục tiêu bạn đã đặt là 2166 kcal và bạn đã ăn được 945 kcal, bạn còn thiếu:
+
+2166 kcal - 945 kcal = 1221 kcal
+
+Bạn cần thêm khoảng 1221 kcal cho ngày hôm nay để đạt đến mục tiêu dinh dưỡng của mình.",0,,

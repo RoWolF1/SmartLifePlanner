@@ -1,0 +1,65 @@
+// LifeSmart premium UI bindings. Load after script.js.
+(function () {
+    document.querySelectorAll("[data-ls-click=\"ls-1\"]").forEach(el => el.addEventListener("click", function (event) { switchEtmTab('landing'); }));
+    document.querySelectorAll("[data-ls-click=\"ls-2\"]").forEach(el => el.addEventListener("click", function (event) { switchEtmTab('plan'); }));
+    document.querySelectorAll("[data-ls-click=\"ls-3\"]").forEach(el => el.addEventListener("click", function (event) { switchEtmTab('track'); }));
+    document.querySelectorAll("[data-ls-click=\"ls-4\"]").forEach(el => el.addEventListener("click", function (event) { switchEtmTab('statistics'); }));
+    document.querySelectorAll("[data-ls-click=\"ls-5\"]").forEach(el => el.addEventListener("click", function (event) { switchEtmTab('water'); }));
+    document.querySelectorAll("[data-ls-click=\"ls-6\"]").forEach(el => el.addEventListener("click", function (event) { switchEtmTab('sleep'); }));
+    document.querySelectorAll("[data-ls-click=\"ls-7\"]").forEach(el => el.addEventListener("click", function (event) { switchEtmTab('profile'); }));
+    document.querySelectorAll("[data-ls-click=\"ls-8\"]").forEach(el => el.addEventListener("click", function (event) { alert('Đang mở Bảng Quản trị Kho Dinh Dưỡng dành cho ADMIN!'); }));
+    document.querySelectorAll("[data-ls-click=\"ls-9\"]").forEach(el => el.addEventListener("click", function (event) { toggleUserVipRole(); }));
+    document.querySelectorAll("[data-ls-click=\"ls-10\"]").forEach(el => el.addEventListener("click", function (event) { openPricingModal(); }));
+    document.querySelectorAll("[data-ls-click=\"ls-11\"]").forEach(el => el.addEventListener("click", function (event) { switchEtmTab('profile'); }));
+    document.querySelectorAll("[data-ls-click=\"ls-12\"]").forEach(el => el.addEventListener("click", function (event) { openAuthModal('login'); }));
+    document.querySelectorAll("[data-ls-click=\"ls-13\"]").forEach(el => el.addEventListener("click", function (event) { openAuthModal('register'); }));
+    document.querySelectorAll("[data-ls-click=\"ls-14\"]").forEach(el => el.addEventListener("click", function (event) { switchEtmTab('plan'); }));
+    document.querySelectorAll("[data-ls-click=\"ls-15\"]").forEach(el => el.addEventListener("click", function (event) { toggleChatWindow(); }));
+    document.querySelectorAll("[data-ls-click=\"ls-16\"]").forEach(el => el.addEventListener("click", function (event) { switchEtmTab('water'); }));
+    document.querySelectorAll("[data-ls-click=\"ls-17\"]").forEach(el => el.addEventListener("click", function (event) { navigateDate(-1); }));
+    document.querySelectorAll("[data-ls-click=\"ls-18\"]").forEach(el => el.addEventListener("click", function (event) { navigateDate(1); }));
+    document.querySelectorAll("[data-ls-click=\"ls-19\"]").forEach(el => el.setAttribute("onclick", "openGeneratorDrawer()"));
+    document.querySelectorAll("[data-ls-click=\"ls-20\"]").forEach(el => el.addEventListener("click", function (event) { openDetailedNutritionModal(); }));
+    document.querySelectorAll("[data-ls-click=\"ls-21\"]").forEach(el => el.addEventListener("click", function (event) { openPricingModal(); }));
+    document.querySelectorAll("[data-ls-click=\"ls-22\"]").forEach(el => el.addEventListener("click", function (event) { openDetailedNutritionModal(); }));
+    document.querySelectorAll("[data-ls-click=\"ls-23\"]").forEach(el => el.addEventListener("click", function (event) { handleCustomDaysSearch(); }));
+    document.querySelectorAll("[data-ls-click=\"ls-24\"]").forEach(el => el.addEventListener("click", function (event) { handleQuickWater(250); }));
+    document.querySelectorAll("[data-ls-click=\"ls-25\"]").forEach(el => el.addEventListener("click", function (event) { handleQuickWater(500); }));
+    document.querySelectorAll("[data-ls-click=\"ls-26\"]").forEach(el => el.addEventListener("click", function (event) { saveWaterToBackend(200, 'Tea'); }));
+    document.querySelectorAll("[data-ls-click=\"ls-27\"]").forEach(el => el.addEventListener("click", function (event) { saveWaterToBackend(150, 'Coffee'); }));
+    document.querySelectorAll("[data-ls-click=\"ls-28\"]").forEach(el => el.addEventListener("click", function (event) { handleCustomWater(); }));
+    document.querySelectorAll("[data-ls-click=\"ls-29\"]").forEach(el => el.addEventListener("click", function (event) { handleSaveSleepLog(); }));
+    document.querySelectorAll("[data-ls-change=\"ls-30\"]").forEach(el => el.addEventListener("change", function (event) { calculateBedtimes(); }));
+    document.querySelectorAll("[data-ls-click=\"ls-31\"]").forEach(el => el.addEventListener("click", function (event) { calculateBedtimes(); }));
+    document.querySelectorAll("[data-ls-click=\"ls-32\"]").forEach(el => el.addEventListener("click", function (event) { saveProfileChanges(); }));
+    document.querySelectorAll("[data-ls-click=\"ls-33\"]").forEach(el => el.addEventListener("click", function (event) { closeDetailedNutritionModal(); }));
+    document.querySelectorAll("[data-ls-click=\"ls-34\"]").forEach(el => el.addEventListener("click", function (event) { closeDetailedNutritionModal(); }));
+    document.querySelectorAll("[data-ls-click=\"ls-35\"]").forEach(el => el.addEventListener("click", function (event) { activateVipDemo(); }));
+    document.querySelectorAll("[data-ls-click=\"ls-36\"]").forEach(el => el.addEventListener("click", function (event) { closePricingModal(); }));
+    document.querySelectorAll("[data-ls-click=\"ls-37\"]").forEach(el => el.addEventListener("click", function (event) { closeGeneratorDrawer(); }));
+    document.querySelectorAll("[data-ls-click=\"ls-38\"]").forEach(el => el.addEventListener("click", function (event) { executeMealGenerator(); }));
+    document.querySelectorAll("[data-ls-click=\"ls-39\"]").forEach(el => el.addEventListener("click", function (event) { closeAuthModal(); }));
+    document.querySelectorAll("[data-ls-submit=\"ls-40\"]").forEach(el => el.addEventListener("submit", function (event) { event.preventDefault(); handleLoginSubmit(); }));
+    document.querySelectorAll("[data-ls-click=\"ls-41\"]").forEach(el => el.addEventListener("click", function (event) { toggleAuthBox('forgot'); }));
+    document.querySelectorAll("[data-ls-click=\"ls-42\"]").forEach(el => el.addEventListener("click", function (event) { toggleAuthBox('register'); }));
+    document.querySelectorAll("[data-ls-submit=\"ls-43\"]").forEach(el => el.addEventListener("submit", function (event) { event.preventDefault(); handleRegisterSubmit(); }));
+    document.querySelectorAll("[data-ls-click=\"ls-44\"]").forEach(el => el.addEventListener("click", function (event) { toggleAuthBox('login'); }));
+    document.querySelectorAll("[data-ls-click=\"ls-45\"]").forEach(el => el.addEventListener("click", function (event) { handleSendOtp(event); }));
+    document.querySelectorAll("[data-ls-click=\"ls-46\"]").forEach(el => el.addEventListener("click", function (event) { handleResetPasswordSubmit(); }));
+    document.querySelectorAll("[data-ls-click=\"ls-47\"]").forEach(el => el.addEventListener("click", function (event) { toggleAuthBox('login'); }));
+    document.querySelectorAll("[data-ls-click=\"ls-48\"]").forEach(el => el.addEventListener("click", function (event) { toggleChatWindow(); }));
+    document.querySelectorAll("[data-ls-click=\"ls-49\"]").forEach(el => el.addEventListener("click", function (event) { toggleChatWindow(); }));
+    document.querySelectorAll("[data-ls-keypress=\"ls-50\"]").forEach(el => el.addEventListener("keypress", function (event) { handleChatEnter(event); }));
+    document.querySelectorAll("[data-ls-click=\"ls-51\"]").forEach(el => el.addEventListener("click", function (event) { sendChatMessage(); }));
+    const badge = document.getElementById("badgeUserRole");
+    const button = document.getElementById("premiumRegister");
+    if (badge && button) {
+        const sync = () => { button.hidden = (badge.textContent || "").trim() !== "CHƯA ĐĂNG NHẬP"; };
+        new MutationObserver(sync).observe(badge, { childList: true, subtree: true, characterData: true });
+        sync();
+    }
+    document.addEventListener("keydown", function (event) {
+        const modal = document.getElementById("authModalOverlay");
+        if (event.key === "Escape" && modal && modal.style.display === "flex") closeAuthModal();
+    });
+})();

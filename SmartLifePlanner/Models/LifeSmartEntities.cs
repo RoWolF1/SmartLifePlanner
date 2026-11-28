@@ -9,6 +9,7 @@ namespace SmartLifePlanner.Models
     {
         [Key]
         public int RoleId { get; set; }
+
         public string RoleName { get; set; } = "User";
     }
 
@@ -17,6 +18,7 @@ namespace SmartLifePlanner.Models
     {
         [Key]
         public int UserId { get; set; }
+
         public string FullName { get; set; } = "Dương Thu Hậu";
         public string Email { get; set; } = "hauduong0808@gmail.com";
         public string PasswordHash { get; set; } = string.Empty;
@@ -30,6 +32,7 @@ namespace SmartLifePlanner.Models
         public int TargetCalories { get; set; } = 2150;
 
         public int RoleId { get; set; } = 1;
+
         [ForeignKey("RoleId")]
         public virtual Role? Role { get; set; }
 
@@ -41,6 +44,7 @@ namespace SmartLifePlanner.Models
     {
         [Key]
         public int MealId { get; set; }
+
         public string MealName { get; set; } = string.Empty;
         public string MealType { get; set; } = "Lunch";
         public int Calories { get; set; }
@@ -54,6 +58,7 @@ namespace SmartLifePlanner.Models
     {
         [Key]
         public int DailyMealId { get; set; }
+
         public int UserId { get; set; } = 1;
         public string MealType { get; set; } = "Lunch";
         public int MealId { get; set; }
@@ -63,7 +68,6 @@ namespace SmartLifePlanner.Models
 
         public DateTime PlanDate { get; set; } = DateTime.Today;
 
-        // Bổ sung thuộc tính này để khớp với cột IsEaten trong SQL Server
         public bool IsEaten { get; set; } = false;
 
         [ForeignKey("UserId")]
@@ -75,6 +79,7 @@ namespace SmartLifePlanner.Models
     {
         [Key]
         public int TrackingId { get; set; }
+
         public int UserId { get; set; } = 1;
         public DateTime TrackingDate { get; set; } = DateTime.Today;
         public double WaterConsumed { get; set; } = 0.0;
@@ -90,6 +95,7 @@ namespace SmartLifePlanner.Models
     {
         [Key]
         public int TimelineId { get; set; }
+
         public int UserId { get; set; } = 1;
         public string TimeSlot { get; set; } = string.Empty;
         public string Title { get; set; } = string.Empty;
@@ -106,6 +112,7 @@ namespace SmartLifePlanner.Models
     {
         [Key]
         public int ActivityId { get; set; }
+
         public int UserId { get; set; } = 1;
         public string ActivityType { get; set; } = "Walking";
         public int DurationSeconds { get; set; } = 0;
@@ -123,6 +130,7 @@ namespace SmartLifePlanner.Models
     {
         [Key]
         public int LogId { get; set; }
+
         public int UserId { get; set; } = 1;
         public int AmountMl { get; set; } = 250;
         public string WaterType { get; set; } = "Water";
@@ -135,11 +143,30 @@ namespace SmartLifePlanner.Models
         public virtual User? User { get; set; }
     }
 
+    [Table("WeightLogs")]
+    public class WeightLog
+    {
+        [Key]
+        public int WeightLogId { get; set; }
+
+        public int UserId { get; set; }
+
+        public double WeightKg { get; set; }
+
+        public DateTime LogDate { get; set; } = DateTime.Today;
+
+        public DateTime CreatedAt { get; set; } = DateTime.Now;
+
+        [ForeignKey("UserId")]
+        public virtual User? User { get; set; }
+    }
+
     [Table("SleepLogs")]
     public class SleepLog
     {
         [Key]
         public int SleepId { get; set; }
+
         public int UserId { get; set; } = 1;
         public DateTime BedTime { get; set; }
         public DateTime WakeTime { get; set; }
@@ -165,7 +192,7 @@ namespace SmartLifePlanner.Models
 
         [Required]
         [MaxLength(20)]
-        public string Sender { get; set; } = "User"; // "User" hoặc "AI"
+        public string Sender { get; set; } = "User";
 
         [Required]
         public string MessageText { get; set; } = string.Empty;
@@ -178,7 +205,11 @@ namespace SmartLifePlanner.Models
 
     public class LifeSmartDbContext : DbContext
     {
-        public LifeSmartDbContext(DbContextOptions<LifeSmartDbContext> options) : base(options) { }
+        public LifeSmartDbContext(
+            DbContextOptions<LifeSmartDbContext> options
+        ) : base(options)
+        {
+        }
 
         public DbSet<ChatMessage> ChatMessages { get; set; } = null!;
         public DbSet<User> Users { get; set; } = null!;
@@ -190,8 +221,10 @@ namespace SmartLifePlanner.Models
         public DbSet<UserActivity> Activities { get; set; } = null!;
         public DbSet<WaterLog> WaterLogs { get; set; } = null!;
         public DbSet<SleepLog> SleepLogs { get; set; } = null!;
+        public DbSet<WeightLog> WeightLogs { get; set; } = null!;
 
-        protected override void OnModelCreating(ModelBuilder modelBuilder)
+        protected override void OnModelCreating(
+            ModelBuilder modelBuilder)
         {
             base.OnModelCreating(modelBuilder);
 
@@ -200,6 +233,14 @@ namespace SmartLifePlanner.Models
                 entity.HasKey(e => e.MessageId);
                 entity.ToTable("ChatMessages");
             });
+
+            modelBuilder.Entity<WeightLog>()
+                .HasIndex(w => new
+                {
+                    w.UserId,
+                    w.LogDate
+                })
+                .IsUnique();
         }
     }
 }

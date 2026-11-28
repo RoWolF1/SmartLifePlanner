@@ -1,0 +1,40 @@
+{
+    "dataset_version": "slp-dataset-v0.2",
+    "dataset_source": "synthetic",
+    "total_samples": 2000,
+    "max_sequence_length": 1024,
+    "label_masking": "assistant_only",
+    "masked_label": -100,
+    "split_method": "category_group_based",
+    "statistics": {
+        "train": {
+            "samples": 1200,
+            "min_tokens": 128,
+            "max_tokens": 233,
+            "average_tokens": 165.3,
+            "total_tokens": 198364,
+            "supervised_tokens": 50652,
+            "source_sha256": "e4489e52ba720f1fa90baaf0bc4b660e6b955233048034bfcd196488447039df"
+        },
+        "validation": {
+            "samples": 400,
+            "min_tokens": 127,
+            "max_tokens": 232,
+            "average_tokens": 165.79,
+            "total_tokens": 66315,
+            "supervised_tokens": 16389,
+            "source_sha256": "bb806f8bd9fc5f0217e5b06c0021431e76baa1907d91121f1f30922343cb198a"
+        },
+        "test": {
+            "samples": 400,
+            "min_tokens": 117,
+            "max_tokens": 232,
+            "average_tokens": 162.34,
+            "total_tokens": 64935,
+            "supervised_tokens": 16461,
+            "source_sha256": "d318c332480735f6d00b9b832ff0d7d9f8b8f677835cf0c6f25d8048191742e2"
+        }
+    },
+    "training_status": "not_trained",
+    "semantic_review_status": "pending"
+}

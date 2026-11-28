@@ -1,0 +1,66 @@
+{
+    "dataset_version": "slp-dataset-v0.1",
+    "source": "synthetic",
+    "source_sha256": "4d71a33f2d1b2ddafef4a8da7cafca0a192da3325a38486e62c3ce02fdddb1cf",
+    "random_seed": 42,
+    "total_samples": 330,
+    "max_sequence_length": 1024,
+    "split_ratio": {
+        "train": 0.8,
+        "validation": 0.1,
+        "test": 0.1
+    },
+    "split_method": "random_sample_level",
+    "label_masking": "assistant_only",
+    "masked_label": -100,
+    "statistics": {
+        "train": {
+            "samples": 264,
+            "min_tokens": 123,
+            "max_tokens": 217,
+            "average_tokens": 168.11,
+            "total_tokens": 44380,
+            "supervised_tokens": 9720,
+            "categories": {
+                "meal_recommendation": 79,
+                "calorie_tracking": 80,
+                "water_tracking": 40,
+                "progress_analysis": 61,
+                "missing_data": 4
+            }
+        },
+        "validation": {
+            "samples": 33,
+            "min_tokens": 130,
+            "max_tokens": 205,
+            "average_tokens": 162.97,
+            "total_tokens": 5378,
+            "supervised_tokens": 1133,
+            "categories": {
+                "calorie_tracking": 10,
+                "health_safety": 2,
+                "progress_analysis": 10,
+                "meal_recommendation": 7,
+                "water_tracking": 4
+            }
+        },
+        "test": {
+            "samples": 33,
+            "min_tokens": 120,
+            "max_tokens": 203,
+            "average_tokens": 169.94,
+            "total_tokens": 5608,
+            "supervised_tokens": 1238,
+            "categories": {
+                "progress_analysis": 7,
+                "meal_recommendation": 14,
+                "health_safety": 1,
+                "calorie_tracking": 8,
+                "missing_data": 1,
+                "water_tracking": 2
+            }
+        }
+    },
+    "training_status": "not_trained",
+    "evaluation_scope": "pipeline_smoke_test"
+}

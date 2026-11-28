@@ -1,0 +1,260 @@
+{
+    "dataset_version": "slp-dataset-v0.2",
+    "random_seed": 42,
+    "split_method": "category_group_based",
+    "group_column": "template_family",
+    "split_ratio": {
+        "train": 0.6,
+        "validation": 0.2,
+        "test": 0.2
+    },
+    "source_sha256": "080fc4754bd5e074c06694fe7485ad32a6e21871d676930393975d21a38e5d3c",
+    "family_overlap": 0,
+    "question_overlap": 0,
+    "id_overlap": 0,
+    "assignments": {
+        "calorie_tracking": {
+            "train": [
+                "calorie_tracking_variant_3",
+                "calorie_tracking_variant_1",
+                "calorie_tracking_variant_2"
+            ],
+            "validation": [
+                "calorie_tracking_variant_4"
+            ],
+            "test": [
+                "calorie_tracking_variant_0"
+            ]
+        },
+        "meal_recommendation": {
+            "train": [
+                "meal_recommendation_variant_3",
+                "meal_recommendation_variant_2",
+                "meal_recommendation_variant_0"
+            ],
+            "validation": [
+                "meal_recommendation_variant_4"
+            ],
+            "test": [
+                "meal_recommendation_variant_1"
+            ]
+        },
+        "water_sleep_tracking": {
+            "train": [
+                "water_sleep_tracking_variant_3",
+                "water_sleep_tracking_variant_1",
+                "water_sleep_tracking_variant_2"
+            ],
+            "validation": [
+                "water_sleep_tracking_variant_0"
+            ],
+            "test": [
+                "water_sleep_tracking_variant_4"
+            ]
+        },
+        "progress_analysis": {
+            "train": [
+                "progress_analysis_variant_1",
+                "progress_analysis_variant_2",
+                "progress_analysis_variant_3"
+            ],
+            "validation": [
+                "progress_analysis_variant_4"
+            ],
+            "test": [
+                "progress_analysis_variant_0"
+            ]
+        },
+        "missing_data": {
+            "train": [
+                "missing_data_variant_4",
+                "missing_data_variant_3",
+                "missing_data_variant_2"
+            ],
+            "validation": [
+                "missing_data_variant_0"
+            ],
+            "test": [
+                "missing_data_variant_1"
+            ]
+        },
+        "health_safety": {
+            "train": [
+                "health_safety_variant_2",
+                "health_safety_variant_1",
+                "health_safety_variant_0"
+            ],
+            "validation": [
+                "health_safety_variant_3"
+            ],
+            "test": [
+                "health_safety_variant_4"
+            ]
+        },
+        "nutrition_advice": {
+            "train": [
+                "nutrition_advice_variant_1",
+                "nutrition_advice_variant_3",
+                "nutrition_advice_variant_0"
+            ],
+            "validation": [
+                "nutrition_advice_variant_2"
+            ],
+            "test": [
+                "nutrition_advice_variant_4"
+            ]
+        },
+        "daily_planning": {
+            "train": [
+                "daily_planning_variant_4",
+                "daily_planning_variant_0",
+                "daily_planning_variant_1"
+            ],
+            "validation": [
+                "daily_planning_variant_2"
+            ],
+            "test": [
+                "daily_planning_variant_3"
+            ]
+        },
+        "body_metrics": {
+            "train": [
+                "body_metrics_variant_4",
+                "body_metrics_variant_3",
+                "body_metrics_variant_0"
+            ],
+            "validation": [
+                "body_metrics_variant_2"
+            ],
+            "test": [
+                "body_metrics_variant_1"
+            ]
+        },
+        "activity_tracking": {
+            "train": [
+                "activity_tracking_variant_4",
+                "activity_tracking_variant_2",
+                "activity_tracking_variant_1"
+            ],
+            "validation": [
+                "activity_tracking_variant_0"
+            ],
+            "test": [
+                "activity_tracking_variant_3"
+            ]
+        }
+    },
+    "statistics": {
+        "train": {
+            "samples": 1200,
+            "categories": {
+                "daily_planning": 150,
+                "nutrition_advice": 180,
+                "body_metrics": 120,
+                "meal_recommendation": 180,
+                "progress_analysis": 120,
+                "health_safety": 60,
+                "calorie_tracking": 150,
+                "water_sleep_tracking": 90,
+                "activity_tracking": 90,
+                "missing_data": 60
+            },
+            "template_families": [
+                "activity_tracking_variant_1",
+                "activity_tracking_variant_2",
+                "activity_tracking_variant_4",
+                "body_metrics_variant_0",
+                "body_metrics_variant_3",
+                "body_metrics_variant_4",
+                "calorie_tracking_variant_1",
+                "calorie_tracking_variant_2",
+                "calorie_tracking_variant_3",
+                "daily_planning_variant_0",
+                "daily_planning_variant_1",
+                "daily_planning_variant_4",
+                "health_safety_variant_0",
+                "health_safety_variant_1",
+                "health_safety_variant_2",
+                "meal_recommendation_variant_0",
+                "meal_recommendation_variant_2",
+                "meal_recommendation_variant_3",
+                "missing_data_variant_2",
+                "missing_data_variant_3",
+                "missing_data_variant_4",
+                "nutrition_advice_variant_0",
+                "nutrition_advice_variant_1",
+                "nutrition_advice_variant_3",
+                "progress_analysis_variant_1",
+                "progress_analysis_variant_2",
+                "progress_analysis_variant_3",
+                "water_sleep_tracking_variant_1",
+                "water_sleep_tracking_variant_2",
+                "water_sleep_tracking_variant_3"
+            ],
+            "family_count": 30,
+            "sha256": "e4489e52ba720f1fa90baaf0bc4b660e6b955233048034bfcd196488447039df"
+        },
+        "validation": {
+            "samples": 400,
+            "categories": {
+                "activity_tracking": 30,
+                "progress_analysis": 40,
+                "meal_recommendation": 60,
+                "daily_planning": 50,
+                "water_sleep_tracking": 30,
+                "calorie_tracking": 50,
+                "nutrition_advice": 60,
+                "body_metrics": 40,
+                "health_safety": 20,
+                "missing_data": 20
+            },
+            "template_families": [
+                "activity_tracking_variant_0",
+                "body_metrics_variant_2",
+                "calorie_tracking_variant_4",
+                "daily_planning_variant_2",
+                "health_safety_variant_3",
+                "meal_recommendation_variant_4",
+                "missing_data_variant_0",
+                "nutrition_advice_variant_2",
+                "progress_analysis_variant_4",
+                "water_sleep_tracking_variant_0"
+            ],
+            "family_count": 10,
+            "sha256": "bb806f8bd9fc5f0217e5b06c0021431e76baa1907d91121f1f30922343cb198a"
+        },
+        "test": {
+            "samples": 400,
+            "categories": {
+                "activity_tracking": 30,
+                "meal_recommendation": 60,
+                "nutrition_advice": 60,
+                "body_metrics": 40,
+                "calorie_tracking": 50,
+                "progress_analysis": 40,
+                "daily_planning": 50,
+                "water_sleep_tracking": 30,
+                "health_safety": 20,
+                "missing_data": 20
+            },
+            "template_families": [
+                "activity_tracking_variant_3",
+                "body_metrics_variant_1",
+                "calorie_tracking_variant_0",
+                "daily_planning_variant_3",
+                "health_safety_variant_4",
+                "meal_recommendation_variant_1",
+                "missing_data_variant_1",
+                "nutrition_advice_variant_4",
+                "progress_analysis_variant_0",
+                "water_sleep_tracking_variant_4"
+            ],
+            "family_count": 10,
+            "sha256": "d318c332480735f6d00b9b832ff0d7d9f8b8f677835cf0c6f25d8048191742e2"
+        }
+    },
+    "limitations": [
+        "Synthetic dataset",
+        "Different family IDs do not guarantee semantic independence"
+    ]
+}

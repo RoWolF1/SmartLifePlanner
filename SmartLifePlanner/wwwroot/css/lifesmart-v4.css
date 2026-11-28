@@ -1,0 +1,559 @@
+/* LifeSmart 4: horizontal navigation and compact editorial dashboard */
+body.v4-app {
+    --ls-bg: #181716;
+    --ls-panel: #323232;
+    --ls-line: #484746;
+    --ls-accent: #abbd59;
+    --ls-muted: #b9b8b4;
+    --dark: #f5f4ef;
+    --gray: #b9b8b4;
+    --border: #484746;
+    background: #181716;
+    color: var(--dark)
+}
+
+.v4-app .app-overlay {
+    display: flex;
+    flex-direction: column;
+    height: 100dvh;
+    padding: 0;
+    gap: 0;
+    background: var(--ls-bg)
+}
+
+.v4-app .sidebar {
+    width: 100%;
+    min-width: 0;
+    height: auto;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+    padding: 10px 24px;
+    background: var(--ls-bg);
+    border: 0;
+    overflow: visible;
+    border-radius: 0;
+    flex-shrink: 0
+}
+
+.v4-app .sidebar-brand {
+    min-height: 0;
+    padding: 8px 0;
+    border: 0;
+    white-space: nowrap;
+    font-size: 1.35rem;
+    color: var(--dark)
+}
+
+.v4-app .menu {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 6px;
+    overflow-x: auto;
+    flex: 1;
+    padding: 0;
+    margin: 0;
+    scrollbar-width: thin;
+    list-style: none
+}
+
+    .v4-app .menu li {
+        flex-shrink: 0;
+        margin: 0
+    }
+
+        .v4-app .menu li a {
+            min-height: 34px;
+            padding: 8px 13px;
+            border-radius: 40px;
+            background: #2d2c2b;
+            color: #eee;
+            font-size: 12px;
+            white-space: nowrap;
+            gap: 5px
+        }
+
+            .v4-app .menu li a.active {
+                background: #f5f4ef;
+                color: #171716
+            }
+
+.v4-app .menu-heading, .v4-app .sidebar-promo-card {
+    display: none
+}
+
+.v4-app .menu li a i {
+    display: none
+}
+
+.v4-app .main-content {
+    height: auto;
+    min-height: 0;
+    flex: 1;
+    margin: 0;
+    background: var(--ls-bg) !important;
+    border: 0;
+    border-radius: 0
+}
+
+.v4-app .header {
+    min-height: 48px;
+    padding: 6px 24px;
+    background: var(--ls-bg);
+    border-color: var(--ls-line)
+}
+
+    .v4-app .header small {
+        display: none
+    }
+
+    .v4-app .header h2 {
+        font-size: .9rem !important;
+        color: var(--dark) !important
+    }
+
+.v4-app .header-actions {
+    gap: 8px !important
+}
+
+.v4-app .view-container {
+    padding: 16px 24px 24px;
+    max-width: 1540px
+}
+
+.v4-app .ls-home {
+    max-width: none;
+    color: var(--dark)
+}
+
+.v4-grid {
+    display: grid;
+    grid-template-columns: 1.55fr .95fr .95fr;
+    grid-template-rows: minmax(310px,43vh) minmax(260px,34vh);
+    gap: 12px
+}
+
+    .v4-grid article {
+        min-width: 0;
+        border-radius: 20px;
+        overflow: hidden
+    }
+
+.v4-hero {
+    grid-column: span 2;
+    position: relative;
+    background: linear-gradient(90deg,#211b16a8,transparent 75%),url('../images/wellness/yoga-hero.webp') center 58%/cover;
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    padding: 24px;
+    gap: 12px
+}
+
+.v4-copy {
+    position: relative;
+    z-index: 1;
+    max-width: 55%;
+    color: white
+}
+
+.v4-app .v4-copy h1 {
+    font: 700 clamp(28px,3.3vw,52px)/1.06 Georgia,serif;
+    letter-spacing: -.04em;
+    color: white;
+    margin: 14px 0
+}
+
+.v4-copy p {
+    color: #f2e9dc;
+    margin: 0 0 20px
+}
+
+.v4-copy .ls-kicker {
+    color: #f4e9d9
+}
+
+.v4-pill, .v4-icon, .v4-link {
+    cursor: pointer;
+    font: inherit;
+    border: 0
+}
+
+.v4-pill {
+    background: #f5f4ef;
+    color: #181716;
+    border-radius: 30px;
+    padding: 9px 15px;
+    font-size: 12px;
+    font-weight: 700;
+    margin: 3px 0
+}
+
+.v4-outline {
+    background: #29231f99;
+    color: white;
+    border: 1px solid #ffffff66
+}
+
+.v4-floats {
+    width: 42%;
+    align-self: stretch;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 9px;
+    align-content: end
+}
+
+.v4-mini {
+    background: #f5f1e8e8;
+    backdrop-filter: blur(10px);
+    color: #252321;
+    border-radius: 15px;
+    padding: 12px;
+    min-width: 0
+}
+
+    .v4-mini h3 {
+        font-size: 12px !important;
+        color: #252321 !important;
+        margin: 0 0 5px
+    }
+
+    .v4-mini strong {
+        font-size: clamp(15px,1.5vw,24px);
+        display: block;
+        line-height: 1.2
+    }
+
+    .v4-mini small {
+        display: block;
+        font-size: 10px;
+        color: #57534e;
+        line-height: 1.4
+    }
+
+.v4-cal {
+    grid-column: 2
+}
+
+    .v4-cal svg {
+        display: block;
+        width: 100%;
+        height: 65px
+    }
+
+.v4-card {
+    background: var(--ls-panel);
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: var(--dark)
+}
+
+.v4-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px
+}
+
+.v4-app .v4-heading h2 {
+    font-size: clamp(14px,1.35vw,21px);
+    font-weight: 600;
+    letter-spacing: -.025em;
+    margin: 0;
+    color: var(--dark)
+}
+
+.v4-icon {
+    background: transparent;
+    color: var(--dark);
+    border: 1px solid var(--ls-line);
+    border-radius: 50%;
+    width: 28px;
+    height: 28px;
+    flex-shrink: 0
+}
+
+.v4-card strong {
+    font-size: clamp(20px,2vw,34px);
+    font-weight: 500
+}
+
+.v4-card small, .v4-card p {
+    color: var(--ls-muted);
+    font-size: 12px
+}
+
+.v4-goal {
+    align-items: center;
+    text-align: center;
+    justify-content: space-between
+}
+
+    .v4-goal .v4-heading {
+        width: 100%
+    }
+
+.v4-gauge {
+    width: 100%;
+    max-height: 155px;
+    flex: 1;
+    min-height: 80px
+}
+
+.v4-metrics {
+    display: flex;
+    gap: 30px
+}
+
+    .v4-metrics small {
+        display: block
+    }
+
+.v4-sleep-track {
+    height: 48px;
+    background: #474747;
+    border-radius: 13px;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    margin-top: auto
+}
+
+    .v4-sleep-track div {
+        height: 12px;
+        border-radius: 10px;
+        background: #abbd59;
+        width: 0
+    }
+
+.v4-link {
+    color: var(--ls-accent);
+    background: transparent;
+    text-align: left;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 0
+}
+
+.v4-bars {
+    display: flex;
+    align-items: end;
+    gap: 7px;
+    flex: 1;
+    min-height: 55px
+}
+
+.v4-bar {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: center;
+    gap: 5px;
+    font-size: 10px;
+    color: var(--ls-muted)
+}
+
+    .v4-bar i {
+        display: block;
+        width: 85%;
+        border-radius: 10px;
+        background: #a9bc59;
+        min-height: 2px
+    }
+
+    .v4-bar.missing i {
+        background: #666
+    }
+
+.v4-side {
+    display: grid;
+    grid-template-rows: .85fr 1.15fr;
+    gap: 12px;
+    min-height: 0
+}
+
+.v4-food {
+    background: #abbd59;
+    color: #20241a;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px
+}
+
+    .v4-food h2 {
+        font: 700 21px/1.1 Georgia,serif;
+        color: #20241a !important;
+        margin: 0
+    }
+
+    .v4-food span, .v4-food small {
+        font-size: 11px
+    }
+
+    .v4-food .v4-link {
+        color: #20241a
+    }
+
+.v4-water {
+    gap: 5px;
+    padding: 14px
+}
+
+    .v4-water .v4-heading strong {
+        font-size: 18px
+    }
+
+.v4-water-track {
+    height: 7px;
+    background: #555;
+    border-radius: 9px;
+    overflow: hidden;
+    flex-shrink: 0
+}
+
+    .v4-water-track span {
+        display: block;
+        height: 100%;
+        background: #efbe68;
+        width: 0
+    }
+
+.v4-water .v4-bars {
+    min-height: 35px
+}
+
+.v4-footer {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    padding: 10px 4px;
+    font-size: 12px;
+    color: var(--ls-muted)
+}
+
+.v4-app .ls-tile {
+    background: var(--ls-panel);
+    border-color: var(--ls-line)
+}
+
+.v4-app .ls-food-art {
+    background: #46443d
+}
+
+.v4-app .ls-food, .v4-app .ls-act {
+    background: #282727;
+    border-color: var(--ls-line)
+}
+
+.v4-app.ls-day-theme {
+    --ls-bg: #f0f2e5;
+    --ls-panel: #fff;
+    --ls-line: #d9d9ce;
+    --dark: #252421;
+    --ls-muted: #65655d;
+    --gray: #65655d;
+    --ls-accent: #64752d
+}
+
+    .v4-app.ls-day-theme .v4-mini {
+        color: #252321
+    }
+
+    .v4-app.ls-day-theme .v4-link {
+        color: #64752d
+    }
+
+    .v4-app.ls-day-theme .v4-food .v4-link {
+        color: #20241a
+    }
+
+@media(max-width:1000px) {
+    .v4-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto
+    }
+
+    .v4-hero {
+        min-height: 340px
+    }
+
+    .v4-card {
+        min-height: 220px
+    }
+
+    .v4-side {
+        grid-column: 1/-1;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto
+    }
+
+    .v4-app .sidebar {
+        padding: 8px 12px
+    }
+
+    .v4-app .view-container {
+        padding: 12px
+    }
+
+    .v4-app .header {
+        padding: 6px 12px
+    }
+}
+
+@media(max-width:600px) {
+    .v4-grid {
+        display: flex;
+        flex-direction: column
+    }
+
+    .v4-hero {
+        min-height: 390px;
+        padding: 16px;
+        flex-direction: column
+    }
+
+    .v4-copy {
+        max-width: 100%
+    }
+
+    .v4-floats {
+        width: 100%;
+        grid-template-columns: repeat(3,1fr)
+    }
+
+    .v4-cal {
+        grid-column: auto
+    }
+
+    .v4-side {
+        display: flex;
+        flex-direction: column
+    }
+
+    .v4-app .sidebar {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 4px
+    }
+
+    .v4-app .header {
+        flex-wrap: wrap
+    }
+
+    .v4-app .header-actions {
+        flex-wrap: wrap
+    }
+
+    .v4-app .menu {
+        width: 100%
+    }
+}

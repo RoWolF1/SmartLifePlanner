@@ -1,40 +1,48 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using SmartLifePlanner.Models;
-using System.Net;
-using System.Text;
+using System.Security.Claims;
+using System.Net.Http.Json;
 using System.Text.Json;
 
 namespace SmartLifePlanner.Controllers
 {
+    [Authorize]
     [ApiController]
     [Route("api/[controller]")]
     public class ChatController : ControllerBase
     {
         private readonly LifeSmartDbContext _context;
-        private readonly IConfiguration _config;
         private readonly IHttpClientFactory _httpClientFactory;
 
-        public ChatController(LifeSmartDbContext context, IConfiguration config, IHttpClientFactory httpClientFactory)
+        public ChatController(
+            LifeSmartDbContext context,
+            IHttpClientFactory httpClientFactory)
         {
             _context = context;
-            _config = config;
             _httpClientFactory = httpClientFactory;
         }
 
         public class ChatRequestDto
         {
-            public int UserId { get; set; } = 1;
-            public string Message { get; set; } = string.Empty;
+            public int UserId { get; set; }
+            public string Message { get; set; } = "";
         }
 
         [HttpGet("history")]
-        public async Task<IActionResult> GetChatHistory([FromQuery] int userId = 1)
+        public async Task<IActionResult> GetChatHistory()
         {
+            if (!int.TryParse(
+                User.FindFirstValue(ClaimTypes.NameIdentifier),
+                out int userId))
+                return Unauthorized();
+
             var history = await _context.ChatMessages
                 .Where(c => c.UserId == userId)
-                .OrderBy(c => c.CreatedAt)
+                .OrderByDescending(c => c.CreatedAt)
                 .Take(50)
+                .OrderBy(c => c.CreatedAt)
                 .Select(c => new
                 {
                     c.MessageId,
@@ -48,248 +56,241 @@ namespace SmartLifePlanner.Controllers
         }
 
         [HttpPost("ask")]
-        public async Task<IActionResult> AskAi([FromBody] ChatRequestDto req)
+        public async Task<IActionResult> AskAi(
+            [FromBody] ChatRequestDto req)
         {
-            if (string.IsNullOrWhiteSpace(req.Message))
-                return BadRequest("Tin nhắn không được để trống.");
+            if (!int.TryParse(
+                User.FindFirstValue(ClaimTypes.NameIdentifier),
+                out int userId))
+                return Unauthorized();
 
-            var user = await _context.Users.Include(u => u.Role).FirstOrDefaultAsync(u => u.UserId == req.UserId);
-            if (user == null) return NotFound("Người dùng không tồn tại.");
+            if (string.IsNullOrWhiteSpace(req.Message)
+                || req.Message.Length > 2000)
+                return BadRequest("Tin nhắn không hợp lệ.");
+
+            var user = await _context.Users
+                .FirstOrDefaultAsync(u => u.UserId == userId);
+
+            if (user == null)
+                return NotFound("Không tìm thấy người dùng.");
 
             var today = DateTime.Today;
+            var yesterday = today.AddDays(-1);
             var tomorrow = today.AddDays(1);
 
-            // 1. TÍNH TOÁN SINH TRẮC & CHUYỂN HÓA
-            double heightM = user.Height / 100.0;
-            double bmi = Math.Round(user.Weight / (heightM * heightM), 1);
-            double bmr = (user.Gender == "Nam")
-                ? (10 * user.Weight + 6.25 * user.Height - 5 * user.Age + 5)
-                : (10 * user.Weight + 6.25 * user.Height - 5 * user.Age - 161);
+            // 1. Tính chỉ số cơ thể
 
-            int targetCalories = user.TargetCalories > 0 ? user.TargetCalories : 2150;
+            double? bmi = null;
+            double? bmr = null;
+            double? tdee = null;
 
-            // 2. DỮ LIỆU ĂN UỐNG HÔM NAY
-            var todayMeals = await _context.DailyMeals
-                .Where(dm => dm.UserId == req.UserId && dm.PlanDate == today)
-                .Include(dm => dm.Meal)
-                .ToListAsync();
-
-            int caloConsumedToday = todayMeals.Sum(m => m.Meal?.Calories ?? 0);
-            int remainingCaloriesToday = Math.Max(0, targetCalories - caloConsumedToday);
-
-            var mealNamesToday = todayMeals.Select(m => $"{m.MealType}: {m.Meal?.MealName} ({m.Meal?.Calories} kcal)").ToList();
-            string eatenSummaryToday = mealNamesToday.Any() ? string.Join(", ", mealNamesToday) : "Chưa có món nào được ghi nhận";
-
-            // 3. DỮ LIỆU KẾ HOẠCH NGÀY MAI (ĐỂ AI BIẾT TRƯA MAI/TỐI MAI ĐÃ LÊN ĐƠN CHƯA)
-            var tomorrowMeals = await _context.DailyMeals
-                .Where(dm => dm.UserId == req.UserId && dm.PlanDate == tomorrow)
-                .Include(dm => dm.Meal)
-                .ToListAsync();
-
-            var mealNamesTomorrow = tomorrowMeals.Select(m => $"{m.MealType}: {m.Meal?.MealName} ({m.Meal?.Calories} kcal)").ToList();
-            string planTomorrowSummary = mealNamesTomorrow.Any() ? string.Join(", ", mealNamesTomorrow) : "Chưa lên lịch món nào cho ngày mai";
-
-            // 4. KHO MÓN ĂN TRONG HỆ THỐNG
-            var allActiveMeals = await _context.Meals.Where(m => m.IsActive).ToListAsync();
-            var availableLunchMeals = allActiveMeals.Where(m => m.MealType.ToLower() == "lunch").Take(8).ToList();
-            var availableDinnerMeals = allActiveMeals.Where(m => m.MealType.ToLower() == "dinner").Take(8).ToList();
-
-            string lunchInDb = string.Join(" | ", availableLunchMeals.Select(m => $"{m.MealName} ({m.Calories} kcal, {m.Price:N0}đ)"));
-            string dinnerInDb = string.Join(" | ", availableDinnerMeals.Select(m => $"{m.MealName} ({m.Calories} kcal, {m.Price:N0}đ)"));
-
-            // 5. NGỮ CẢNH HỘI THOẠI GẦN ĐÂY
-            var recentChats = await _context.ChatMessages
-                .Where(c => c.UserId == req.UserId)
-                .OrderByDescending(c => c.CreatedAt)
-                .Take(4)
-                .OrderBy(c => c.CreatedAt)
-                .ToListAsync();
-
-            var conversationContext = new StringBuilder();
-            foreach (var chat in recentChats)
+            if (user.Height > 0 && user.Weight > 0)
             {
-                conversationContext.AppendLine($"{(chat.Sender == "User" ? "Người dùng" : "LifeSmart AI")}: {chat.MessageText}");
-            }
+                double heightM = user.Height / 100.0;
 
-            // 6. ĐÓNG GÓI SYSTEM PROMPT TOÀN DIỆN
-            string systemPrompt = $@"
-Bạn là Trợ lý Dinh dưỡng & Huấn luyện viên Lối sống AI của hệ sinh thái LifeSmart.
-Bạn đang trò chuyện trực tiếp với người dùng và có quyền truy cập vào thông tin thể trạng thực tế của họ trong hệ thống:
+                bmi = Math.Round(
+                    user.Weight / (heightM * heightM), 2);
 
-[THÔNG TIN NGƯỜI DÙNG]:
-- Họ tên: {user.FullName} ({user.Gender}, {user.Age} tuổi)
-- Chiều cao: {user.Height} cm, Cân nặng: {user.Weight} kg -> Chỉ số BMI: {bmi}
-- Năng lượng nền BMR: {bmr:N0} kcal
-- Mức vận động: {user.ActivityLevel} | Mục tiêu: {user.Goal}
-- Mục tiêu calo mỗi ngày: {targetCalories} kcal
-
-[TIẾN TRÌNH THỰC TẾ HÔM NAY]:
-- Các món đã ăn hôm nay: {eatenSummaryToday}
-- Tổng calo hôm nay: {caloConsumedToday} kcal | Calo còn thiếu: {remainingCaloriesToday} kcal
-
-[KẾ HOẠCH NGÀY MAI]:
-- Tiến trình thực đơn ngày mai: {planTomorrowSummary}
-
-[KHO MÓN ĂN TRƯA CÓ SẴN]:
-{lunchInDb}
-
-[KHO MÓN ĂN TỐI CÓ SẴN]:
-{dinnerInDb}
-
-[NGỮ CẢNH CÁC CÂU CHAT GẦN ĐÂY]:
-{conversationContext}
-
-[QUY TẮC PHẢN HỒI]:
-1. Luôn chào thân thiện, xưng hô là 'LifeSmart AI' hoặc 'Mình' và gọi người dùng là '{user.FullName.Split(' ').Last()}'.
-2. Nếu người dùng hỏi về ngày mai (bữa sáng, trưa mai, tối mai), hãy dựa vào mục tiêu calo ({targetCalories} kcal) và phân bổ: Bữa sáng ~25%, Bữa trưa ~40% (~{(int)(targetCalories * 0.4)} kcal), Bữa tối ~35%. Ưu tiên đề xuất cụ thể các món trong kho thực đơn.
-3. Phân tích súc tích, ngắn gọn, khoa học theo chuẩn viện dinh dưỡng (dưới 3 đoạn văn).
-";
-
-            string apiKey = (_config["GeminiConfig:ApiKey"] ?? "").Trim();
-            string configuredModel = (_config["GeminiConfig:Model"] ?? "gemini-3.8-flash").Trim();
-
-            // Hàm tạo câu trả lời dự phòng thông minh cục bộ khi Google quá tải (503 / 429 / Timeout)
-            string GenerateLocalFallbackResponse()
-            {
-                string msgLower = req.Message.ToLower();
-                string userName = user.FullName.Split(' ').Last();
-
-                if (msgLower.Contains("mai"))
+                if (user.Age >= 18 &&
+                    (user.Gender == "Nam" || user.Gender == "Nữ"))
                 {
-                    // Người dùng hỏi về ngày mai (trưa mai, tối mai, ngày mai ăn gì)
-                    var pickMeal = availableLunchMeals.OrderBy(x => Guid.NewGuid()).FirstOrDefault()
-                                   ?? allActiveMeals.FirstOrDefault();
-                    string mealName = pickMeal != null ? $"{pickMeal.MealName} ({pickMeal.Calories} kcal)" : "Cơm gà xối mỡ & canh cải";
-                    int targetLunch = (int)Math.Round(targetCalories * 0.40);
-
-                    return $"Chào {userName}! Để chuẩn bị cho ngày mai đạt mục tiêu {targetCalories} kcal, bữa trưa nên chiếm khoảng 40% năng lượng (~{targetLunch} kcal). " +
-                           $"Gợi ý món trưa mai cho bạn là: **{mealName}**. Món này cung cấp đủ carbs phức và protein để bạn duy trì năng lượng học tập và làm việc suốt buổi chiều!";
-                }
-                else if (msgLower.Contains("tối"))
-                {
-                    // Hỏi về bữa tối
-                    var pickDinner = availableDinnerMeals.OrderBy(x => Guid.NewGuid()).FirstOrDefault()
-                                     ?? allActiveMeals.FirstOrDefault();
-                    string dinnerName = pickDinner != null ? $"{pickDinner.MealName} ({pickDinner.Calories} kcal)" : "Salad ức gà sốt mè";
-
-                    return $"Chào {userName}! Hôm nay bạn đã nạp {caloConsumedToday} kcal, còn thiếu khoảng {remainingCaloriesToday} kcal để chạm mục tiêu {targetCalories} kcal. " +
-                           $"Tối nay bạn nên ưu tiên món nhẹ nhàng, giàu đạm như: **{dinnerName}** để cơ thể hồi phục tốt nhất mà không gây đầy bụng trước khi ngủ nhé!";
-                }
-                else
-                {
-                    // Lời khuyên chung
-                    return $"Chào {userName}! Hôm nay bạn đã tiêu thụ {caloConsumedToday}/{targetCalories} kcal (còn thiếu khoảng {remainingCaloriesToday} kcal). " +
-                           $"Chỉ số BMR của bạn là {bmr:N0} kcal. Bạn có muốn LifeSmart AI lên thực đơn chi tiết cho bữa tiếp theo không?";
+                    bmr = Math.Round(
+                        10 * user.Weight
+                        + 6.25 * user.Height
+                        - 5 * user.Age
+                        + (user.Gender == "Nam" ? 5 : -161), 2);
                 }
             }
 
-            var handler = new SocketsHttpHandler
+            double factor = user.ActivityLevel switch
             {
-                PooledConnectionLifetime = TimeSpan.FromMinutes(2),
-                UseProxy = false,
-                EnableMultipleHttp2Connections = true
+                "Ít vận động" => 1.2,
+                "Vận động nhẹ" => 1.375,
+                "Vận động vừa" => 1.55,
+                "Vận động nhiều" => 1.725,
+                "Rất nhiều" => 1.9,
+                _ => 0
             };
 
-            using var client = new HttpClient(handler);
-            client.Timeout = TimeSpan.FromSeconds(15);
+            if (bmr.HasValue && factor > 0)
+                tdee = Math.Round(bmr.Value * factor, 2);
 
-            var payload = new
-            {
-                contents = new[]
-                {
-                    new
-                    {
-                        role = "user",
-                        parts = new[]
-                        {
-                            new { text = $"{systemPrompt}\n\n[CÂU HỎI HIỆN TẠI CỦA NGƯỜI DÙNG]: {req.Message}" }
-                        }
-                    }
-                },
-                generationConfig = new
-                {
-                    temperature = 0.3,
-                    maxOutputTokens = 600
-                }
-            };
+            // 2. Món ăn thực tế hôm nay
 
-            string endpoint = $"https://generativelanguage.googleapis.com/v1beta/models/{configuredModel}:generateContent?key={apiKey}";
-            var content = new StringContent(JsonSerializer.Serialize(payload), Encoding.UTF8, "application/json");
+            var eatenMeals = await _context.DailyMeals
+                .Include(m => m.Meal)
+                .Where(m => m.UserId == userId
+                    && m.PlanDate >= today
+                    && m.PlanDate < tomorrow
+                    && m.IsEaten)
+                .ToListAsync();
+
+            int? consumedCalories = eatenMeals.Count > 0
+                ? eatenMeals.Sum(m => m.Meal?.Calories ?? 0)
+                : null;
+
+            int? remainingCalories =
+                consumedCalories.HasValue && user.TargetCalories > 0
+                ? Math.Max(0,
+                    user.TargetCalories - consumedCalories.Value)
+                : null;
+
+            // 3. Dữ liệu uống nước
+
+            var waterLogs = await _context.WaterLogs
+                .Where(w => w.UserId == userId
+                    && w.LogDate >= yesterday
+                    && w.LogDate < tomorrow)
+                .ToListAsync();
+
+            var waterToday = waterLogs
+                .Where(w => w.LogDate.Date == today)
+                .ToList();
+
+            var waterYesterday = waterLogs
+                .Where(w => w.LogDate.Date == yesterday)
+                .ToList();
+
+            int? waterTodayMl = waterToday.Count > 0
+                ? waterToday.Sum(w => w.HydrationAmountMl)
+                : null;
+
+            int? waterYesterdayMl = waterYesterday.Count > 0
+                ? waterYesterday.Sum(w => w.HydrationAmountMl)
+                : null;
+
+            // 4. Dữ liệu vận động
+
+            var tracking = await _context.DailyTrackings
+                .Where(t => t.UserId == userId
+                    && t.TrackingDate >= today
+                    && t.TrackingDate < tomorrow)
+                .OrderByDescending(t => t.TrackingId)
+                .FirstOrDefaultAsync();
+
+            // 5. Dữ liệu giấc ngủ gần nhất
+
+            var sleep = await _context.SleepLogs
+                .Where(s => s.UserId == userId)
+                .OrderByDescending(s => s.SleepDate)
+                .ThenByDescending(s => s.SleepId)
+                .FirstOrDefaultAsync();
+
+            // 6. Đóng gói dữ liệu SQL Server
+
+            string context = $"""
+                Ngày hiện tại: {today:dd/MM/yyyy}
+
+                HỒ SƠ NGƯỜI DÙNG:
+                Tuổi: {user.Age}
+                Giới tính: {user.Gender}
+                Chiều cao: {user.Height} cm
+                Cân nặng: {user.Weight} kg
+                Mục tiêu: {user.Goal}
+                Mức vận động: {user.ActivityLevel}
+                BMI: {bmi?.ToString() ?? "Chưa có dữ liệu"}
+                BMR kcal/ngày: {bmr?.ToString() ?? "Chưa có dữ liệu"}
+                TDEE kcal/ngày: {tdee?.ToString() ?? "Chưa có dữ liệu"}
+
+                DINH DƯỠNG:
+                Mục tiêu calo: {user.TargetCalories} kcal
+                Calo đã ăn hôm nay: {consumedCalories?.ToString() ?? "Chưa có dữ liệu"}
+                Calo còn lại: {remainingCalories?.ToString() ?? "Chưa có dữ liệu"}
+
+                UỐNG NƯỚC:
+                Mục tiêu: {user.TargetWater} lít
+                Nước hôm nay (ml): {waterTodayMl?.ToString() ?? "Chưa có dữ liệu"}
+                Nước hôm qua (ml): {waterYesterdayMl?.ToString() ?? "Chưa có dữ liệu"}
+
+                VẬN ĐỘNG:
+                Số bước hôm nay: {tracking?.StepsCount.ToString() ?? "Chưa có dữ liệu"}
+
+                GIẤC NGỦ GẦN NHẤT:
+                Ngày: {sleep?.SleepDate.ToString("dd/MM/yyyy") ?? "Chưa có dữ liệu"}
+                Thời lượng phút: {sleep?.DurationMinutes.ToString() ?? "Chưa có dữ liệu"}
+
+                Chỉ sử dụng số liệu đã cung cấp.
+                Không tự suy đoán dữ liệu còn thiếu.
+                Không chẩn đoán bệnh hoặc kê thuốc.
+                """;
+
+            // 7. Gọi AI tự sinh v0.2
 
             try
             {
-                var response = await client.PostAsync(endpoint, content);
-                var jsonStr = await response.Content.ReadAsStringAsync();
+                var client = _httpClientFactory.CreateClient();
+                client.Timeout = TimeSpan.FromSeconds(90);
 
-                // Nếu Google bị 503 (quá tải), 429 (hạn mức) -> Tự động dùng fallback trả lời người dùng ngay, không báo lỗi
-                if (response.StatusCode == HttpStatusCode.ServiceUnavailable ||
-                    response.StatusCode == (HttpStatusCode)429 ||
-                    (int)response.StatusCode >= 500)
-                {
-                    string fallbackAiReply = GenerateLocalFallbackResponse();
-                    await SaveChatMessage(req.UserId, "User", req.Message);
-                    await SaveChatMessage(req.UserId, "AI", fallbackAiReply);
-
-                    return Ok(new
+                var response = await client.PostAsJsonAsync(
+                    "http://127.0.0.1:8001/ai/generate",
+                    new
                     {
-                        reply = fallbackAiReply,
-                        time = DateTime.Now.ToString("HH:mm")
+                        message = req.Message,
+                        context = context
                     });
-                }
 
                 if (!response.IsSuccessStatusCode)
                 {
-                    return BadRequest($"Lỗi từ Google AI (Status {response.StatusCode}): {jsonStr}");
+                    return StatusCode(502, new
+                    {
+                        reply = "AI Server đang gặp lỗi."
+                    });
                 }
 
-                using var doc = JsonDocument.Parse(jsonStr);
-                string aiReply = "Mô hình không trả về nội dung.";
+                var result = await response.Content
+                    .ReadFromJsonAsync<JsonElement>();
 
-                if (doc.RootElement.TryGetProperty("candidates", out var candidates) &&
-                    candidates.GetArrayLength() > 0 &&
-                    candidates[0].TryGetProperty("content", out var contentElem) &&
-                    contentElem.TryGetProperty("parts", out var parts) &&
-                    parts.GetArrayLength() > 0 &&
-                    parts[0].TryGetProperty("text", out var textElem))
-                {
-                    aiReply = textElem.GetString() ?? aiReply;
-                }
+                string reply = result
+                    .GetProperty("reply")
+                    .GetString() ?? "";
 
-                await SaveChatMessage(req.UserId, "User", req.Message);
-                await SaveChatMessage(req.UserId, "AI", aiReply);
+                if (string.IsNullOrWhiteSpace(reply))
+                    return StatusCode(502, new
+                    {
+                        reply = "AI không trả về nội dung."
+                    });
+
+                // 8. Lưu lịch sử chat vào SQL Server
+
+                _context.ChatMessages.AddRange(
+                    new ChatMessage
+                    {
+                        UserId = userId,
+                        Sender = "User",
+                        MessageText = req.Message,
+                        CreatedAt = DateTime.Now
+                    },
+                    new ChatMessage
+                    {
+                        UserId = userId,
+                        Sender = "AI",
+                        MessageText = reply,
+                        CreatedAt = DateTime.Now
+                    });
+
+                await _context.SaveChangesAsync();
 
                 return Ok(new
                 {
-                    reply = aiReply,
-                    time = DateTime.Now.ToString("HH:mm")
+                    reply = reply,
+                    time = DateTime.Now.ToString("HH:mm"),
+                    model_version = "slp-generative-v0.2"
                 });
             }
-            catch (Exception)
+            catch (HttpRequestException)
             {
-                // Khi mạng rớt hoặc timeout
-                string safeReply = GenerateLocalFallbackResponse();
-                await SaveChatMessage(req.UserId, "User", req.Message);
-                await SaveChatMessage(req.UserId, "AI", safeReply);
-
-                return Ok(new
+                return StatusCode(503, new
                 {
-                    reply = safeReply,
-                    time = DateTime.Now.ToString("HH:mm")
+                    reply = "Chưa kết nối được AI Server port 8001."
                 });
             }
-        }
-
-        private async Task SaveChatMessage(int userId, string sender, string text)
-        {
-            var msg = new ChatMessage
+            catch (TaskCanceledException)
             {
-                UserId = userId,
-                Sender = sender,
-                MessageText = text,
-                CreatedAt = DateTime.Now
-            };
-            _context.ChatMessages.Add(msg);
-            await _context.SaveChangesAsync();
+                return StatusCode(504, new
+                {
+                    reply = "AI phản hồi quá thời gian."
+                });
+            }
         }
     }
 }

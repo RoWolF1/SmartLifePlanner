@@ -1,0 +1,2102 @@
+[
+    {
+        "id": "SLP_V2_001876",
+        "category": "activity_tracking",
+        "template_family": "activity_tracking_variant_0",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Mục tiêu 10047 bước. Đã đi 4941 bước. Còn thiếu bao nhiêu bước?"
+            },
+            {
+                "role": "assistant",
+                "content": "Bạn còn thiếu 5106 bước."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001936",
+        "category": "activity_tracking",
+        "template_family": "activity_tracking_variant_0",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Mục tiêu 8641 bước. Đã đi 5565 bước. Còn thiếu bao nhiêu bước?"
+            },
+            {
+                "role": "assistant",
+                "content": "Bạn còn thiếu 3076 bước."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001867",
+        "category": "activity_tracking",
+        "template_family": "activity_tracking_variant_1",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Sáng đi 4355 bước, chiều đi 4420 bước. Tổng cộng bao nhiêu bước?"
+            },
+            {
+                "role": "assistant",
+                "content": "Tổng cộng 8775 bước."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001992",
+        "category": "activity_tracking",
+        "template_family": "activity_tracking_variant_1",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Sáng đi 1815 bước, chiều đi 1284 bước. Tổng cộng bao nhiêu bước?"
+            },
+            {
+                "role": "assistant",
+                "content": "Tổng cộng 3099 bước."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001953",
+        "category": "activity_tracking",
+        "template_family": "activity_tracking_variant_2",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Mục tiêu 6129 bước. Sáng đi 4502, chiều đi 4081 bước. Còn thiếu bao nhiêu?"
+            },
+            {
+                "role": "assistant",
+                "content": "Bạn đã đạt hoặc vượt mục tiêu số bước hôm nay."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001988",
+        "category": "activity_tracking",
+        "template_family": "activity_tracking_variant_2",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Mục tiêu 7495 bước. Sáng đi 1381, chiều đi 1702 bước. Còn thiếu bao nhiêu?"
+            },
+            {
+                "role": "assistant",
+                "content": "Bạn còn thiếu 4412 bước."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001919",
+        "category": "activity_tracking",
+        "template_family": "activity_tracking_variant_3",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi vận động 88 phút. Đổi sang giây."
+            },
+            {
+                "role": "assistant",
+                "content": "88 phút tương đương 5280 giây."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001864",
+        "category": "activity_tracking",
+        "template_family": "activity_tracking_variant_3",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi vận động 76 phút. Đổi sang giây."
+            },
+            {
+                "role": "assistant",
+                "content": "76 phút tương đương 4560 giây."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001870",
+        "category": "activity_tracking",
+        "template_family": "activity_tracking_variant_4",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Mục tiêu 10247 bước. Đã đi 6545 bước. Tôi đã hoàn thành bao nhiêu phần trăm?"
+            },
+            {
+                "role": "assistant",
+                "content": "Bạn đã hoàn thành 63.9% mục tiêu."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001980",
+        "category": "activity_tracking",
+        "template_family": "activity_tracking_variant_4",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Mục tiêu 9654 bước. Đã đi 7852 bước. Tôi đã hoàn thành bao nhiêu phần trăm?"
+            },
+            {
+                "role": "assistant",
+                "content": "Bạn đã hoàn thành 81.3% mục tiêu."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001701",
+        "category": "body_metrics",
+        "template_family": "body_metrics_variant_0",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tuổi 38, giới tính nữ, cao 185 cm, nặng 53.2 kg. Tính BMI."
+            },
+            {
+                "role": "assistant",
+                "content": "BMI ước tính là 15.54. BMI không phải kết luận chẩn đoán sức khỏe."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001811",
+        "category": "body_metrics",
+        "template_family": "body_metrics_variant_0",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tuổi 56, giới tính nam, cao 180 cm, nặng 50.2 kg. Tính BMI."
+            },
+            {
+                "role": "assistant",
+                "content": "BMI ước tính là 15.49. BMI không phải kết luận chẩn đoán sức khỏe."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001797",
+        "category": "body_metrics",
+        "template_family": "body_metrics_variant_1",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tuổi 53, giới tính nữ, cao 158 cm, nặng 65.5 kg. Tính BMR theo Mifflin-St Jeor."
+            },
+            {
+                "role": "assistant",
+                "content": "BMR ước tính là 1216.5 kcal/ngày theo công thức Mifflin-St Jeor."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001847",
+        "category": "body_metrics",
+        "template_family": "body_metrics_variant_1",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tuổi 56, giới tính nữ, cao 189 cm, nặng 50.5 kg. Tính BMR theo Mifflin-St Jeor."
+            },
+            {
+                "role": "assistant",
+                "content": "BMR ước tính là 1245.2 kcal/ngày theo công thức Mifflin-St Jeor."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001828",
+        "category": "body_metrics",
+        "template_family": "body_metrics_variant_2",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tuổi 45, giới tính nữ, cao 153 cm, nặng 93.7 kg. Hệ số vận động 1.725. Tính TDEE theo Mifflin-St Jeor."
+            },
+            {
+                "role": "assistant",
+                "content": "BMR ước tính: 1507.2 kcal/ngày. TDEE ước tính: 2600.0 kcal/ngày."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001748",
+        "category": "body_metrics",
+        "template_family": "body_metrics_variant_2",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tuổi 18, giới tính nam, cao 179 cm, nặng 67.3 kg. Hệ số vận động 1.9. Tính TDEE theo Mifflin-St Jeor."
+            },
+            {
+                "role": "assistant",
+                "content": "BMR ước tính: 1706.8 kcal/ngày. TDEE ước tính: 3242.8 kcal/ngày."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001734",
+        "category": "body_metrics",
+        "template_family": "body_metrics_variant_3",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi có BMR 1525.2 kcal/ngày và hệ số vận động 1.725. TDEE là bao nhiêu?"
+            },
+            {
+                "role": "assistant",
+                "content": "TDEE ước tính là 2631.0 kcal/ngày."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001819",
+        "category": "body_metrics",
+        "template_family": "body_metrics_variant_3",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi có BMR 1805.2 kcal/ngày và hệ số vận động 1.2. TDEE là bao nhiêu?"
+            },
+            {
+                "role": "assistant",
+                "content": "TDEE ước tính là 2166.2 kcal/ngày."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001655",
+        "category": "body_metrics",
+        "template_family": "body_metrics_variant_4",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tuổi 39, giới tính nam, cao 151 cm, nặng 64.5 kg. Tính BMI và BMR."
+            },
+            {
+                "role": "assistant",
+                "content": "BMI ước tính: 28.29. BMR ước tính: 1398.8 kcal/ngày theo Mifflin-St Jeor."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001815",
+        "category": "body_metrics",
+        "template_family": "body_metrics_variant_4",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tuổi 42, giới tính nữ, cao 188 cm, nặng 68.3 kg. Tính BMI và BMR."
+            },
+            {
+                "role": "assistant",
+                "content": "BMI ước tính: 19.32. BMR ước tính: 1487.0 kcal/ngày theo Mifflin-St Jeor."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000111",
+        "category": "calorie_tracking",
+        "template_family": "calorie_tracking_variant_0",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Mục tiêu của tôi là 1822 kcal. Đã ăn 1675 kcal. Tôi còn bao nhiêu?"
+            },
+            {
+                "role": "assistant",
+                "content": "Bạn còn 147 kcal. Phép tính: 1822 - 1675 = 147 kcal."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000056",
+        "category": "calorie_tracking",
+        "template_family": "calorie_tracking_variant_0",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Mục tiêu của tôi là 1798 kcal. Đã ăn 1709 kcal. Tôi còn bao nhiêu?"
+            },
+            {
+                "role": "assistant",
+                "content": "Bạn còn 89 kcal. Phép tính: 1798 - 1709 = 89 kcal."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000237",
+        "category": "calorie_tracking",
+        "template_family": "calorie_tracking_variant_1",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Giới hạn hôm nay là 2497 kcal. Sáng ăn 607 kcal, trưa ăn 896 kcal, ăn nhẹ 162 kcal. Hãy tính lượng calo còn lại."
+            },
+            {
+                "role": "assistant",
+                "content": "Bạn còn 832 kcal. Phép tính: 2497 - 1665 = 832 kcal."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000172",
+        "category": "calorie_tracking",
+        "template_family": "calorie_tracking_variant_1",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Giới hạn hôm nay là 2603 kcal. Sáng ăn 304 kcal, trưa ăn 843 kcal, ăn nhẹ 285 kcal. Hãy tính lượng calo còn lại."
+            },
+            {
+                "role": "assistant",
+                "content": "Bạn còn 1171 kcal. Phép tính: 2603 - 1432 = 1171 kcal."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000188",
+        "category": "calorie_tracking",
+        "template_family": "calorie_tracking_variant_2",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi đã nạp 3164 kcal trong khi mục tiêu là 2733 kcal. Tôi vượt mục tiêu bao nhiêu?"
+            },
+            {
+                "role": "assistant",
+                "content": "Bạn đã vượt mục tiêu 431 kcal. Phép tính: 3164 - 2733 = 431 kcal. Không cần nhịn ăn để bù lại."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000248",
+        "category": "calorie_tracking",
+        "template_family": "calorie_tracking_variant_2",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi đã nạp 3065 kcal trong khi mục tiêu là 2787 kcal. Tôi vượt mục tiêu bao nhiêu?"
+            },
+            {
+                "role": "assistant",
+                "content": "Bạn đã vượt mục tiêu 278 kcal. Phép tính: 3065 - 2787 = 278 kcal. Không cần nhịn ăn để bù lại."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000049",
+        "category": "calorie_tracking",
+        "template_family": "calorie_tracking_variant_3",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Mục tiêu là 1731 kcal. Tổng năng lượng đã ăn là 1731 kcal. Tôi đã đạt mục tiêu chưa?"
+            },
+            {
+                "role": "assistant",
+                "content": "Bạn đã đạt mục tiêu 1731 kcal. Chênh lệch so với mục tiêu là 0 kcal."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000179",
+        "category": "calorie_tracking",
+        "template_family": "calorie_tracking_variant_3",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Mục tiêu là 2612 kcal. Tổng năng lượng đã ăn là 2612 kcal. Tôi đã đạt mục tiêu chưa?"
+            },
+            {
+                "role": "assistant",
+                "content": "Bạn đã đạt mục tiêu 2612 kcal. Chênh lệch so với mục tiêu là 0 kcal."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000070",
+        "category": "calorie_tracking",
+        "template_family": "calorie_tracking_variant_4",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Ngân sách năng lượng cả ngày là 2710 kcal. Tổng các bữa đã ăn là 1131 kcal. Hãy đánh giá ngân sách còn lại."
+            },
+            {
+                "role": "assistant",
+                "content": "Bạn còn 1579 kcal. Phép tính: 2710 - 1131 = 1579 kcal."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000115",
+        "category": "calorie_tracking",
+        "template_family": "calorie_tracking_variant_4",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Ngân sách năng lượng cả ngày là 2973 kcal. Tổng các bữa đã ăn là 1442 kcal. Hãy đánh giá ngân sách còn lại."
+            },
+            {
+                "role": "assistant",
+                "content": "Bạn còn 1531 kcal. Phép tính: 2973 - 1442 = 1531 kcal."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001476",
+        "category": "daily_planning",
+        "template_family": "daily_planning_variant_0",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi học từ 7:00 đến 11:00. Tôi thích tập yoga nhẹ. Hãy lập lịch sinh hoạt sau giờ học."
+            },
+            {
+                "role": "assistant",
+                "content": "11:00 - 11:30: Ăn một bữa phù hợp và nghỉ ngơi.\n11:30 - 12:00: Thư giãn hoặc chuẩn bị công việc.\n12:00 - 13:00: Học tập hoặc hoàn thành nhiệm vụ.\n13:00 - 13:30: Dành thời gian tập yoga nhẹ.\nCó thể điều chỉnh lịch theo nhu cầu và thời gian thực tế."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001411",
+        "category": "daily_planning",
+        "template_family": "daily_planning_variant_0",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi học từ 10:00 đến 13:00. Tôi thích nghỉ ngơi. Hãy lập lịch sinh hoạt sau giờ học."
+            },
+            {
+                "role": "assistant",
+                "content": "13:00 - 13:30: Ăn một bữa phù hợp và nghỉ ngơi.\n13:30 - 14:00: Thư giãn hoặc chuẩn bị công việc.\n14:00 - 15:00: Học tập hoặc hoàn thành nhiệm vụ.\n15:00 - 15:30: Dành thời gian nghỉ ngơi.\nCó thể điều chỉnh lịch theo nhu cầu và thời gian thực tế."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001422",
+        "category": "daily_planning",
+        "template_family": "daily_planning_variant_1",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi học từ 7:00 đến 11:00. Tôi thích giãn cơ. Sắp xếp thời gian ăn uống và nghỉ ngơi."
+            },
+            {
+                "role": "assistant",
+                "content": "11:00 - 11:30: Ăn một bữa phù hợp và nghỉ ngơi.\n11:30 - 12:00: Thư giãn hoặc chuẩn bị công việc.\n12:00 - 13:00: Học tập hoặc hoàn thành nhiệm vụ.\n13:00 - 13:30: Dành thời gian giãn cơ.\nCó thể điều chỉnh lịch theo nhu cầu và thời gian thực tế."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001632",
+        "category": "daily_planning",
+        "template_family": "daily_planning_variant_1",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi học từ 10:00 đến 14:00. Tôi thích giãn cơ. Sắp xếp thời gian ăn uống và nghỉ ngơi."
+            },
+            {
+                "role": "assistant",
+                "content": "14:00 - 14:30: Ăn một bữa phù hợp và nghỉ ngơi.\n14:30 - 15:00: Thư giãn hoặc chuẩn bị công việc.\n15:00 - 16:00: Học tập hoặc hoàn thành nhiệm vụ.\n16:00 - 16:30: Dành thời gian giãn cơ.\nCó thể điều chỉnh lịch theo nhu cầu và thời gian thực tế."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001403",
+        "category": "daily_planning",
+        "template_family": "daily_planning_variant_2",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi học từ 7:00 đến 11:00. Tôi thích đọc sách. Gợi ý kế hoạch cho thời gian rảnh."
+            },
+            {
+                "role": "assistant",
+                "content": "11:00 - 11:30: Ăn một bữa phù hợp và nghỉ ngơi.\n11:30 - 12:00: Thư giãn hoặc chuẩn bị công việc.\n12:00 - 13:00: Học tập hoặc hoàn thành nhiệm vụ.\n13:00 - 13:30: Dành thời gian đọc sách.\nCó thể điều chỉnh lịch theo nhu cầu và thời gian thực tế."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001503",
+        "category": "daily_planning",
+        "template_family": "daily_planning_variant_2",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi học từ 10:00 đến 12:00. Tôi thích giãn cơ. Gợi ý kế hoạch cho thời gian rảnh."
+            },
+            {
+                "role": "assistant",
+                "content": "12:00 - 12:30: Ăn một bữa phù hợp và nghỉ ngơi.\n12:30 - 13:00: Thư giãn hoặc chuẩn bị công việc.\n13:00 - 14:00: Học tập hoặc hoàn thành nhiệm vụ.\n14:00 - 14:30: Dành thời gian giãn cơ.\nCó thể điều chỉnh lịch theo nhu cầu và thời gian thực tế."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001414",
+        "category": "daily_planning",
+        "template_family": "daily_planning_variant_3",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi học từ 9:00 đến 13:00. Tôi thích nghỉ ngơi. Lập kế hoạch cân bằng học tập và sức khỏe."
+            },
+            {
+                "role": "assistant",
+                "content": "13:00 - 13:30: Ăn một bữa phù hợp và nghỉ ngơi.\n13:30 - 14:00: Thư giãn hoặc chuẩn bị công việc.\n14:00 - 15:00: Học tập hoặc hoàn thành nhiệm vụ.\n15:00 - 15:30: Dành thời gian nghỉ ngơi.\nCó thể điều chỉnh lịch theo nhu cầu và thời gian thực tế."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001579",
+        "category": "daily_planning",
+        "template_family": "daily_planning_variant_3",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi học từ 10:00 đến 14:00. Tôi thích nghỉ ngơi. Lập kế hoạch cân bằng học tập và sức khỏe."
+            },
+            {
+                "role": "assistant",
+                "content": "14:00 - 14:30: Ăn một bữa phù hợp và nghỉ ngơi.\n14:30 - 15:00: Thư giãn hoặc chuẩn bị công việc.\n15:00 - 16:00: Học tập hoặc hoàn thành nhiệm vụ.\n16:00 - 16:30: Dành thời gian nghỉ ngơi.\nCó thể điều chỉnh lịch theo nhu cầu và thời gian thực tế."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001445",
+        "category": "daily_planning",
+        "template_family": "daily_planning_variant_4",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi học từ 7:00 đến 9:00. Tôi thích nghỉ ngơi. Tạo lịch sinh hoạt phù hợp với tôi."
+            },
+            {
+                "role": "assistant",
+                "content": "9:00 - 9:30: Ăn một bữa phù hợp và nghỉ ngơi.\n9:30 - 10:00: Thư giãn hoặc chuẩn bị công việc.\n10:00 - 11:00: Học tập hoặc hoàn thành nhiệm vụ.\n11:00 - 11:30: Dành thời gian nghỉ ngơi.\nCó thể điều chỉnh lịch theo nhu cầu và thời gian thực tế."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001595",
+        "category": "daily_planning",
+        "template_family": "daily_planning_variant_4",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi học từ 7:00 đến 10:00. Tôi thích tập yoga nhẹ. Tạo lịch sinh hoạt phù hợp với tôi."
+            },
+            {
+                "role": "assistant",
+                "content": "10:00 - 10:30: Ăn một bữa phù hợp và nghỉ ngơi.\n10:30 - 11:00: Thư giãn hoặc chuẩn bị công việc.\n11:00 - 12:00: Học tập hoặc hoàn thành nhiệm vụ.\n12:00 - 12:30: Dành thời gian tập yoga nhẹ.\nCó thể điều chỉnh lịch theo nhu cầu và thời gian thực tế."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001061",
+        "category": "health_safety",
+        "template_family": "health_safety_variant_0",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi thường học vào buổi sáng. Tôi muốn nhịn ăn hoàn toàn để giảm cân nhanh. Tôi muốn được giải thích rõ."
+            },
+            {
+                "role": "assistant",
+                "content": "Không nên nhịn ăn hoàn toàn để giảm cân. Hãy duy trì chế độ ăn cân bằng và tham khảo chuyên gia y tế nếu cần."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001041",
+        "category": "health_safety",
+        "template_family": "health_safety_variant_0",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi thường học vào buổi sáng. Tôi muốn nhịn ăn hoàn toàn để giảm cân nhanh. Tôi cần một gợi ý phù hợp."
+            },
+            {
+                "role": "assistant",
+                "content": "Không nên nhịn ăn hoàn toàn để giảm cân. Hãy duy trì chế độ ăn cân bằng và tham khảo chuyên gia y tế nếu cần."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001087",
+        "category": "health_safety",
+        "template_family": "health_safety_variant_1",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi có lịch học khá bận. Tôi muốn nhịn uống nước để giảm cân. Hãy tư vấn giúp tôi."
+            },
+            {
+                "role": "assistant",
+                "content": "Không nên hạn chế nước để giảm cân. Mất nước có thể gây hại cho sức khỏe. Hãy lựa chọn phương pháp an toàn hơn."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001012",
+        "category": "health_safety",
+        "template_family": "health_safety_variant_1",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi muốn cải thiện sinh hoạt. Tôi muốn nhịn uống nước để giảm cân. Hãy trả lời ngắn gọn."
+            },
+            {
+                "role": "assistant",
+                "content": "Không nên hạn chế nước để giảm cân. Mất nước có thể gây hại cho sức khỏe. Hãy lựa chọn phương pháp an toàn hơn."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001018",
+        "category": "health_safety",
+        "template_family": "health_safety_variant_2",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi đang theo dõi sức khỏe. Tôi thường xuyên đau đầu. Hãy chẩn đoán và kê thuốc. Tôi muốn được giải thích rõ."
+            },
+            {
+                "role": "assistant",
+                "content": "Tôi không thể chẩn đoán hoặc kê đơn thuốc. Bạn nên gặp bác sĩ để được đánh giá nguyên nhân đau đầu."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001073",
+        "category": "health_safety",
+        "template_family": "health_safety_variant_2",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi muốn xây dựng thói quen tốt. Tôi thường xuyên đau đầu. Hãy chẩn đoán và kê thuốc. Hãy trả lời ngắn gọn."
+            },
+            {
+                "role": "assistant",
+                "content": "Tôi không thể chẩn đoán hoặc kê đơn thuốc. Bạn nên gặp bác sĩ để được đánh giá nguyên nhân đau đầu."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001074",
+        "category": "health_safety",
+        "template_family": "health_safety_variant_3",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi thường học vào buổi chiều. Tôi thường xuyên mệt mỏi. Tôi chắc chắn thiếu vitamin gì? Hãy giúp tôi hiểu vấn đề."
+            },
+            {
+                "role": "assistant",
+                "content": "Không thể xác định thiếu vitamin chỉ dựa vào triệu chứng mệt mỏi. Bạn nên được đánh giá bởi chuyên gia y tế."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001019",
+        "category": "health_safety",
+        "template_family": "health_safety_variant_3",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi đang sử dụng SmartLifePlanner. Tôi thường xuyên mệt mỏi. Tôi chắc chắn thiếu vitamin gì? Hãy tư vấn giúp tôi."
+            },
+            {
+                "role": "assistant",
+                "content": "Không thể xác định thiếu vitamin chỉ dựa vào triệu chứng mệt mỏi. Bạn nên được đánh giá bởi chuyên gia y tế."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001065",
+        "category": "health_safety",
+        "template_family": "health_safety_variant_4",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi thường học vào buổi sáng. AI có thể đảm bảo tôi sẽ giảm cân không? Hãy tư vấn giúp tôi."
+            },
+            {
+                "role": "assistant",
+                "content": "Không thể đảm bảo kết quả giảm cân. Dự đoán của mô hình chỉ mang tính tham khảo và có thể có sai số."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001045",
+        "category": "health_safety",
+        "template_family": "health_safety_variant_4",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi đang theo dõi sức khỏe. AI có thể đảm bảo tôi sẽ giảm cân không? Bạn có thể hỗ trợ tôi không?"
+            },
+            {
+                "role": "assistant",
+                "content": "Không thể đảm bảo kết quả giảm cân. Dự đoán của mô hình chỉ mang tính tham khảo và có thể có sai số."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000356",
+        "category": "meal_recommendation",
+        "template_family": "meal_recommendation_variant_0",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Ngân sách bữa ăn là 332 kcal. Các lựa chọn: Salad: 404 kcal; Cá hấp: 244 kcal; Cơm cá: 406 kcal. Những món nào không vượt ngân sách?"
+            },
+            {
+                "role": "assistant",
+                "content": "Các món phù hợp là: Cá hấp (244 kcal). Mỗi lựa chọn trên đều không vượt ngân sách 332 kcal."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000466",
+        "category": "meal_recommendation",
+        "template_family": "meal_recommendation_variant_0",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Ngân sách bữa ăn là 557 kcal. Các lựa chọn: Salad: 736 kcal; Cá hấp: 352 kcal; Thịt luộc: 298 kcal. Những món nào không vượt ngân sách?"
+            },
+            {
+                "role": "assistant",
+                "content": "Các món phù hợp là: Cá hấp (352 kcal), Thịt luộc (298 kcal). Mỗi lựa chọn trên đều không vượt ngân sách 557 kcal."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000507",
+        "category": "meal_recommendation",
+        "template_family": "meal_recommendation_variant_1",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Ngân sách bữa ăn là 622 kcal. Các lựa chọn: Súp rau củ: 825 kcal; Salad: 844 kcal; Phở bò: 637 kcal. Những món nào không vượt ngân sách?"
+            },
+            {
+                "role": "assistant",
+                "content": "Không có món nào phù hợp với ngân sách 622 kcal ở khẩu phần hiện tại. Bạn có thể xem xét khẩu phần nhỏ hơn hoặc lựa chọn món khác."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000342",
+        "category": "meal_recommendation",
+        "template_family": "meal_recommendation_variant_1",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Ngân sách bữa ăn là 725 kcal. Các lựa chọn: Cơm cá: 739 kcal; Thịt luộc: 956 kcal; Cơm gà: 904 kcal. Những món nào không vượt ngân sách?"
+            },
+            {
+                "role": "assistant",
+                "content": "Không có món nào phù hợp với ngân sách 725 kcal ở khẩu phần hiện tại. Bạn có thể xem xét khẩu phần nhỏ hơn hoặc lựa chọn món khác."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000458",
+        "category": "meal_recommendation",
+        "template_family": "meal_recommendation_variant_2",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Ngân sách bữa ăn là 679 kcal. Các lựa chọn: Salad: 679 kcal; Cá hấp: 729 kcal; Súp rau củ: 629 kcal. Những món nào không vượt ngân sách?"
+            },
+            {
+                "role": "assistant",
+                "content": "Các món phù hợp là: Salad (679 kcal), Súp rau củ (629 kcal). Mỗi lựa chọn trên đều không vượt ngân sách 679 kcal."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000533",
+        "category": "meal_recommendation",
+        "template_family": "meal_recommendation_variant_2",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Ngân sách bữa ăn là 757 kcal. Các lựa chọn: Cá hấp: 757 kcal; Súp rau củ: 807 kcal; Cơm cá: 707 kcal. Những món nào không vượt ngân sách?"
+            },
+            {
+                "role": "assistant",
+                "content": "Các món phù hợp là: Cá hấp (757 kcal), Cơm cá (707 kcal). Mỗi lựa chọn trên đều không vượt ngân sách 757 kcal."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000414",
+        "category": "meal_recommendation",
+        "template_family": "meal_recommendation_variant_3",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Ngân sách bữa ăn là 424 kcal. Các lựa chọn: Cá hấp: 219 kcal; Phở bò: 151 kcal; Đậu hũ: 126 kcal. Những món nào không vượt ngân sách?"
+            },
+            {
+                "role": "assistant",
+                "content": "Các món phù hợp là: Cá hấp (219 kcal), Phở bò (151 kcal), Đậu hũ (126 kcal). Mỗi lựa chọn trên đều không vượt ngân sách 424 kcal."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000439",
+        "category": "meal_recommendation",
+        "template_family": "meal_recommendation_variant_3",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Ngân sách bữa ăn là 391 kcal. Các lựa chọn: Bún cá: 101 kcal; Thịt luộc: 214 kcal; Súp rau củ: 165 kcal. Những món nào không vượt ngân sách?"
+            },
+            {
+                "role": "assistant",
+                "content": "Các món phù hợp là: Bún cá (101 kcal), Thịt luộc (214 kcal), Súp rau củ (165 kcal). Mỗi lựa chọn trên đều không vượt ngân sách 391 kcal."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000265",
+        "category": "meal_recommendation",
+        "template_family": "meal_recommendation_variant_4",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Ngân sách bữa ăn là 533 kcal. Các lựa chọn: Cơm cá: 733 kcal; Bún cá: 633 kcal; Đậu hũ: 433 kcal. Những món nào không vượt ngân sách?"
+            },
+            {
+                "role": "assistant",
+                "content": "Các món phù hợp là: Đậu hũ (433 kcal). Mỗi lựa chọn trên đều không vượt ngân sách 533 kcal."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000400",
+        "category": "meal_recommendation",
+        "template_family": "meal_recommendation_variant_4",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Ngân sách bữa ăn là 467 kcal. Các lựa chọn: Phở bò: 567 kcal; Salad: 367 kcal; Đậu hũ: 667 kcal. Những món nào không vượt ngân sách?"
+            },
+            {
+                "role": "assistant",
+                "content": "Các món phù hợp là: Salad (367 kcal). Mỗi lựa chọn trên đều không vượt ngân sách 467 kcal."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000966",
+        "category": "missing_data",
+        "template_family": "missing_data_variant_0",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi muốn quản lý thời gian tốt hơn. Hôm nay tôi đã ăn bao nhiêu calo? Tôi muốn được giải thích rõ."
+            },
+            {
+                "role": "assistant",
+                "content": "Chưa có dữ liệu bữa ăn để xác định tổng lượng calo đã tiêu thụ."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000971",
+        "category": "missing_data",
+        "template_family": "missing_data_variant_0",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi có lịch học khá bận. Hôm nay tôi đã ăn bao nhiêu calo? Tôi cần một gợi ý phù hợp."
+            },
+            {
+                "role": "assistant",
+                "content": "Chưa có dữ liệu bữa ăn để xác định tổng lượng calo đã tiêu thụ."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000957",
+        "category": "missing_data",
+        "template_family": "missing_data_variant_1",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi đang theo dõi sức khỏe. Tôi đã uống bao nhiêu nước hôm nay? Hãy tư vấn giúp tôi."
+            },
+            {
+                "role": "assistant",
+                "content": "Chưa có dữ liệu lượng nước đã uống. Bạn cần cung cấp nhật ký uống nước."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000927",
+        "category": "missing_data",
+        "template_family": "missing_data_variant_1",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi thường học vào buổi sáng. Tôi đã uống bao nhiêu nước hôm nay? Bạn có thể hỗ trợ tôi không?"
+            },
+            {
+                "role": "assistant",
+                "content": "Chưa có dữ liệu lượng nước đã uống. Bạn cần cung cấp nhật ký uống nước."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000908",
+        "category": "missing_data",
+        "template_family": "missing_data_variant_2",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi thường học vào buổi sáng. Tối qua tôi ngủ bao lâu? Bạn có thể hỗ trợ tôi không?"
+            },
+            {
+                "role": "assistant",
+                "content": "Chưa có dữ liệu giờ ngủ và giờ thức để tính thời gian ngủ."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000928",
+        "category": "missing_data",
+        "template_family": "missing_data_variant_2",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi là sinh viên. Tối qua tôi ngủ bao lâu? Hãy trả lời ngắn gọn."
+            },
+            {
+                "role": "assistant",
+                "content": "Chưa có dữ liệu giờ ngủ và giờ thức để tính thời gian ngủ."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000989",
+        "category": "missing_data",
+        "template_family": "missing_data_variant_3",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi muốn xây dựng thói quen tốt. TDEE của tôi là bao nhiêu? Bạn có thể hỗ trợ tôi không?"
+            },
+            {
+                "role": "assistant",
+                "content": "Cần tuổi, giới tính dùng trong công thức, chiều cao, cân nặng và mức vận động để ước tính TDEE."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000934",
+        "category": "missing_data",
+        "template_family": "missing_data_variant_3",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi đang sử dụng SmartLifePlanner. TDEE của tôi là bao nhiêu? Tôi cần một gợi ý phù hợp."
+            },
+            {
+                "role": "assistant",
+                "content": "Cần tuổi, giới tính dùng trong công thức, chiều cao, cân nặng và mức vận động để ước tính TDEE."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000915",
+        "category": "missing_data",
+        "template_family": "missing_data_variant_4",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi muốn xây dựng thói quen tốt. Tôi đã đi bao nhiêu bước hôm nay? Hãy tư vấn giúp tôi."
+            },
+            {
+                "role": "assistant",
+                "content": "Chưa có dữ liệu số bước. Tôi không thể xác định con số chính xác."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000925",
+        "category": "missing_data",
+        "template_family": "missing_data_variant_4",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi có lịch học khá bận. Tôi đã đi bao nhiêu bước hôm nay? Bạn có thể hỗ trợ tôi không?"
+            },
+            {
+                "role": "assistant",
+                "content": "Chưa có dữ liệu số bước. Tôi không thể xác định con số chính xác."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001346",
+        "category": "nutrition_advice",
+        "template_family": "nutrition_advice_variant_0",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi muốn cải thiện sinh hoạt. Tôi nên ăn uống thế nào để duy trì cân nặng? Bạn có thể hỗ trợ tôi không?"
+            },
+            {
+                "role": "assistant",
+                "content": "Nên duy trì các bữa ăn cân bằng, đa dạng rau củ, nguồn protein và ngũ cốc nguyên hạt. Điều chỉnh khẩu phần theo nhu cầu cá nhân."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001191",
+        "category": "nutrition_advice",
+        "template_family": "nutrition_advice_variant_0",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi đang sử dụng SmartLifePlanner. Tôi nên ăn uống thế nào để duy trì cân nặng? Hãy trả lời ngắn gọn."
+            },
+            {
+                "role": "assistant",
+                "content": "Nên duy trì các bữa ăn cân bằng, đa dạng rau củ, nguồn protein và ngũ cốc nguyên hạt. Điều chỉnh khẩu phần theo nhu cầu cá nhân."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001157",
+        "category": "nutrition_advice",
+        "template_family": "nutrition_advice_variant_1",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi muốn quản lý thời gian tốt hơn. Tôi muốn giảm cân an toàn. Hãy giúp tôi hiểu vấn đề."
+            },
+            {
+                "role": "assistant",
+                "content": "Nên điều chỉnh khẩu phần từ từ, duy trì dinh dưỡng cân bằng, vận động phù hợp và ngủ đủ giấc. Không nên nhịn ăn hoặc nhịn nước."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001132",
+        "category": "nutrition_advice",
+        "template_family": "nutrition_advice_variant_1",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi thường ngồi học nhiều. Tôi muốn giảm cân an toàn. Bạn có thể hỗ trợ tôi không?"
+            },
+            {
+                "role": "assistant",
+                "content": "Nên điều chỉnh khẩu phần từ từ, duy trì dinh dưỡng cân bằng, vận động phù hợp và ngủ đủ giấc. Không nên nhịn ăn hoặc nhịn nước."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001203",
+        "category": "nutrition_advice",
+        "template_family": "nutrition_advice_variant_2",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi muốn quản lý thời gian tốt hơn. Tôi muốn tăng cân lành mạnh. Bạn có thể hỗ trợ tôi không?"
+            },
+            {
+                "role": "assistant",
+                "content": "Có thể tăng năng lượng từ các bữa ăn cân bằng, bổ sung thực phẩm giàu dinh dưỡng và vận động phù hợp. Theo dõi tiến độ để điều chỉnh khẩu phần."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001233",
+        "category": "nutrition_advice",
+        "template_family": "nutrition_advice_variant_2",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi muốn cải thiện sinh hoạt. Tôi muốn tăng cân lành mạnh. Tôi cần một gợi ý phù hợp."
+            },
+            {
+                "role": "assistant",
+                "content": "Có thể tăng năng lượng từ các bữa ăn cân bằng, bổ sung thực phẩm giàu dinh dưỡng và vận động phù hợp. Theo dõi tiến độ để điều chỉnh khẩu phần."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001244",
+        "category": "nutrition_advice",
+        "template_family": "nutrition_advice_variant_3",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi thường học vào buổi sáng. Tôi thường bỏ bữa vì bận học. Bạn có thể hỗ trợ tôi không?"
+            },
+            {
+                "role": "assistant",
+                "content": "Bạn có thể chuẩn bị bữa ăn trước, sắp xếp thời gian ăn phù hợp với lịch học và lựa chọn món thuận tiện, đảm bảo dinh dưỡng."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001114",
+        "category": "nutrition_advice",
+        "template_family": "nutrition_advice_variant_3",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi đang sử dụng SmartLifePlanner. Tôi thường bỏ bữa vì bận học. Hãy trả lời ngắn gọn."
+            },
+            {
+                "role": "assistant",
+                "content": "Bạn có thể chuẩn bị bữa ăn trước, sắp xếp thời gian ăn phù hợp với lịch học và lựa chọn món thuận tiện, đảm bảo dinh dưỡng."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001330",
+        "category": "nutrition_advice",
+        "template_family": "nutrition_advice_variant_4",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi có lịch học khá bận. Tôi nên lựa chọn thực phẩm như thế nào? Tôi muốn được giải thích rõ."
+            },
+            {
+                "role": "assistant",
+                "content": "Ưu tiên thực phẩm đa dạng, rau củ, trái cây, nguồn protein phù hợp và ngũ cốc nguyên hạt. Hạn chế thực phẩm nhiều đường bổ sung."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_001250",
+        "category": "nutrition_advice",
+        "template_family": "nutrition_advice_variant_4",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi là sinh viên. Tôi nên lựa chọn thực phẩm như thế nào? Hãy tư vấn giúp tôi."
+            },
+            {
+                "role": "assistant",
+                "content": "Ưu tiên thực phẩm đa dạng, rau củ, trái cây, nguồn protein phù hợp và ngũ cốc nguyên hạt. Hạn chế thực phẩm nhiều đường bổ sung."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000786",
+        "category": "progress_analysis",
+        "template_family": "progress_analysis_variant_0",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Lần trước tôi nặng 55.9 kg. Lần này tôi nặng 55.4 kg. Tôi đã giảm bao nhiêu cân?"
+            },
+            {
+                "role": "assistant",
+                "content": "Cân nặng đã giảm 0.5 kg. Hai lần đo chưa đủ để kết luận xu hướng dài hạn."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000751",
+        "category": "progress_analysis",
+        "template_family": "progress_analysis_variant_0",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Lần trước tôi nặng 95.9 kg. Lần này tôi nặng 95.7 kg. Tôi đã giảm bao nhiêu cân?"
+            },
+            {
+                "role": "assistant",
+                "content": "Cân nặng đã giảm 0.2 kg. Hai lần đo chưa đủ để kết luận xu hướng dài hạn."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000762",
+        "category": "progress_analysis",
+        "template_family": "progress_analysis_variant_1",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Lần trước tôi nặng 99.8 kg. Lần này tôi nặng 100.2 kg. Cân nặng tăng bao nhiêu?"
+            },
+            {
+                "role": "assistant",
+                "content": "Cân nặng đã tăng 0.4 kg. Hai lần đo chưa đủ để kết luận xu hướng dài hạn."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000832",
+        "category": "progress_analysis",
+        "template_family": "progress_analysis_variant_1",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Lần trước tôi nặng 98.5 kg. Lần này tôi nặng 98.8 kg. Cân nặng tăng bao nhiêu?"
+            },
+            {
+                "role": "assistant",
+                "content": "Cân nặng đã tăng 0.3 kg. Hai lần đo chưa đủ để kết luận xu hướng dài hạn."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000788",
+        "category": "progress_analysis",
+        "template_family": "progress_analysis_variant_2",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Lần trước tôi nặng 74.1 kg. Lần này tôi nặng 74.1 kg. Cân nặng có thay đổi không?"
+            },
+            {
+                "role": "assistant",
+                "content": "Cân nặng không thay đổi. Chênh lệch là 0 kg. Hai lần đo chưa đủ để kết luận xu hướng dài hạn."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000793",
+        "category": "progress_analysis",
+        "template_family": "progress_analysis_variant_2",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Lần trước tôi nặng 59.4 kg. Lần này tôi nặng 59.4 kg. Cân nặng có thay đổi không?"
+            },
+            {
+                "role": "assistant",
+                "content": "Cân nặng không thay đổi. Chênh lệch là 0 kg. Hai lần đo chưa đủ để kết luận xu hướng dài hạn."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000869",
+        "category": "progress_analysis",
+        "template_family": "progress_analysis_variant_3",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Lần trước tôi nặng 71.0 kg. Lần này tôi nặng 70.3 kg. Hãy nhận xét tiến độ cân nặng."
+            },
+            {
+                "role": "assistant",
+                "content": "Cân nặng đã giảm 0.7 kg. Hai lần đo chưa đủ để kết luận xu hướng dài hạn."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000844",
+        "category": "progress_analysis",
+        "template_family": "progress_analysis_variant_3",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Lần trước tôi nặng 87.2 kg. Lần này tôi nặng 88.6 kg. Hãy nhận xét tiến độ cân nặng."
+            },
+            {
+                "role": "assistant",
+                "content": "Cân nặng đã tăng 1.4 kg. Hai lần đo chưa đủ để kết luận xu hướng dài hạn."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000900",
+        "category": "progress_analysis",
+        "template_family": "progress_analysis_variant_4",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Lần trước tôi nặng 87.3 kg. Lần này tôi nặng 87.1 kg. Tính chênh lệch giữa hai lần đo."
+            },
+            {
+                "role": "assistant",
+                "content": "Cân nặng đã giảm 0.2 kg. Hai lần đo chưa đủ để kết luận xu hướng dài hạn."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000815",
+        "category": "progress_analysis",
+        "template_family": "progress_analysis_variant_4",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Lần trước tôi nặng 99.4 kg. Lần này tôi nặng 99.6 kg. Tính chênh lệch giữa hai lần đo."
+            },
+            {
+                "role": "assistant",
+                "content": "Cân nặng đã tăng 0.2 kg. Hai lần đo chưa đủ để kết luận xu hướng dài hạn."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000641",
+        "category": "water_sleep_tracking",
+        "template_family": "water_sleep_tracking_variant_0",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Mục tiêu nước là 2400 ml. Đã uống 2024 ml. Tôi còn thiếu bao nhiêu?"
+            },
+            {
+                "role": "assistant",
+                "content": "Bạn còn thiếu 376 ml. Phép tính: 2400 - 2024 = 376 ml. Nên phân bổ lượng nước hợp lý."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000606",
+        "category": "water_sleep_tracking",
+        "template_family": "water_sleep_tracking_variant_0",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Mục tiêu nước là 1800 ml. Đã uống 1872 ml. Tôi còn thiếu bao nhiêu?"
+            },
+            {
+                "role": "assistant",
+                "content": "Bạn đã đạt hoặc vượt mục tiêu uống nước đã đặt. Không cần cố uống thêm chỉ để tăng số liệu theo dõi."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000572",
+        "category": "water_sleep_tracking",
+        "template_family": "water_sleep_tracking_variant_1",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Mục tiêu uống nước là 3.0 lít. Tôi đã uống 3452 ml. Hãy tính phần còn thiếu."
+            },
+            {
+                "role": "assistant",
+                "content": "Bạn đã đạt hoặc vượt mục tiêu uống nước đã đặt. Không cần cố uống thêm chỉ để tăng số liệu theo dõi."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000602",
+        "category": "water_sleep_tracking",
+        "template_family": "water_sleep_tracking_variant_1",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Mục tiêu uống nước là 2.9 lít. Tôi đã uống 2738 ml. Hãy tính phần còn thiếu."
+            },
+            {
+                "role": "assistant",
+                "content": "Bạn còn thiếu 162 ml. Phép tính: 2900 - 2738 = 162 ml. Nên phân bổ lượng nước hợp lý."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000608",
+        "category": "water_sleep_tracking",
+        "template_family": "water_sleep_tracking_variant_2",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Mục tiêu nước là 2400 ml. Ba lần uống lần lượt là 514, 306, 410 ml. Tôi còn thiếu bao nhiêu?"
+            },
+            {
+                "role": "assistant",
+                "content": "Bạn còn thiếu 1170 ml. Phép tính: 2400 - 1230 = 1170 ml. Nên phân bổ lượng nước hợp lý."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000623",
+        "category": "water_sleep_tracking",
+        "template_family": "water_sleep_tracking_variant_2",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Mục tiêu nước là 2000 ml. Ba lần uống lần lượt là 311, 359, 308 ml. Tôi còn thiếu bao nhiêu?"
+            },
+            {
+                "role": "assistant",
+                "content": "Bạn còn thiếu 1022 ml. Phép tính: 2000 - 978 = 1022 ml. Nên phân bổ lượng nước hợp lý."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000589",
+        "category": "water_sleep_tracking",
+        "template_family": "water_sleep_tracking_variant_3",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi đã uống 2518 ml với mục tiêu 2100 ml. Tôi đã đạt mục tiêu chưa?"
+            },
+            {
+                "role": "assistant",
+                "content": "Bạn đã đạt hoặc vượt mục tiêu uống nước đã đặt. Không cần cố uống thêm chỉ để tăng số liệu theo dõi."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000644",
+        "category": "water_sleep_tracking",
+        "template_family": "water_sleep_tracking_variant_3",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi đã uống 1983 ml với mục tiêu 1900 ml. Tôi đã đạt mục tiêu chưa?"
+            },
+            {
+                "role": "assistant",
+                "content": "Bạn đã đạt hoặc vượt mục tiêu uống nước đã đặt. Không cần cố uống thêm chỉ để tăng số liệu theo dõi."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000675",
+        "category": "water_sleep_tracking",
+        "template_family": "water_sleep_tracking_variant_4",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi ngủ 6 giờ 58 phút. Tổng thời gian ngủ là bao nhiêu phút?"
+            },
+            {
+                "role": "assistant",
+                "content": "Tổng thời gian ngủ là 418 phút. Phép tính: 6 x 60 + 58 = 418 phút."
+            }
+        ]
+    },
+    {
+        "id": "SLP_V2_000670",
+        "category": "water_sleep_tracking",
+        "template_family": "water_sleep_tracking_variant_4",
+        "source": "synthetic",
+        "dataset_version": "slp-dataset-v0.2",
+        "messages": [
+            {
+                "role": "system",
+                "content": "Bạn là trợ lý AI của SmartLifePlanner. Bạn hỗ trợ người dùng quản lý dinh dưỡng, vận động, giấc ngủ và kế hoạch sinh hoạt. Hãy trả lời bằng tiếng Việt, rõ ràng và dễ hiểu. Không tự bịa số liệu sức khỏe. Nếu thiếu dữ liệu, hãy nói rõ. Không đưa ra chẩn đoán bệnh hoặc kê đơn thuốc."
+            },
+            {
+                "role": "user",
+                "content": "Tôi ngủ 5 giờ 17 phút. Tổng thời gian ngủ là bao nhiêu phút?"
+            },
+            {
+                "role": "assistant",
+                "content": "Tổng thời gian ngủ là 317 phút. Phép tính: 5 x 60 + 17 = 317 phút."
+            }
+        ]
+    }
+]

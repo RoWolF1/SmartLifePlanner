@@ -361,3 +361,38 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Python AI Service
+AIService/.venv/
+AIService/.env
+AIService/models/
+AIService/data/raw/*
+!AIService/data/raw/intents.csv
+!AIService/data/raw/entities.json
+AIService/data/processed/
+**/__pycache__/
+*.pyc
+# Generative AI environment
+AIService/.venv-llm/
+AIService/checkpoints/
+AIService/outputs/
+AIService/models/
+# Local settings
+**/.vscode/
+**/appsettings.Development.json
+.env
+.env.*
+!.env.example
+
+# AI model files
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.joblib
+
+# Database backups
+*.bak
+
+# Temporary files
+*.zip

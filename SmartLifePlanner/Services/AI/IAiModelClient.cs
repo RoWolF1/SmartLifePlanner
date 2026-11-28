@@ -1,12 +1,11 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using System.Text.Json;
 
 namespace SmartLifePlanner.Services.AI
 {
-    public class IAiModelClient : Controller
+    public interface IAiModelClient
     {
-        public IActionResult Index()
-        {
-            return View();
-        }
+        Task<JsonElement> RecommendAsync(
+            object request,
+            CancellationToken cancellationToken = default);
     }
 }

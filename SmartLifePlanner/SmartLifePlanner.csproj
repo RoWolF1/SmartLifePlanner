@@ -6,7 +6,8 @@
 		<ImplicitUsings>enable</ImplicitUsings>
 		<!-- Bỏ qua các cảnh báo lỗ hổng bảo mật NuGet phụ thuộc (GHSA / NU1902, NU1903, NU1904) -->
 		<NoWarn>$(NoWarn);NU1902;NU1903;NU1904</NoWarn>
-	</PropertyGroup>
+	  <UserSecretsId>ebcbe378-3250-4c6b-8c24-1fb8b93fb376</UserSecretsId>
+  </PropertyGroup>
 
 	<ItemGroup>
 		<PackageReference Include="BCrypt.Net-Next" Version="4.2.0" />
@@ -17,6 +18,10 @@
 			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
 		</PackageReference>
 		<PackageReference Include="Microsoft.ML" Version="6.0.0" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <Folder Include="wwwroot\images\" />
 	</ItemGroup>
 
 </Project>

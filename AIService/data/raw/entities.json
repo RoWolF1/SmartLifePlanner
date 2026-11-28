@@ -1,0 +1,236 @@
+
+[
+  {
+    "text": "Tối nay tôi muốn ăn 200g ức gà để tăng cơ",
+    "entities": [
+      ["Tối nay", "TIME"],
+      ["200", "QUANTITY"],
+      ["g", "UNIT"],
+      ["ức gà", "FOOD"],
+      ["tăng cơ", "GOAL"]
+    ]
+  },
+  {
+    "text": "Sáng mai ăn 2 quả trứng",
+    "entities": [
+      ["Sáng mai", "TIME"],
+      ["2", "QUANTITY"],
+      ["quả", "UNIT"],
+      ["trứng", "FOOD"]
+    ]
+  },
+  {
+    "text": "Hôm nay tôi ăn 1 bát cơm",
+    "entities": [
+      ["Hôm nay", "TIME"],
+      ["1", "QUANTITY"],
+      ["bát", "UNIT"],
+      ["cơm", "FOOD"]
+    ]
+  },
+  {
+    "text": "Bữa trưa ăn 150 gram thịt bò",
+    "entities": [
+      ["Bữa trưa", "TIME"],
+      ["150", "QUANTITY"],
+      ["gram", "UNIT"],
+      ["thịt bò", "FOOD"]
+    ]
+  },
+  {
+    "text": "Tôi muốn giảm cân bằng salad rau",
+    "entities": [
+      ["giảm cân", "GOAL"],
+      ["salad rau", "FOOD"]
+    ]
+  },
+  {
+    "text": "Hôm qua tôi uống 250ml sữa tươi",
+    "entities": [
+      ["Hôm qua", "TIME"],
+      ["250", "QUANTITY"],
+      ["ml", "UNIT"],
+      ["sữa tươi", "FOOD"]
+    ]
+  },
+  {
+    "text": "Cho tôi 100g cá hồi",
+    "entities": [
+      ["100", "QUANTITY"],
+      ["g", "UNIT"],
+      ["cá hồi", "FOOD"]
+    ]
+  },
+  {
+    "text": "Ngày mai tôi ăn 2 lát bánh mì",
+    "entities": [
+      ["Ngày mai", "TIME"],
+      ["2", "QUANTITY"],
+      ["lát", "UNIT"],
+      ["bánh mì", "FOOD"]
+    ]
+  },
+  {
+    "text": "Tôi cần tăng cân",
+    "entities": [
+      ["tăng cân", "GOAL"]
+    ]
+  },
+  {
+    "text": "Buổi tối nên ăn khoai lang để giảm mỡ",
+    "entities": [
+      ["Buổi tối", "TIME"],
+      ["khoai lang", "FOOD"],
+      ["giảm mỡ", "GOAL"]
+    ]
+  },
+  {
+    "text": "Tôi đã ăn 300g thịt lợn",
+    "entities": [
+      ["300", "QUANTITY"],
+      ["g", "UNIT"],
+      ["thịt lợn", "FOOD"]
+    ]
+  },
+  {
+    "text": "Bữa sáng uống 1 ly nước cam",
+    "entities": [
+      ["Bữa sáng", "TIME"],
+      ["1", "QUANTITY"],
+      ["ly", "UNIT"],
+      ["nước cam", "FOOD"]
+    ]
+  },
+  {
+    "text": "Chiều nay tôi ăn 3 quả chuối",
+    "entities": [
+      ["Chiều nay", "TIME"],
+      ["3", "QUANTITY"],
+      ["quả", "UNIT"],
+      ["chuối", "FOOD"]
+    ]
+  },
+  {
+    "text": "Tôi muốn duy trì cân nặng",
+    "entities": [
+      ["duy trì cân nặng", "GOAL"]
+    ]
+  },
+  {
+    "text": "Ăn 50g yến mạch vào buổi sáng",
+    "entities": [
+      ["50", "QUANTITY"],
+      ["g", "UNIT"],
+      ["yến mạch", "FOOD"],
+      ["buổi sáng", "TIME"]
+    ]
+  },
+  {
+    "text": "Tối qua tôi ăn 1 tô phở bò",
+    "entities": [
+      ["Tối qua", "TIME"],
+      ["1", "QUANTITY"],
+      ["tô", "UNIT"],
+      ["phở bò", "FOOD"]
+    ]
+  },
+  {
+    "text": "Trưa mai ăn 200g cá thu",
+    "entities": [
+      ["Trưa mai", "TIME"],
+      ["200", "QUANTITY"],
+      ["g", "UNIT"],
+      ["cá thu", "FOOD"]
+    ]
+  },
+  {
+    "text": "Tôi ăn 100g đậu phụ và 1 bát cơm",
+    "entities": [
+      ["100", "QUANTITY"],
+      ["g", "UNIT"],
+      ["đậu phụ", "FOOD"],
+      ["1", "QUANTITY"],
+      ["bát", "UNIT"],
+      ["cơm", "FOOD"]
+    ]
+  },
+  {
+    "text": "Tăng cơ bằng thịt bò và trứng gà",
+    "entities": [
+      ["Tăng cơ", "GOAL"],
+      ["thịt bò", "FOOD"],
+      ["trứng gà", "FOOD"]
+    ]
+  },
+  {
+    "text": "Hôm nay tôi uống 1.5 lít nước",
+    "entities": [
+      ["Hôm nay", "TIME"],
+      ["1.5", "QUANTITY"],
+      ["lít", "UNIT"],
+      ["nước", "FOOD"]
+    ]
+  },
+  {
+    "text": "Ăn 2 hộp sữa chua vào chiều nay",
+    "entities": [
+      ["2", "QUANTITY"],
+      ["hộp", "UNIT"],
+      ["sữa chua", "FOOD"],
+      ["chiều nay", "TIME"]
+    ]
+  },
+  {
+    "text": "Tôi muốn cải thiện sức khỏe",
+    "entities": [
+      ["cải thiện sức khỏe", "GOAL"]
+    ]
+  },
+  {
+    "text": "Bữa tối có 150g tôm",
+    "entities": [
+      ["Bữa tối", "TIME"],
+      ["150", "QUANTITY"],
+      ["g", "UNIT"],
+      ["tôm", "FOOD"]
+    ]
+  },
+  {
+    "text": "Tôi ăn 2 quả táo để giảm cân",
+    "entities": [
+      ["2", "QUANTITY"],
+      ["quả", "UNIT"],
+      ["táo", "FOOD"],
+      ["giảm cân", "GOAL"]
+    ]
+  },
+  {
+    "text": "Ngày mai uống 300ml sữa đậu nành",
+    "entities": [
+      ["Ngày mai", "TIME"],
+      ["300", "QUANTITY"],
+      ["ml", "UNIT"],
+      ["sữa đậu nành", "FOOD"]
+    ]
+  },
+  {
+    "text": "Xin chào trợ lý AI",
+    "entities": []
+  },
+  {
+    "text": "Bạn có thể giúp tôi không",
+    "entities": []
+  },
+  {
+    "text": "Cảm ơn bạn rất nhiều",
+    "entities": []
+  },
+  {
+    "text": "Hướng dẫn sửa máy tính",
+    "entities": []
+  },
+  {
+    "text": "Bạn tên là gì",
+    "entities": []
+  }
+]

@@ -1,0 +1,182 @@
+
+text,label
+Tối nay tôi nên ăn gì,meal_recommendation
+Gợi ý thực đơn cho tôi,meal_recommendation
+Sáng mai nên ăn món gì,meal_recommendation
+Tôi muốn ăn món ít calo,meal_recommendation
+Đề xuất bữa trưa hôm nay,meal_recommendation
+Có món nào giúp giảm cân không,meal_recommendation
+Tôi nên ăn gì để tăng cân,meal_recommendation
+Gợi ý món ăn giàu protein,meal_recommendation
+Lựa chọn thực phẩm phù hợp với tôi,meal_recommendation
+Cho tôi thực đơn giảm mỡ,meal_recommendation
+Bữa sáng nên ăn món nào,meal_recommendation
+Hôm nay ăn cơm với gì,meal_recommendation
+Tư vấn món ăn buổi tối,meal_recommendation
+Tôi muốn một bữa ăn lành mạnh,meal_recommendation
+Gợi ý đồ ăn sau tập gym,meal_recommendation
+Ăn gì để tăng cơ,meal_recommendation
+Tìm món ăn phù hợp mục tiêu của tôi,meal_recommendation
+Nên chọn món nào trong thực đơn,meal_recommendation
+Lên thực đơn ăn uống hôm nay,meal_recommendation
+Có món ăn nào ít chất béo,meal_recommendation
+Hôm nay tôi đã ăn bao nhiêu calo,calorie_tracking
+Tôi còn bao nhiêu calo,calorie_tracking
+Tính lượng calo hôm nay,calorie_tracking
+Tổng năng lượng đã nạp,calorie_tracking
+Tôi đã vượt mức calo chưa,calorie_tracking
+Kiểm tra lượng calo đã tiêu thụ,calorie_tracking
+Hôm nay tôi ăn đủ calo chưa,calorie_tracking
+Tôi cần nạp thêm bao nhiêu calo,calorie_tracking
+Còn bao nhiêu kcal cho bữa tối,calorie_tracking
+Tổng calo bữa sáng của tôi,calorie_tracking
+Một bát cơm bao nhiêu calo,calorie_tracking
+Tính năng lượng trong bữa ăn,calorie_tracking
+Tôi đã nạp quá nhiều năng lượng chưa,calorie_tracking
+Kiểm tra lượng kcal hôm qua,calorie_tracking
+Cho tôi xem tổng calo trong ngày,calorie_tracking
+Calo còn lại của tôi là bao nhiêu,calorie_tracking
+Tính lượng calo trong món này,calorie_tracking
+Hôm nay tôi thiếu bao nhiêu kcal,calorie_tracking
+Theo dõi năng lượng ăn uống,calorie_tracking
+Bữa trưa của tôi có bao nhiêu calo,calorie_tracking
+BMI của tôi là bao nhiêu,body_metrics
+Tính chỉ số BMI,body_metrics
+BMR của tôi là bao nhiêu,body_metrics
+TDEE hiện tại của tôi,body_metrics
+Tính chỉ số cơ thể,body_metrics
+Tôi có bị thừa cân không,body_metrics
+Cân nặng của tôi có phù hợp không,body_metrics
+Chỉ số trao đổi chất của tôi,body_metrics
+Tính mức năng lượng duy trì cân nặng,body_metrics
+Tôi thuộc nhóm BMI nào,body_metrics
+Chiều cao và cân nặng của tôi,body_metrics
+Cân nặng lý tưởng của tôi là bao nhiêu,body_metrics
+Tôi có đang thiếu cân không,body_metrics
+Tính năng lượng trao đổi chất cơ bản,body_metrics
+Mức cân nặng phù hợp với chiều cao,body_metrics
+Tôi cần bao nhiêu năng lượng mỗi ngày,body_metrics
+Kiểm tra tình trạng cân nặng hiện tại,body_metrics
+Chỉ số thể trạng của tôi,body_metrics
+Tính nhu cầu năng lượng hàng ngày,body_metrics
+Cho tôi xem thông số cơ thể,body_metrics
+Tuần này tôi giảm được bao nhiêu cân,progress_analysis
+Phân tích quá trình giảm cân,progress_analysis
+Tôi đã tiến bộ như thế nào,progress_analysis
+Xem lịch sử cân nặng,progress_analysis
+Cân nặng tháng này thay đổi ra sao,progress_analysis
+Đánh giá kết quả tập luyện,progress_analysis
+Tôi có đạt mục tiêu chưa,progress_analysis
+So sánh cân nặng với tuần trước,progress_analysis
+Dự đoán cân nặng tháng tới,progress_analysis
+Phân tích xu hướng sức khỏe,progress_analysis
+Cho tôi xem tiến độ tăng cân,progress_analysis
+Tôi đang tiến gần mục tiêu chưa,progress_analysis
+Tổng kết quá trình giảm mỡ,progress_analysis
+Đánh giá kết quả trong 30 ngày,progress_analysis
+Phân tích sự thay đổi thể trạng,progress_analysis
+Tốc độ giảm cân của tôi thế nào,progress_analysis
+Tôi có cải thiện sức khỏe không,progress_analysis
+Xem biểu đồ tiến độ của tôi,progress_analysis
+So sánh kết quả tháng này và tháng trước,progress_analysis
+Bao lâu nữa tôi đạt mục tiêu cân nặng,progress_analysis
+Lập lịch sinh hoạt ngày mai,daily_planning
+Tạo kế hoạch cho hôm nay,daily_planning
+Sắp xếp lịch trình cá nhân,daily_planning
+Lên lịch tập luyện trong tuần,daily_planning
+Tôi nên làm gì vào ngày mai,daily_planning
+Tạo thời gian biểu cho tôi,daily_planning
+Lập kế hoạch ăn uống và vận động,daily_planning
+Sắp xếp thời gian ngủ,daily_planning
+Tạo lịch sinh hoạt lành mạnh,daily_planning
+Lên kế hoạch buổi sáng,daily_planning
+Lập lịch tập gym ngày mai,daily_planning
+Tạo kế hoạch giảm cân trong tuần,daily_planning
+Phân bổ thời gian nghỉ ngơi,daily_planning
+Lên lịch các hoạt động hôm nay,daily_planning
+Sắp xếp lịch ăn và ngủ,daily_planning
+Tôi muốn lập kế hoạch sức khỏe,daily_planning
+Tạo lịch uống nước,daily_planning
+Lên lịch vận động mỗi ngày,daily_planning
+Giúp tôi quản lý thời gian,daily_planning
+Thiết kế lịch sinh hoạt cuối tuần,daily_planning
+Tôi nên bổ sung vitamin gì,nutrition_advice
+Thiếu protein có ảnh hưởng gì,nutrition_advice
+Tôi cần bổ sung chất xơ,nutrition_advice
+Chất béo tốt là gì,nutrition_advice
+Vitamin C có tác dụng gì,nutrition_advice
+Tôi cần bao nhiêu protein mỗi ngày,nutrition_advice
+Dấu hiệu thiếu sắt là gì,nutrition_advice
+Ăn nhiều đường có tốt không,nutrition_advice
+Chế độ dinh dưỡng cân bằng là gì,nutrition_advice
+Tôi nên bổ sung canxi thế nào,nutrition_advice
+Carbohydrate có vai trò gì,nutrition_advice
+Tôi cần những chất dinh dưỡng nào,nutrition_advice
+Thực phẩm giàu vitamin D,nutrition_advice
+Ăn quá nhiều muối có sao không,nutrition_advice
+Tại sao cơ thể cần chất xơ,nutrition_advice
+Tôi có nên hạn chế đường không,nutrition_advice
+Protein giúp ích gì cho cơ thể,nutrition_advice
+Tư vấn chế độ dinh dưỡng,nutrition_advice
+Tôi nên uống bao nhiêu nước mỗi ngày,nutrition_advice
+Cách cân bằng các nhóm chất,nutrition_advice
+Hôm nay tôi đi được bao nhiêu bước,activity_tracking
+Tôi đã tập luyện bao lâu,activity_tracking
+Kiểm tra lượng calo đã đốt cháy,activity_tracking
+Hôm qua tôi ngủ mấy tiếng,activity_tracking
+Hôm nay tôi uống bao nhiêu nước,activity_tracking
+Xem lịch sử vận động,activity_tracking
+Tổng thời gian tập gym hôm nay,activity_tracking
+Tôi đã đạt mục tiêu bước chân chưa,activity_tracking
+Kiểm tra số giờ ngủ,activity_tracking
+Tôi đã chạy bao nhiêu kilomet,activity_tracking
+Theo dõi hoạt động thể chất,activity_tracking
+Tổng số bước chân hôm nay,activity_tracking
+Tôi còn thiếu bao nhiêu nước,activity_tracking
+Xem lượng nước đã uống,activity_tracking
+Kiểm tra mức độ vận động hôm nay,activity_tracking
+Tôi đã đốt bao nhiêu kcal khi tập,activity_tracking
+Xem nhật ký tập luyện,activity_tracking
+Hôm nay tôi có ngủ đủ không,activity_tracking
+Tổng thời gian vận động trong ngày,activity_tracking
+Kiểm tra hoạt động hôm qua,activity_tracking
+Xin chào bạn,general_question
+Bạn là ai,general_question
+Chào buổi sáng,general_question
+Bạn có thể làm gì,general_question
+Cảm ơn bạn,general_question
+Tạm biệt nhé,general_question
+Bạn tên gì,general_question
+Chào trợ lý AI,general_question
+Giới thiệu về bạn đi,general_question
+Bạn có thể giúp tôi không,general_question
+Hệ thống này hoạt động thế nào,general_question
+Tôi muốn tìm hiểu chức năng chatbot,general_question
+Chúc bạn một ngày tốt lành,general_question
+Rất vui được gặp bạn,general_question
+Bạn hiểu tiếng Việt không,general_question
+Bạn có những tính năng gì,general_question
+Hello bạn,general_question
+Tôi cần bạn hỗ trợ,general_question
+Cảm ơn vì đã giúp đỡ,general_question
+Hẹn gặp lại bạn,general_question
+Sửa máy tính như thế nào,unknown
+Giá vàng hôm nay bao nhiêu,unknown
+Viết code trò chơi cho tôi,unknown
+Ai là tổng thống Mỹ,unknown
+Dự báo thời tiết ngày mai,unknown
+Tôi muốn mua điện thoại,unknown
+Giải bài toán tích phân,unknown
+Kết quả bóng đá hôm qua,unknown
+Hướng dẫn sửa xe máy,unknown
+Tìm vé máy bay giá rẻ,unknown
+Kể chuyện kinh dị,unknown
+Viết bài văn nghị luận,unknown
+Dạy tôi lập trình Java,unknown
+Giá cổ phiếu hiện tại,unknown
+Hướng dẫn chơi game,unknown
+Tìm khách sạn cho tôi,unknown
+Dịch tài liệu tiếng Anh,unknown
+Cách sửa điều hòa,unknown
+Viết một bài hát,unknown
+Tư vấn mua ô tô,unknown

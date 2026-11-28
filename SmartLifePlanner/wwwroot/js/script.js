@@ -178,6 +178,7 @@ function applyGuestMode() {
 
     const statTable = document.getElementById("statHistoryTableBody");
     if (statTable) statTable.innerHTML = `<tr><td colspan="5" style="text-align:center; padding:20px; color:var(--gray);">Dữ liệu thống kê chỉ hiển thị khi đã đăng nhập tài khoản.</td></tr>`;
+    lsResetHome();
 }
 
 // Xử lý Đăng xuất
@@ -263,11 +264,11 @@ async function handleRegisterSubmit() {
 }
 
 // Xử lý Gửi mã OTP Quên mật khẩu
-async function handleSendOtp() {
+async function handleSendOtp(event) {
     const email = document.getElementById("forgotEmail")?.value.trim();
     if (!email) return alert("Vui lòng nhập địa chỉ email đăng ký!");
 
-    const btn = event.target;
+    const btn = event.currentTarget;
     const oldText = btn.innerText;
     btn.innerText = "Đang gửi mail...";
     btn.disabled = true;
@@ -476,6 +477,7 @@ function switchEtmTab(tabName) {
     const plannerView = document.getElementById('view-etm-planner');
 
     if (tabName === 'landing') {
+        if (getToken()) loadDashboardData();
         const landingView = document.getElementById('view-etm-landing');
         if (landingView) landingView.style.display = 'block';
     } else if (tabName === 'plan' || tabName === 'track') {
@@ -508,7 +510,7 @@ function switchEtmTab(tabName) {
         if (getToken()) {
             if (tabName === 'statistics') {
                 loadStatistics(currentStatDays);
-                loadMachineLearningPrediction(); 
+                loadMachineLearningPrediction();
             }
             if (tabName === 'water') loadWaterSummary();
             if (tabName === 'sleep') { loadSleepToday(); calculateBedtimes(); }
@@ -856,17 +858,18 @@ async function loadDashboardData() {
         const text = await res.text();
         if (!text) return;
         const data = JSON.parse(text);
+        lsRenderHome(data);
 
         const bmiEl = document.getElementById("dash-bmi");
-        if (bmiEl) bmiEl.innerText = data.bmi || 20.05;
+        if (bmiEl) bmiEl.innerText = data.bmi ?? "—";
 
         const caloEl = document.getElementById("dash-calo");
         if (caloEl) caloEl.innerText = (data.caloriesConsumed || 0).toLocaleString();
 
         const caloUnit = document.getElementById("dash-calo-unit");
-        if (caloUnit) caloUnit.innerText = `/ ${(data.targetCalories || 2150).toLocaleString()} kcal (BMR: ${data.bmr || 1586} kcal)`;
+        if (caloUnit) caloUnit.innerText = `/ ${(data.targetCalories || 0).toLocaleString()} kcal (BMR: ${data.bmr ?? "—"} kcal)`;
 
-        const caloPercent = Math.min(((data.caloriesConsumed || 0) / (data.targetCalories || 2150)) * 100, 100);
+        const caloPercent = Math.min((data.targetCalories > 0 ? (data.caloriesConsumed || 0) / data.targetCalories * 100 : 0), 100);
         const caloProg = document.getElementById("dash-calo-progress");
         if (caloProg) caloProg.style.width = caloPercent + "%";
 
@@ -874,7 +877,7 @@ async function loadDashboardData() {
         targetWater = data.targetWater || 2.3;
 
         const waterValueEls = document.querySelectorAll(".water-value");
-        waterValueEls.forEach(el => el.innerText = currentWater.toFixed(1) + " L");
+        waterValueEls.forEach(el => el.innerText = currentWater.toFixed(2) + " L");
 
         const waterTarget = document.getElementById("dash-water-target");
         if (waterTarget) waterTarget.innerText = `/ ${targetWater.toFixed(1)} L (Tự động bù vận động)`;
@@ -919,7 +922,9 @@ async function loadDashboardData() {
 }
 
 function updateWaterUI() {
-    const percent = Math.min((currentWater / targetWater) * 100, 100);
+    const percent = targetWater > 0 ? Math.max(0, Math.min((currentWater / targetWater) * 100, 100)) : 0;
+    const bottle = document.getElementById("lsBottleFill");
+    if (bottle) bottle.style.height = percent + "%";
     const prog = document.getElementById("dash-water-progress");
     if (prog) prog.style.width = percent + "%";
 
@@ -2101,3 +2106,26 @@ async function loadMachineLearningPrediction() {
         console.error("Lỗi gọi mô hình học máy:", err);
     }
 }
+// LifeSmart 2.0: render only values returned by the authenticated dashboard API.
+function lsText(id, value) { const el = document.getElementById(id); if (el) el.textContent = value; }
+function lsWidth(id, value) { const el = document.getElementById(id); if (el) el.style.width = Math.max(0, Math.min(100, value || 0)) + "%"; }
+function lsResetHome() {
+    ["dash-calo", "dash-bmi", "dash-steps", "lsWater", "lsSleep"].forEach(id => lsText(id, "—"));
+    ["dash-calo-unit", "lsWaterTarget", "dash-burned-calories-sub", "dashSleepStatusBadge"].forEach(id => lsText(id, "Chưa có dữ liệu"));
+    lsWidth("dash-calo-progress", 0); lsWidth("lsWaterBar", 0);
+    lsText("lsDataStatus", "Đăng nhập để xem dữ liệu cá nhân.");
+}
+function lsRenderHome(data) {
+    const fmt = n => Number(n).toLocaleString("vi-VN", { maximumFractionDigits: 2 });
+    lsText("lsWater", data.waterConsumed == null ? "—" : fmt(data.waterConsumed) + " L");
+    lsText("lsWaterTarget", data.targetWater > 0 ? "Mục tiêu " + fmt(data.targetWater) + " L" : "Chưa đặt mục tiêu");
+    lsWidth("lsWaterBar", data.targetWater > 0 ? data.waterConsumed / data.targetWater * 100 : 0);
+    const minutes = data.latestSleep?.durationMinutes;
+    lsText("lsSleep", minutes == null ? "—" : Math.floor(minutes / 60) + "h " + minutes % 60 + "m");
+    lsText("lsDataStatus", "Đã cập nhật lúc " + new Date().toLocaleTimeString("vi-VN"));
+}
+document.addEventListener("DOMContentLoaded", () => {
+    lsText("lsDate", new Date().toLocaleDateString("vi-VN", { weekday: "long", day: "numeric", month: "long", year: "numeric" }));
+    document.getElementById("lsRefresh")?.addEventListener("click", () => getToken() ? loadDashboardData() : openAuthModal("login"));
+    document.getElementById("lsQuickWater")?.addEventListener("click", async function () { this.disabled = true; try { await saveWaterToBackend(250, "Water"); } finally { this.disabled = false; } });
+});
