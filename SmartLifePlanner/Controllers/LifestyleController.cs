@@ -1,19 +1,51 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using System.Security.Claims;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc.Filters;
+using System.Globalization;
+using Microsoft.AspNetCore.Hosting;
+using Microsoft.Extensions.Hosting;
+using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using SmartLifePlanner.Models;
 
 namespace SmartLifePlanner.Controllers
 {
+    [Authorize]
     [ApiController]
     [Route("api/[controller]")]
-    public class LifestyleController : ControllerBase
+    public class LifestyleController : ControllerBase, IAsyncActionFilter
     {
         private readonly LifeSmartDbContext _context;
+        private readonly IWebHostEnvironment _environment;
 
-        public LifestyleController(LifeSmartDbContext context)
+        public LifestyleController(LifeSmartDbContext context, IWebHostEnvironment environment)
         {
             _context = context;
+            _environment = environment;
         }
+        [NonAction]
+        public async Task OnActionExecutionAsync(ActionExecutingContext context, ActionExecutionDelegate next)
+        {
+            if (!int.TryParse(User.FindFirstValue(ClaimTypes.NameIdentifier), out int userId) || userId <= 0)
+            {
+                context.Result = Unauthorized();
+                return;
+            }
+            if (!await _context.Users.AnyAsync(u => u.UserId == userId))
+            {
+                context.Result = Unauthorized();
+                return;
+            }
+            await next();
+        }
+
+        private static bool TryPlanDate(string? value, out DateTime date)
+        {
+            date = DateTime.Today;
+            return string.IsNullOrWhiteSpace(value) || DateTime.TryParseExact(value, "yyyy-MM-dd", CultureInfo.InvariantCulture, DateTimeStyles.None, out date);
+        }
+
+        private static bool ValidMealType(string? value) => value is "Breakfast" or "Lunch" or "Dinner";
 
         // ==========================================
         // 1. DASHBOARD OVERVIEW (/dashboard-data & /today & /summary)
@@ -21,8 +53,9 @@ namespace SmartLifePlanner.Controllers
         [HttpGet("dashboard-data")]
         [HttpGet("today")]
         [HttpGet("summary")]
-        public async Task<IActionResult> GetDashboardData([FromQuery] int userId = 1)
+        public async Task<IActionResult> GetDashboardData()
         {
+            int userId = int.Parse(User.FindFirstValue(ClaimTypes.NameIdentifier)!);
             var user = await _context.Users.Include(u => u.Role).FirstOrDefaultAsync(u => u.UserId == userId);
             if (user == null) return NotFound("Người dùng không tồn tại.");
 
@@ -74,8 +107,8 @@ namespace SmartLifePlanner.Controllers
             double bmi = heightM > 0 ? Math.Round(user.Weight / (heightM * heightM), 1) : 0;
 
             // Nước động tự động tăng bù theo calo đốt
-            double dynamicTargetWater = Math.Round(user.TargetWater + (burnedCalories * 0.0012), 1);
-            int dynamicTargetCalories = (int)Math.Round(tdee + burnedCalories);
+            double dynamicTargetWater = user.TargetWater;
+            int dynamicTargetCalories = user.TargetCalories > 0 ? user.TargetCalories : (int)Math.Round(tdee);
 
             // Cập nhật bảng DailyTrackings làm lịch sử ngày hôm nay
             var tracking = await _context.DailyTrackings.FirstOrDefaultAsync(t => t.UserId == userId && t.TrackingDate == today);
@@ -115,8 +148,9 @@ namespace SmartLifePlanner.Controllers
         // 2. KẾ HOẠCH & THEO DÕI THEO NGÀY (EAT THIS MUCH STYLE)
         // ==========================================
         [HttpPost("toggle-meal-eaten/{dailyMealId}")]
-        public async Task<IActionResult> ToggleMealEaten(int dailyMealId, [FromQuery] int userId = 1)
+        public async Task<IActionResult> ToggleMealEaten(int dailyMealId)
         {
+            int userId = int.Parse(User.FindFirstValue(ClaimTypes.NameIdentifier)!);
             var dailyMeal = await _context.DailyMeals
                 .FirstOrDefaultAsync(dm => dm.DailyMealId == dailyMealId && dm.UserId == userId);
 
@@ -127,7 +161,7 @@ namespace SmartLifePlanner.Controllers
             await _context.SaveChangesAsync();
 
             // Tính lại tổng calo thực tế trong ngày
-            var today = DateTime.Today;
+            var today = dailyMeal.PlanDate;
             int totalConsumed = await _context.DailyMeals
                 .Where(dm => dm.UserId == userId && dm.PlanDate == today && dm.IsEaten)
                 .Include(dm => dm.Meal)
@@ -136,12 +170,13 @@ namespace SmartLifePlanner.Controllers
             return Ok(new { success = true, isEaten = dailyMeal.IsEaten, totalConsumed = totalConsumed });
         }
         [HttpGet("plan-by-date")]
-        public async Task<IActionResult> GetPlanByDate([FromQuery] int userId = 1, [FromQuery] string? dateStr = null)
+        public async Task<IActionResult> GetPlanByDate([FromQuery] string? dateStr = null)
         {
+            int userId = int.Parse(User.FindFirstValue(ClaimTypes.NameIdentifier)!);
             var user = await _context.Users.Include(u => u.Role).FirstOrDefaultAsync(u => u.UserId == userId);
             if (user == null) return NotFound("Người dùng không tồn tại.");
 
-            DateTime queryDate = string.IsNullOrEmpty(dateStr) ? DateTime.Today : DateTime.Parse(dateStr);
+            if (!TryPlanDate(dateStr, out var queryDate)) return BadRequest("Ngày không hợp lệ (yyyy-MM-dd).");
             bool isVip = user.Role?.RoleName == "VIP" || user.Role?.RoleName == "Admin";
 
             // Nếu là Free user mà truy cập ngày trong tương lai -> Yêu cầu nâng cấp VIP
@@ -160,7 +195,7 @@ namespace SmartLifePlanner.Controllers
                 .ToListAsync();
 
             // Nếu ngày này chưa có thực đơn -> Tự động sinh thực đơn mặc định từ kho
-            if (!dailyMeals.Any())
+            if (!dailyMeals.Any() && queryDate.Date >= DateTime.Today)
             {
                 var candidateMeals = await _context.Meals.Where(m => m.IsActive).ToListAsync();
                 if (candidateMeals.Any())
@@ -203,7 +238,8 @@ namespace SmartLifePlanner.Controllers
                 dateDisplay = queryDate.Date == DateTime.Today ? "Hôm nay" : queryDate.Date == DateTime.Today.AddDays(1) ? "Ngày mai" : queryDate.ToString("dd 'tháng' MM"),
                 totalCalories = totalCalo,
                 targetCalories = (int)targetCalo,
-                trackedCalories = totalCalo,
+                trackedCalories = dailyMeals.Where(m => m.IsEaten).Sum(m => m.Meal?.Calories ?? 0),
+                macroIsEstimated = true,
                 macro = new
                 {
                     carbs = totalCarbs,
@@ -230,7 +266,7 @@ namespace SmartLifePlanner.Controllers
                     price = dm.Meal?.Price ?? 0,
                     tag = dm.Meal?.Tag ?? "Chuẩn Dinh Dưỡng",
                     servingUnit = "1 khẩu phần",
-                    isChecked = true
+                    isChecked = dm.IsEaten
                 }).ToList()
             });
         }
@@ -239,12 +275,14 @@ namespace SmartLifePlanner.Controllers
         // 3. MÁY PHÁT ĐIỆN THỰC ĐƠN & ĐỔI MÓN (GENERATOR & SWAP)
         // ==========================================
         [HttpPost("generate-meal-plan")]
-        public async Task<IActionResult> GenerateMealPlan([FromBody] GeneratePlanRequest req, [FromQuery] int userId = 1)
+        public async Task<IActionResult> GenerateMealPlan([FromBody] GeneratePlanRequest req)
         {
+            int userId = int.Parse(User.FindFirstValue(ClaimTypes.NameIdentifier)!);
             var user = await _context.Users.Include(u => u.Role).FirstOrDefaultAsync(u => u.UserId == userId);
             if (user == null) return NotFound("Người dùng không tồn tại.");
 
-            DateTime planDate = string.IsNullOrEmpty(req.DateStr) ? DateTime.Today : DateTime.Parse(req.DateStr);
+            if (!TryPlanDate(req.DateStr, out var planDate)) return BadRequest("Ngày không hợp lệ (yyyy-MM-dd).");
+            if (planDate < DateTime.Today) return BadRequest("Không tạo lại thực đơn quá khứ.");
             bool isVip = user.Role?.RoleName == "VIP" || user.Role?.RoleName == "Admin";
 
             if (!isVip && planDate.Date > DateTime.Today)
@@ -253,6 +291,7 @@ namespace SmartLifePlanner.Controllers
             }
 
             var oldMeals = await _context.DailyMeals.Where(dm => dm.UserId == userId && dm.PlanDate == planDate.Date).ToListAsync();
+            if (oldMeals.Any(m => m.IsEaten)) return BadRequest("Không tạo lại thực đơn đã ghi nhận bữa ăn.");
             _context.DailyMeals.RemoveRange(oldMeals);
 
             var allMeals = await _context.Meals.Where(m => m.IsActive).ToListAsync();
@@ -277,15 +316,17 @@ namespace SmartLifePlanner.Controllers
             _context.DailyMeals.AddRange(newMeals);
             await _context.SaveChangesAsync();
 
-            return Ok(new { success = true, message = $"⚡ Máy phát điện AI đã tạo thành công thực đơn ngày {planDate:dd/MM} theo định hướng {req.Focus}!" });
+            return Ok(new { success = true, message = $"⚡ Đã tạo thực đơn mẫu ngày {planDate:dd/MM}." });
         }
 
         [HttpPost("swap-meal/{dailyMealId}")]
-        public async Task<IActionResult> SwapMeal(int dailyMealId, [FromQuery] int userId = 1)
+        public async Task<IActionResult> SwapMeal(int dailyMealId)
         {
+            int userId = int.Parse(User.FindFirstValue(ClaimTypes.NameIdentifier)!);
             var dailyMeal = await _context.DailyMeals.Include(dm => dm.Meal).FirstOrDefaultAsync(dm => dm.DailyMealId == dailyMealId && dm.UserId == userId);
             if (dailyMeal == null) return NotFound("Món ăn không tồn tại.");
 
+            if (dailyMeal.IsEaten) return BadRequest("Bỏ đánh dấu đã ăn trước khi đổi món.");
             var candidates = await _context.Meals
                 .Where(m => m.IsActive && m.MealType.ToLower() == dailyMeal.MealType.ToLower() && m.MealId != dailyMeal.MealId)
                 .ToListAsync();
@@ -308,8 +349,9 @@ namespace SmartLifePlanner.Controllers
         // 4. BỮA ĂN HÔM NAY & KHO MÓN (/today-meals & /meals)
         // ==========================================
         [HttpGet("today-meals")]
-        public async Task<IActionResult> GetTodayMeals([FromQuery] int userId = 1)
+        public async Task<IActionResult> GetTodayMeals()
         {
+            int userId = int.Parse(User.FindFirstValue(ClaimTypes.NameIdentifier)!);
             var today = DateTime.Today;
             var meals = await _context.DailyMeals
                 .Where(dm => dm.UserId == userId && dm.PlanDate == today)
@@ -329,10 +371,13 @@ namespace SmartLifePlanner.Controllers
         }
 
         [HttpPost("apply-today-meal")]
-        public async Task<IActionResult> ApplyTodayMeal([FromBody] ApplyMealDto dto, [FromQuery] int userId = 1)
+        public async Task<IActionResult> ApplyTodayMeal([FromBody] ApplyMealDto dto)
         {
+            int userId = int.Parse(User.FindFirstValue(ClaimTypes.NameIdentifier)!);
+            if (!ValidMealType(dto.MealType)) return BadRequest("Loại bữa ăn không hợp lệ.");
             var meal = await _context.Meals.FindAsync(dto.MealId);
-            if (meal == null) return NotFound("Món ăn không tồn tại.");
+            if (meal == null || !meal.IsActive) return NotFound("Món ăn không tồn tại.");
+            if (!string.Equals(meal.MealType, dto.MealType, StringComparison.OrdinalIgnoreCase)) return BadRequest("Món không phù hợp loại bữa ăn.");
 
             var today = DateTime.Today;
             var exist = await _context.DailyMeals
@@ -340,6 +385,7 @@ namespace SmartLifePlanner.Controllers
 
             if (exist != null)
             {
+                if (exist.IsEaten) return BadRequest("Bỏ đánh dấu đã ăn trước khi đổi món.");
                 exist.MealId = meal.MealId;
             }
             else
@@ -374,9 +420,11 @@ namespace SmartLifePlanner.Controllers
             return Ok(await _context.Meals.Where(m => m.IsActive).ToListAsync());
         }
 
+        [Authorize(Roles = "Admin")]
         [HttpPost("meals")]
         public async Task<IActionResult> CreateMeal([FromBody] CreateMealDto dto)
         {
+            if (!ValidMealType(dto.MealType) || string.IsNullOrWhiteSpace(dto.MealName) || dto.Calories <= 0 || dto.Price < 0) return BadRequest("Thông tin món ăn không hợp lệ.");
             var meal = new Meal
             {
                 MealName = dto.MealName,
@@ -408,18 +456,20 @@ namespace SmartLifePlanner.Controllers
         }
 
         [HttpPost("ai-knn-recommend")]
-        public async Task<IActionResult> RecommendMealsKnn([FromBody] KnnRequestDto req, [FromQuery] int userId = 1)
+        public async Task<IActionResult> RecommendMealsKnn([FromBody] KnnRequestDto req)
         {
+            int userId = int.Parse(User.FindFirstValue(ClaimTypes.NameIdentifier)!);
+            if (!ValidMealType(req.MealType)) return BadRequest("Loại bữa ăn không hợp lệ.");
             var user = await _context.Users.FindAsync(userId);
             if (user == null) return NotFound("Người dùng không tồn tại.");
 
             var today = DateTime.Today;
             int consumed = await _context.DailyMeals
-                .Where(dm => dm.UserId == userId && dm.PlanDate == today)
+                .Where(dm => dm.UserId == userId && dm.PlanDate == today && dm.IsEaten)
                 .Include(dm => dm.Meal)
                 .SumAsync(dm => (int?)dm.Meal!.Calories) ?? 0;
 
-            int remainingCalo = Math.Max(350, user.TargetCalories - consumed);
+            int remainingCalo = Math.Max(0, user.TargetCalories - consumed);
             double mealRatio = req.MealType.ToLower() switch
             {
                 "breakfast" => 0.25,
@@ -436,7 +486,7 @@ namespace SmartLifePlanner.Controllers
             if (!candidateMeals.Any())
                 candidateMeals = await _context.Meals.Where(m => m.IsActive).ToListAsync();
 
-            var results = candidateMeals.Select(m =>
+            var results = candidateMeals.Where(m => m.Calories > 0 && m.Calories <= remainingCalo && string.Equals(m.MealType, req.MealType, StringComparison.OrdinalIgnoreCase)).Select(m =>
             {
                 double diff = Math.Abs(m.Calories - targetMealCalo);
                 int matchScore = (int)Math.Max(35, Math.Round((1.0 / (1.0 + (diff / 150.0))) * 100));
@@ -456,7 +506,7 @@ namespace SmartLifePlanner.Controllers
                     fat = estFat,
                     price = m.Price,
                     tag = m.Tag ?? "Chuẩn Dinh Dưỡng",
-                    benefitReason = $"Cung cấp ~{estProtein}g protein và ~{estCarbs}g carbs phức, đáp ứng tối ưu mức thâm hụt calo của cơ thể.",
+                    benefitReason = $"Món có {m.Calories} kcal; macro chỉ là ước tính theo tỷ lệ giả định.",
                     matchScore = matchScore
                 };
             })
@@ -474,7 +524,8 @@ namespace SmartLifePlanner.Controllers
                     fat = Math.Round(targetMealCalo * 0.25 / 9.0, 1)
                 },
                 recommendations = results,
-                dataSource = "Bảng thành phần thực phẩm Việt Nam - Viện Dinh Dưỡng Quốc Gia"
+                dataSource = "Kho món ăn LifeSmart; macro ước tính theo tỷ lệ giả định",
+                method = "calorie-distance-heuristic"
             });
         }
 
@@ -482,8 +533,9 @@ namespace SmartLifePlanner.Controllers
         // 5. THEO DÕI NƯỚC UỐNG (/water-summary & /water-logs)
         // ==========================================
         [HttpGet("water-summary")]
-        public async Task<IActionResult> GetWaterSummary([FromQuery] int userId = 1)
+        public async Task<IActionResult> GetWaterSummary()
         {
+            int userId = int.Parse(User.FindFirstValue(ClaimTypes.NameIdentifier)!);
             var user = await _context.Users.FindAsync(userId);
             if (user == null) return NotFound("Người dùng không tồn tại.");
 
@@ -500,7 +552,7 @@ namespace SmartLifePlanner.Controllers
 
             int totalHydrationMl = logs.Sum(l => l.HydrationAmountMl);
             double consumedWater = Math.Round(totalHydrationMl / 1000.0, 2);
-            double targetWater = Math.Round(user.TargetWater + (workoutMinutes * 0.008), 1);
+            double targetWater = user.TargetWater;
 
             return Ok(new
             {
@@ -520,8 +572,10 @@ namespace SmartLifePlanner.Controllers
         }
 
         [HttpPost("water-logs")]
-        public async Task<IActionResult> AddWaterLog([FromBody] AddWaterDto dto, [FromQuery] int userId = 1)
+        public async Task<IActionResult> AddWaterLog([FromBody] AddWaterDto dto)
         {
+            int userId = int.Parse(User.FindFirstValue(ClaimTypes.NameIdentifier)!);
+            if (dto.AmountMl <= 0 || dto.AmountMl > 3000 || dto.WaterType is not ("Water" or "Tea" or "Coffee" or "Milk" or "Juice")) return BadRequest("Lượng nước hoặc loại đồ uống không hợp lệ.");
             double ratio = dto.WaterType switch
             {
                 "Tea" => 0.95,
@@ -552,8 +606,9 @@ namespace SmartLifePlanner.Controllers
         }
 
         [HttpDelete("water-logs/{id}")]
-        public async Task<IActionResult> DeleteWaterLog(int id, [FromQuery] int userId = 1)
+        public async Task<IActionResult> DeleteWaterLog(int id)
         {
+            int userId = int.Parse(User.FindFirstValue(ClaimTypes.NameIdentifier)!);
             var log = await _context.WaterLogs.FirstOrDefaultAsync(l => l.LogId == id && l.UserId == userId);
             if (log == null) return NotFound("Bản ghi không tồn tại.");
 
@@ -566,8 +621,9 @@ namespace SmartLifePlanner.Controllers
         // 6. GIẤC NGỦ & CHU KỲ (/sleep-today & /sleep-logs)
         // ==========================================
         [HttpGet("sleep-today")]
-        public async Task<IActionResult> GetSleepToday([FromQuery] int userId = 1)
+        public async Task<IActionResult> GetSleepToday()
         {
+            int userId = int.Parse(User.FindFirstValue(ClaimTypes.NameIdentifier)!);
             var today = DateTime.Today;
             var log = await _context.SleepLogs
                 .FirstOrDefaultAsync(s => s.UserId == userId && s.SleepDate == today);
@@ -584,13 +640,14 @@ namespace SmartLifePlanner.Controllers
         }
 
         [HttpPost("sleep-logs")]
-        public async Task<IActionResult> SaveSleepLog([FromBody] SaveSleepDto dto, [FromQuery] int userId = 1)
+        public async Task<IActionResult> SaveSleepLog([FromBody] SaveSleepDto dto)
         {
-            var bed = DateTime.Parse(dto.BedTime);
-            var wake = DateTime.Parse(dto.WakeTime);
+            int userId = int.Parse(User.FindFirstValue(ClaimTypes.NameIdentifier)!);
+            if (!DateTime.TryParse(dto.BedTime, out var bed) || !DateTime.TryParse(dto.WakeTime, out var wake)) return BadRequest("Giờ ngủ không hợp lệ.");
             if (wake < bed) wake = wake.AddDays(1);
 
             int totalMins = (int)(wake - bed).TotalMinutes;
+            if (totalMins <= 0 || totalMins > 1440) return BadRequest("Thời lượng ngủ không hợp lệ.");
             int cycles = totalMins / 90;
             int score = Math.Min(100, Math.Max(40, (int)((totalMins / 480.0) * 80) + (dto.QualityRating == "Energetic" ? 20 : dto.QualityRating == "Normal" ? 10 : 0)));
 
@@ -634,8 +691,9 @@ namespace SmartLifePlanner.Controllers
         // 7. HOẠT ĐỘNG VẬN ĐỘNG (/today-activities & /log-activity)
         // ==========================================
         [HttpGet("today-activities")]
-        public async Task<IActionResult> GetTodayActivities([FromQuery] int userId = 1)
+        public async Task<IActionResult> GetTodayActivities()
         {
+            int userId = int.Parse(User.FindFirstValue(ClaimTypes.NameIdentifier)!);
             var today = DateTime.Today;
             var acts = await _context.Activities
                 .Where(a => a.UserId == userId && a.LogDate == today)
@@ -653,8 +711,10 @@ namespace SmartLifePlanner.Controllers
         }
 
         [HttpPost("log-activity")]
-        public async Task<IActionResult> LogActivity([FromBody] LogActivityDto dto, [FromQuery] int userId = 1)
+        public async Task<IActionResult> LogActivity([FromBody] LogActivityDto dto)
         {
+            int userId = int.Parse(User.FindFirstValue(ClaimTypes.NameIdentifier)!);
+            if (dto.DurationSeconds <= 0 || dto.DurationSeconds > 86400 || dto.ActivityType is not ("Walking" or "Running" or "Cycling" or "Gym")) return BadRequest("Hoạt động không hợp lệ.");
             double stepsPerSec = dto.ActivityType switch
             {
                 "Running" => 2.8,
@@ -697,8 +757,9 @@ namespace SmartLifePlanner.Controllers
         }
 
         [HttpDelete("activities/{id}")]
-        public async Task<IActionResult> DeleteActivity(int id, [FromQuery] int userId = 1)
+        public async Task<IActionResult> DeleteActivity(int id)
         {
+            int userId = int.Parse(User.FindFirstValue(ClaimTypes.NameIdentifier)!);
             var act = await _context.Activities.FirstOrDefaultAsync(a => a.ActivityId == id && a.UserId == userId);
             if (act == null) return NotFound("Buổi tập không tồn tại.");
 
@@ -708,8 +769,9 @@ namespace SmartLifePlanner.Controllers
         }
 
         [HttpPost("reset-today-activities")]
-        public async Task<IActionResult> ResetTodayActivities([FromQuery] int userId = 1)
+        public async Task<IActionResult> ResetTodayActivities()
         {
+            int userId = int.Parse(User.FindFirstValue(ClaimTypes.NameIdentifier)!);
             var today = DateTime.Today;
             var acts = await _context.Activities.Where(a => a.UserId == userId && a.LogDate == today).ToListAsync();
             _context.Activities.RemoveRange(acts);
@@ -720,55 +782,79 @@ namespace SmartLifePlanner.Controllers
         // ==========================================
         // 8. LỊCH TRÌNH TIMELINE (/timelines & /generate-schedule)
         // ==========================================
+        private static bool TryValidateTimeline(CreateTimelineDto dto, out string timeSlot)
+        {
+            timeSlot = string.Empty;
+            if (string.IsNullOrWhiteSpace(dto.Title) || dto.Title.Trim().Length > 200
+                || string.IsNullOrWhiteSpace(dto.Category) || dto.Category.Trim().Length > 50
+                || string.IsNullOrWhiteSpace(dto.TimeSlot))
+                return false;
+
+            var parts = dto.TimeSlot.Split('-', StringSplitOptions.TrimEntries);
+            if (parts.Length is < 1 or > 2)
+                return false;
+            var times = new List<TimeOnly>();
+            foreach (var part in parts)
+            {
+                if (!TimeOnly.TryParseExact(part, "HH:mm", CultureInfo.InvariantCulture,
+                    DateTimeStyles.None, out var time))
+                    return false;
+                times.Add(time);
+            }
+            if (times.Count == 2 && times[1] <= times[0])
+                return false;
+            timeSlot = string.Join(" - ", times.Select(t => t.ToString("HH:mm", CultureInfo.InvariantCulture)));
+            return true;
+        }
+
         [HttpGet("timelines")]
         [HttpGet("schedule")]
-        public async Task<IActionResult> GetTimelines([FromQuery] int userId = 1)
+        public async Task<IActionResult> GetTimelines(
+            [FromQuery] DateTime? date = null)
         {
-            var today = DateTime.Today;
-            var list = await _context.Timelines
-                .Where(t => t.UserId == userId && t.PlanDate == today)
-                .OrderBy(t => t.TimelineId)
-                .ToListAsync();
+            int userId = int.Parse(User.FindFirstValue(ClaimTypes.NameIdentifier)!);
 
-            if (!list.Any())
-            {
-                var defaults = new List<Timeline>
-                {
-                    new Timeline { UserId = userId, TimeSlot = "07:00 - 07:15", Title = "Thức dậy & Uống 300ml nước ấm", Category = "Rest", IsCompleted = true, PlanDate = today },
-                    new Timeline { UserId = userId, TimeSlot = "07:30 - 08:00", Title = "Bữa sáng dinh dưỡng khởi động ngày mới", Category = "Meal", IsCompleted = true, PlanDate = today },
-                    new Timeline { UserId = userId, TimeSlot = "12:00 - 12:45", Title = "Bữa trưa cân bằng đa lượng theo gợi ý AI", Category = "Meal", IsCompleted = false, PlanDate = today },
-                    new Timeline { UserId = userId, TimeSlot = "17:30 - 18:15", Title = "Khung giờ vàng thể thao: Đi bộ / Tập luyện đốt calo", Category = "Task", IsCompleted = false, PlanDate = today },
-                    new Timeline { UserId = userId, TimeSlot = "22:45 - 23:00", Title = "Thư giãn, chuẩn bị ngủ sâu đủ 5 chu kỳ 90 phút", Category = "Rest", IsCompleted = false, PlanDate = today }
-                };
-                _context.Timelines.AddRange(defaults);
-                await _context.SaveChangesAsync();
-                list = defaults;
-            }
+            var selectedDate = (date ?? DateTime.Today).Date;
+
+            var list = await _context.Timelines
+                .Where(t => t.UserId == userId
+                    && t.PlanDate == selectedDate)
+                .OrderBy(t => t.TimeSlot)
+                .ThenBy(t => t.TimelineId)
+                .ToListAsync();
 
             return Ok(list);
         }
-
         [HttpPost("timelines")]
-        public async Task<IActionResult> CreateTimeline([FromBody] CreateTimelineDto dto, [FromQuery] int userId = 1)
+        public async Task<IActionResult> CreateTimeline(
+            [FromBody] CreateTimelineDto dto)
         {
+            int userId = int.Parse(User.FindFirstValue(ClaimTypes.NameIdentifier)!);
+
+            if (!TryValidateTimeline(dto, out var timeSlot))
+                return BadRequest("Nhập tiêu đề, loại công việc và giờ hợp lệ (HH:mm hoặc HH:mm - HH:mm).");
+
             var timeline = new Timeline
             {
                 UserId = userId,
-                TimeSlot = dto.TimeSlot,
-                Title = dto.Title,
-                Category = dto.Category,
+                TimeSlot = timeSlot,
+                Title = dto.Title.Trim(),
+                Category = dto.Category.Trim(),
                 IsCompleted = false,
-                PlanDate = DateTime.Today
+                PlanDate = (dto.PlanDate ?? DateTime.Today).Date
             };
+
             _context.Timelines.Add(timeline);
             await _context.SaveChangesAsync();
+
             return Ok(timeline);
         }
 
         [HttpPatch("timelines/{id}/toggle")]
         [HttpPost("toggle-task/{id}")]
-        public async Task<IActionResult> ToggleTimeline(int id, [FromQuery] int userId = 1)
+        public async Task<IActionResult> ToggleTimeline(int id)
         {
+            int userId = int.Parse(User.FindFirstValue(ClaimTypes.NameIdentifier)!);
             var t = await _context.Timelines.FirstOrDefaultAsync(x => x.TimelineId == id && x.UserId == userId);
             if (t == null) return NotFound("Không tìm thấy mốc thời gian.");
 
@@ -778,8 +864,9 @@ namespace SmartLifePlanner.Controllers
         }
 
         [HttpDelete("timelines/{id}")]
-        public async Task<IActionResult> DeleteTimeline(int id, [FromQuery] int userId = 1)
+        public async Task<IActionResult> DeleteTimeline(int id)
         {
+            int userId = int.Parse(User.FindFirstValue(ClaimTypes.NameIdentifier)!);
             var t = await _context.Timelines.FirstOrDefaultAsync(x => x.TimelineId == id && x.UserId == userId);
             if (t == null) return NotFound("Không tìm thấy mốc thời gian.");
 
@@ -789,21 +876,28 @@ namespace SmartLifePlanner.Controllers
         }
 
         [HttpPut("timelines/{id}")]
-        public async Task<IActionResult> UpdateTimeline(int id, [FromBody] CreateTimelineDto dto, [FromQuery] int userId = 1)
+        public async Task<IActionResult> UpdateTimeline(int id, [FromBody] CreateTimelineDto dto)
         {
+            int userId = int.Parse(User.FindFirstValue(ClaimTypes.NameIdentifier)!);
             var t = await _context.Timelines.FirstOrDefaultAsync(x => x.TimelineId == id && x.UserId == userId);
             if (t == null) return NotFound("Không tìm thấy mốc thời gian.");
 
-            t.TimeSlot = dto.TimeSlot;
-            t.Title = dto.Title;
-            t.Category = dto.Category;
+            if (!TryValidateTimeline(dto, out var timeSlot))
+                return BadRequest("Nhập tiêu đề, loại công việc và giờ hợp lệ (HH:mm hoặc HH:mm - HH:mm).");
+
+            t.TimeSlot = timeSlot;
+            t.Title = dto.Title.Trim();
+            t.Category = dto.Category.Trim();
+            if (dto.PlanDate.HasValue)
+                t.PlanDate = dto.PlanDate.Value.Date;
             await _context.SaveChangesAsync();
             return Ok(new { success = true });
         }
 
         [HttpPost("generate-schedule")]
-        public async Task<IActionResult> GenerateSchedule([FromBody] GenScheduleDto req, [FromQuery] int userId = 1)
+        public async Task<IActionResult> GenerateSchedule([FromBody] GenScheduleDto req)
         {
+            int userId = int.Parse(User.FindFirstValue(ClaimTypes.NameIdentifier)!);
             var today = DateTime.Today;
             var old = await _context.Timelines.Where(t => t.UserId == userId && t.PlanDate == today).ToListAsync();
             _context.Timelines.RemoveRange(old);
@@ -846,8 +940,9 @@ namespace SmartLifePlanner.Controllers
         // ==========================================
         [HttpGet("statistics")]
         [HttpGet("history-7days")]
-        public async Task<IActionResult> GetStatistics([FromQuery] int userId = 1, [FromQuery] int days = 7)
+        public async Task<IActionResult> GetStatistics([FromQuery] int days = 7)
         {
+            int userId = int.Parse(User.FindFirstValue(ClaimTypes.NameIdentifier)!);
             var user = await _context.Users.FindAsync(userId);
             if (user == null) return NotFound("Người dùng không tồn tại.");
 
@@ -855,42 +950,30 @@ namespace SmartLifePlanner.Controllers
             days = Math.Clamp(days, 1, 365);
             var startDate = today.AddDays(-(days - 1));
 
-            // Chỉ lấy đúng dữ liệu thực tế của user từ cơ sở dữ liệu
-            var trackings = await _context.DailyTrackings
-                .Where(t => t.UserId == userId && t.TrackingDate >= startDate && t.TrackingDate <= today)
-                .OrderBy(t => t.TrackingDate)
-                .ToListAsync();
+            var meals = await _context.DailyMeals.AsNoTracking()
+                .Where(m => m.UserId == userId && m.PlanDate >= startDate && m.PlanDate <= today && m.IsEaten)
+                .GroupBy(m => m.PlanDate).Select(g => new { Date = g.Key, Total = g.Sum(m => m.Meal!.Calories) }).ToListAsync();
+            var waters = await _context.WaterLogs.AsNoTracking()
+                .Where(w => w.UserId == userId && w.LogDate >= startDate && w.LogDate <= today)
+                .GroupBy(w => w.LogDate).Select(g => new { Date = g.Key, Total = g.Sum(w => w.HydrationAmountMl) }).ToListAsync();
+            var activities = await _context.Activities.AsNoTracking()
+                .Where(a => a.UserId == userId && a.LogDate >= startDate && a.LogDate <= today)
+                .GroupBy(a => a.LogDate).Select(g => new { Date = g.Key, Steps = g.Sum(a => a.StepsEquivalent), Burned = g.Sum(a => a.CaloriesBurned) }).ToListAsync();
+            var dates = meals.Select(m => m.Date).Concat(waters.Select(w => w.Date)).Concat(activities.Select(a => a.Date)).Append(today).Distinct().OrderBy(d => d).ToList();
+            var labels = dates.Select(d => d.ToString("dd/MM")).ToList();
+            var caloIn = dates.Select(d => meals.Where(m => m.Date == d).Sum(m => m.Total)).ToList();
+            var caloBurned = dates.Select(d => activities.Where(a => a.Date == d).Sum(a => a.Burned)).ToList();
+            var water = dates.Select(d => Math.Round(waters.Where(w => w.Date == d).Sum(w => w.Total) / 1000.0, 2)).ToList();
+            var steps = dates.Select(d => activities.Where(a => a.Date == d).Sum(a => a.Steps)).ToList();
 
-            // Nếu tài khoản mới chưa có tracking hôm nay -> tạo 1 bản ghi rỗng cho ngày hôm nay
-            if (!trackings.Any(t => t.TrackingDate == today))
-            {
-                var todayTrack = new DailyTracking
-                {
-                    UserId = userId,
-                    TrackingDate = today,
-                    CaloriesConsumed = 0,
-                    WaterConsumed = 0,
-                    StepsCount = 0
-                };
-                _context.DailyTrackings.Add(todayTrack);
-                await _context.SaveChangesAsync();
-                trackings.Add(todayTrack);
-            }
-
-            var labels = trackings.Select(t => t.TrackingDate.ToString("dd/MM")).ToList();
-            var caloIn = trackings.Select(t => t.CaloriesConsumed).ToList();
-            var caloBurned = trackings.Select(t => (int)(t.StepsCount * 0.04)).ToList();
-            var water = trackings.Select(t => t.WaterConsumed).ToList();
-            var steps = trackings.Select(t => t.StepsCount).ToList();
-
-            string compareInsight = trackings.Count <= 1
+            string compareInsight = dates.Count <= 1
                 ? "Chào mừng tài khoản mới! Hãy bắt đầu ghi nhận các bữa ăn và hoạt động hôm nay để phân tích tiến trình."
                 : $"Dữ liệu thực tế ghi nhận từ {labels.First()} đến {labels.Last()}.";
 
             return Ok(new
             {
-                totalDays = trackings.Count,
-                startDate = trackings.First().TrackingDate.ToString("dd/MM/yyyy"),
+                totalDays = dates.Count,
+                startDate = dates.First().ToString("dd/MM/yyyy"),
                 endDate = today.ToString("dd/MM/yyyy"),
                 labels = labels,
                 caloriesIn = caloIn,
@@ -905,11 +988,14 @@ namespace SmartLifePlanner.Controllers
         // 10. CHUYỂN ĐỔI ROLE VIP / FREE ĐỂ TEST
         // ==========================================
         [HttpPost("toggle-vip-role")]
-        public async Task<IActionResult> ToggleVipRole([FromQuery] int userId = 1)
+        public async Task<IActionResult> ToggleVipRole()
         {
+            int userId = int.Parse(User.FindFirstValue(ClaimTypes.NameIdentifier)!);
             var user = await _context.Users.Include(u => u.Role).FirstOrDefaultAsync(u => u.UserId == userId);
             if (user == null) return NotFound("Người dùng không tồn tại.");
 
+            if (!_environment.IsDevelopment()) return Forbid();
+            if (user.Role?.RoleName == "Admin") return BadRequest("Không đổi quyền Admin.");
             var vipRole = await _context.Roles.FirstOrDefaultAsync(r => r.RoleName == "VIP");
             var userRole = await _context.Roles.FirstOrDefaultAsync(r => r.RoleName == "User");
 
@@ -946,10 +1032,11 @@ namespace SmartLifePlanner.Controllers
         [HttpPut("update-profile")]
         public async Task<IActionResult> UpdateProfile([FromBody] UpdateProfileDto dto)
         {
-            var user = await _context.Users.FindAsync(dto.UserId);
+            var user = await _context.Users.FindAsync(int.Parse(User.FindFirstValue(ClaimTypes.NameIdentifier)!));
             if (user == null) return NotFound("Người dùng không tồn tại.");
 
-            user.FullName = dto.FullName;
+            if (string.IsNullOrWhiteSpace(dto.FullName) || dto.FullName.Length > 100 || dto.Age < 18 || dto.Age > 120 || !double.IsFinite(dto.Height) || dto.Height < 80 || dto.Height > 250 || !double.IsFinite(dto.Weight) || dto.Weight < 20 || dto.Weight > 350 || dto.Gender is not ("Nam" or "Nữ") || dto.Goal is not ("Giảm cân" or "Tăng cân" or "Duy trì") || dto.ActivityLevel is not ("Ít vận động" or "Vận động nhẹ" or "Vận động vừa" or "Vận động nhiều" or "Rất nhiều")) return BadRequest("Thông tin hồ sơ không hợp lệ. Công thức hiện hỗ trợ người trưởng thành.");
+            user.FullName = dto.FullName.Trim();
             user.Gender = dto.Gender;
             user.Age = dto.Age;
             user.Height = dto.Height;
@@ -970,11 +1057,12 @@ namespace SmartLifePlanner.Controllers
                 _ => 1.55
             };
 
-            user.TargetCalories = (int)Math.Round(bmr * pal);
+            user.TargetCalories = (int)Math.Round(bmr * pal + (user.Goal == "Giảm cân" ? -500 : user.Goal == "Tăng cân" ? 400 : 0));
+            if (user.TargetCalories < 1200) return BadRequest("Mục tiêu năng lượng cần được đánh giá riêng.");
             user.TargetWater = Math.Round(user.Weight * 0.035, 1);
 
             await _context.SaveChangesAsync();
-            return Ok(new { success = true, user });
+            return Ok(new { success = true, user = new { user.UserId, user.FullName, user.Email, user.Gender, user.Age, user.Height, user.Weight, user.ActivityLevel, user.Goal, user.TargetCalories, user.TargetWater, user.RoleId } });
         }
     }
 
@@ -986,7 +1074,7 @@ namespace SmartLifePlanner.Controllers
     public class AddWaterDto { public int AmountMl { get; set; } public string WaterType { get; set; } = "Water"; }
     public class SaveSleepDto { public string BedTime { get; set; } = string.Empty; public string WakeTime { get; set; } = string.Empty; public string QualityRating { get; set; } = "Normal"; }
     public class LogActivityDto { public string ActivityType { get; set; } = "Walking"; public int DurationSeconds { get; set; } }
-    public class CreateTimelineDto { public string TimeSlot { get; set; } = string.Empty; public string Title { get; set; } = string.Empty; public string Category { get; set; } = "Task"; }
+    public class CreateTimelineDto { public string TimeSlot { get; set; } = string.Empty; public string Title { get; set; } = string.Empty; public string Category { get; set; } = "Task"; public DateTime? PlanDate { get; set; } }
     public class GenScheduleDto { public string Archetype { get; set; } = "student"; }
     public class UpdateProfileDto { public int UserId { get; set; } public string FullName { get; set; } = string.Empty; public string Gender { get; set; } = "Nam"; public int Age { get; set; } public double Height { get; set; } public double Weight { get; set; } public string ActivityLevel { get; set; } = "Vận động vừa"; public string Goal { get; set; } = "Duy trì"; }
 }
