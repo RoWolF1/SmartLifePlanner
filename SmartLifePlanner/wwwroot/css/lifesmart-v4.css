@@ -1,4 +1,4 @@
-/* LifeSmart 4: horizontal navigation and compact editorial dashboard */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif:wght@600;700;800&display=swap');
 body.v4-app {
     --ls-bg: #181716;
     --ls-panel: #323232;
@@ -557,3 +557,72 @@ body.v4-app {
         width: 100%
     }
 }
+
+.v4-app .v4-copy h1 {
+    font-family: "Noto Serif", Arial, serif !important;
+    font-size: clamp(28px, 3.3vw, 52px) !important;
+    font-weight: 700 !important;
+    letter-spacing: normal !important;
+    line-height: 1.2 !important;
+    font-kerning: normal !important;
+    font-feature-settings: normal !important;
+    font-variant-ligatures: normal !important;
+}
+
+/* Giao diện Chatbot */
+#chatWindow {
+    background: #ffffff !important;
+    color: #1f2937 !important;
+    font-family: "Plus Jakarta Sans", Arial, sans-serif;
+}
+
+    /* Nền cuộc trò chuyện */
+    #chatWindow .chat-body {
+        background: #f3f5f7 !important;
+        color: #1f2937 !important;
+    }
+
+    /* Tin nhắn AI */
+    #chatWindow .chat-msg-ai {
+        background: #ffffff !important;
+        color: #1f2937 !important;
+        border: 1px solid #dce2e8 !important;
+        line-height: 1.6;
+    }
+
+        #chatWindow .chat-msg-ai * {
+            color: inherit !important;
+        }
+
+    /* Tin nhắn người dùng */
+    #chatWindow .chat-msg-user {
+        background: #059669 !important;
+        color: #ffffff !important;
+        line-height: 1.6;
+    }
+
+        #chatWindow .chat-msg-user * {
+            color: inherit !important;
+        }
+
+    /* Khu vực nhập tin nhắn */
+    #chatWindow .chat-footer {
+        background: #ffffff !important;
+        border-top: 1px solid #dce2e8 !important;
+    }
+
+    #chatWindow .chat-input {
+        background: #ffffff !important;
+        color: #1f2937 !important;
+        border: 1px solid #dce2e8 !important;
+    }
+
+        #chatWindow .chat-input::placeholder {
+            color: #64748b !important;
+            opacity: 1;
+        }
+
+    #chatWindow .chat-header,
+    #chatWindow .chat-send-btn {
+        color: #ffffff !important;
+    }

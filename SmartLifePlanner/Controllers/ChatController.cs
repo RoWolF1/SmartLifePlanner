@@ -125,16 +125,6 @@ namespace SmartLifePlanner.Controllers
                     && m.IsEaten)
                 .ToListAsync();
 
-            int? consumedCalories = eatenMeals.Count > 0
-                ? eatenMeals.Sum(m => m.Meal?.Calories ?? 0)
-                : null;
-
-            int? remainingCalories =
-                consumedCalories.HasValue && user.TargetCalories > 0
-                ? Math.Max(0,
-                    user.TargetCalories - consumedCalories.Value)
-                : null;
-
             // 3. Dữ liệu uống nước
 
             var waterLogs = await _context.WaterLogs
@@ -167,6 +157,19 @@ namespace SmartLifePlanner.Controllers
                     && t.TrackingDate < tomorrow)
                 .OrderByDescending(t => t.TrackingId)
                 .FirstOrDefaultAsync();
+            // Đồng bộ dữ liệu calo đã ghi nhận
+            int? consumedCalories = tracking != null
+                ? Convert.ToInt32(tracking.CaloriesConsumed)
+                : eatenMeals.Count > 0
+                    ? eatenMeals.Sum(m => m.Meal?.Calories ?? 0)
+                    : null;
+
+            // Tính lượng calo còn lại bằng backend
+            int? remainingCalories =
+                consumedCalories.HasValue && user.TargetCalories > 0
+                    ? Math.Max(0,
+                        user.TargetCalories - consumedCalories.Value)
+                    : null;
 
             // 5. Dữ liệu giấc ngủ gần nhất
 
@@ -175,6 +178,9 @@ namespace SmartLifePlanner.Controllers
                 .OrderByDescending(s => s.SleepDate)
                 .ThenByDescending(s => s.SleepId)
                 .FirstOrDefaultAsync();
+            string sleepDurationText = sleep != null
+                ? $"{sleep.DurationMinutes / 60} giờ {sleep.DurationMinutes % 60} phút"
+                : "Chưa có dữ liệu";
 
             // 6. Đóng gói dữ liệu SQL Server
 
@@ -206,8 +212,17 @@ namespace SmartLifePlanner.Controllers
                 Số bước hôm nay: {tracking?.StepsCount.ToString() ?? "Chưa có dữ liệu"}
 
                 GIẤC NGỦ GẦN NHẤT:
-                Ngày: {sleep?.SleepDate.ToString("dd/MM/yyyy") ?? "Chưa có dữ liệu"}
-                Thời lượng phút: {sleep?.DurationMinutes.ToString() ?? "Chưa có dữ liệu"}
+                Ngày ghi nhận: {sleep?.SleepDate.ToString("dd/MM/yyyy") ?? "Chưa có dữ liệu"}
+                Giờ đi ngủ: {sleep?.BedTime.ToString("dd/MM/yyyy HH:mm") ?? "Chưa có dữ liệu"}
+                Giờ thức dậy: {sleep?.WakeTime.ToString("dd/MM/yyyy HH:mm") ?? "Chưa có dữ liệu"}
+                Thời lượng ngủ: {sleepDurationText}
+                Tổng số phút ngủ: {sleep?.DurationMinutes.ToString() ?? "Chưa có dữ liệu"}
+                Số chu kỳ ngủ: {sleep?.SleepCycles.ToString() ?? "Chưa có dữ liệu"}
+                Chất lượng giấc ngủ: {sleep?.QualityRating ?? "Chưa có dữ liệu"}
+                Điểm giấc ngủ: {sleep?.SleepScore.ToString() ?? "Chưa có dữ liệu"}/100
+
+                Sử dụng thời lượng ngủ đã tính sẵn.
+                Không yêu cầu bổ sung dữ liệu nếu bản ghi đã có đầy đủ.
 
                 Chỉ sử dụng số liệu đã cung cấp.
                 Không tự suy đoán dữ liệu còn thiếu.
