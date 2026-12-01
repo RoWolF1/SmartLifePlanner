@@ -1,4 +1,4 @@
-﻿@{
+@{
     Layout = null;
 }
 <!DOCTYPE html>
@@ -2320,6 +2320,9 @@
     </style>
     <link rel="stylesheet" href="~/css/lifesmart-v3.css?v=@DateTime.Now.Ticks">
     <link rel="stylesheet" href="~/css/lifesmart-v4.css?v=@DateTime.Now.Ticks">
+    <link rel="stylesheet" href="~/css/lifesmart-v5.css?v=@DateTime.Now.Ticks">
+<link rel="stylesheet" href="~/css/lifesmart-v6.css?v=@DateTime.Now.Ticks">
+<link rel="stylesheet" href="~/css/lifesmart-v7.css?v=@DateTime.Now.Ticks">
 </head>
 
 <body class="v4-app">
@@ -2430,7 +2433,19 @@
                         <article class="v4-card v4-sleep"><div class="v4-heading"><h2>☾ Giấc ngủ</h2><button class="v4-icon" data-ls-click="ls-6" aria-label="Nhật ký giấc ngủ">↗</button></div><div class="v4-metrics"><div><strong id="lsSleep">—</strong><small>Thời lượng</small></div><div><strong id="dashSleepStatusBadge">—</strong><small>Điểm ghi nhận</small></div></div><div class="v4-sleep-track"><div id="v4SleepBar"></div></div><small>Thời lượng so với mốc 8 giờ tham khảo · không đo giai đoạn ngủ</small><button class="v4-link" data-ls-click="ls-6">Nhật ký giấc ngủ ↗</button></article>
                         <article class="v4-card v4-walk"><div class="v4-heading"><h2>Vận động 7 ngày</h2><button class="v4-icon" data-ls-tab="movement" aria-label="Vận động">↗</button></div><strong id="v4StepTotal">—</strong><small>Tổng bước quy đổi đã ghi nhận</small><div id="v4StepChart" class="v4-bars"></div><small id="v4StepStatus">Chưa có dữ liệu</small></article>
                         <div class="v4-side"><article class="v4-food"><span>MÓN ĂN HÔM NAY</span><h2 id="v4Meal">Khám phá thực đơn</h2><small id="v4MealInfo">Chọn món phù hợp mục tiêu</small><button class="v4-link" data-ls-tab="foods">Kho món ăn ↗</button></article><article class="v4-card v4-water"><div class="v4-heading"><h2>Lượng nước</h2><strong id="lsWater">—</strong></div><small id="lsWaterTarget">Chưa có dữ liệu</small><div class="v4-water-track"><span id="lsWaterBar"></span></div><div id="v4WaterChart" class="v4-bars"></div><button class="v4-link" id="lsQuickWater">+ 250 ml nước lọc</button></article></div>
-                    </div><div class="v4-footer"><span>BMI <b id="dash-bmi">—</b></span><button class="v4-link" data-ls-click="ls-7">Hồ sơ ↗</button><button class="v4-link" data-ls-click="ls-4">Phân tích ↗</button><div hidden id="lsTrend"></div><small hidden id="lsTrendStatus"></small></div>
+                    </div><section class="v6-insights ls7-insights" aria-label="Tổng hợp thông tin AI">
+ <header class="ls7-head"><div><small>LIFE SMART / AI INSIGHTS</small><h2>Trung tâm phân tích cá nhân</h2><p id="v6Status" role="status">Đăng nhập để xem dữ liệu cá nhân.</p></div><button type="button" id="v6Chat">Trao đổi với trợ lý AI ↗</button></header>
+ <div class="ls7-grid">
+ <article><i class="fa-solid fa-fire"></i><small>Năng lượng còn lại</small><strong id="v6Energy">—</strong><span>Theo mục tiêu năng lượng</span></article>
+ <article><i class="fa-solid fa-droplet"></i><small>Lượng nước</small><strong data-ls7-source="lsWater">—</strong><span data-ls7-source="lsWaterTarget">Chưa có dữ liệu</span></article>
+ <article><i class="fa-solid fa-moon"></i><small>Giấc ngủ gần nhất</small><strong id="v6Sleep">—</strong><span>Thời lượng đã ghi nhận</span></article>
+ <article><i class="fa-solid fa-person-walking"></i><small>Vận động hôm nay</small><strong data-ls7-source="dash-steps">—</strong><span>Bước chân đã ghi nhận</span></article>
+ </div>
+ <div class="ls7-bottom"><div><h3>Chỉ số cơ thể</h3><div class="ls7-body"><div><small>BMI</small><b data-ls7-source="dash-bmi">—</b></div><div><small>BMR</small><b data-ls7-source="v4Bmr">—</b></div><div><small>TDEE</small><b data-ls7-source="v4Tdee">—</b></div></div><button type="button" data-ls-click="ls-7">Xem hồ sơ ↗</button></div><div><h3>Khám phá dữ liệu của bạn</h3><p>Xem lại nhật ký, đối chiếu mục tiêu và hỏi trợ lý AI về dữ liệu đã ghi nhận.</p><button type="button" data-ls-click="ls-4">Xem thống kê ↗</button></div></div>
+ <footer>Thông tin đồng bộ từ bảng tổng quan; không phải kết quả chẩn đoán hoặc dự báo của mô hình AI.</footer>
+</section>
+
+<div class="v4-footer"><span>BMI <b id="dash-bmi">—</b></span><button class="v4-link" data-ls-click="ls-7">Hồ sơ ↗</button><button class="v4-link" data-ls-click="ls-4">Phân tích ↗</button><div hidden id="lsTrend"></div><small hidden id="lsTrendStatus"></small></div>
                 </div>
                 <div id="view-etm-movement" style="display:none"><div class="ls-intro"><div><span class="ls-kicker">MOVE / 01</span><h1>Trung tâm vận động</h1><p>Ghi nhận từng bước tiến của bạn.</p></div></div><div class="ls-move-summary"><article class="ls-tile"><span class="ls-kicker">THỜI GIAN HÔM NAY</span><strong id="lsMoveMinutes">—</strong><small>Tổng thời lượng đã ghi nhận</small></article><article class="ls-tile"><span class="ls-kicker">NĂNG LƯỢNG VẬN ĐỘNG</span><strong id="lsMoveBurn">—</strong><small>Ước tính từ hoạt động đã lưu</small></article></div><section class="ls-extra"><article class="ls-tile"><span class="ls-kicker">MOVEMENT / 01</span><h2>Ghi nhận vận động</h2><form id="lsActivityForm"><label>Hoạt động<select id="lsActivityType"><option value="Walking">Đi bộ</option><option value="Running">Chạy bộ</option><option value="Cycling">Đạp xe</option><option value="Gym">Tập gym</option></select></label><label>Thời lượng (phút)<input id="lsActivityMinutes" type="number" min="1" max="1440" required value="30"></label><button class="btn ls-light" type="submit">Lưu hoạt động</button></form><p id="lsActivityStatus" role="status"></p><div id="lsActivityHistory"></div></article><article class="ls-tile"><span class="ls-kicker">WORKOUT TIMER</span><h2>Đồng hồ tập luyện</h2><strong id="lsTimer">00:00</strong><div class="ls-filter"><button class="btn ls-light" id="lsTimerStart">Bắt đầu</button><button class="btn ls-light" id="lsTimerReset">Đặt lại</button><button class="btn ls-light" id="lsTimerUse">Dùng thời lượng</button></div><small>Đồng hồ không tự lưu hoạt động.</small></article></section></div><div id="view-etm-foods" style="display:none"><div class="ls-intro"><div><span class="ls-kicker">EAT / 02</span><h1>Thư viện món ăn</h1><p>Tìm món phù hợp với ngân sách và năng lượng.</p></div></div><section class="ls-extra"><article class="ls-tile ls-catalog"><span class="ls-kicker">NUTRITION / 03</span><h2>Khám phá kho món ăn</h2><div class="ls-filter"><input id="lsFoodSearch" type="search" placeholder="Tìm món ăn..." aria-label="Tìm món ăn"><select id="lsFoodType" aria-label="Loại bữa"><option value="">Tất cả</option><option value="Breakfast">Bữa sáng</option><option value="Lunch">Bữa trưa</option><option value="Dinner">Bữa tối</option></select></div><div class="ls-filter"><label>Calo tối đa<input id="lsMaxCal" type="number" min="0" placeholder="Không giới hạn"></label><label>Giá tối đa (đ)<input id="lsMaxPrice" type="number" min="0" placeholder="Không giới hạn"></label><label>Sắp xếp<select id="lsSort"><option value="">Mặc định</option><option value="calories">Calo tăng dần</option><option value="price">Giá tăng dần</option></select></label></div><p id="lsFoodStatus" role="status"></p><div id="lsFoodList"></div></article></section></div>
                 <!-- ================= TAB 1: KẾ HOẠCH & THEO DÕI (PLAN & TRACK) ================= -->
@@ -2812,25 +2827,25 @@
     <div class="modal-overlay" id="modalDetailedNutrition">
         <div class="modal-box">
             <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:18px; border-bottom:1.5px solid var(--border); padding-bottom:12px;">
-                <h3 style="font-size:1.3rem; font-weight:800;">Detailed Nutrition Information</h3>
+                <h3 style="font-size:1.3rem; font-weight:800;">Th&#244;ng tin dinh d&#432;&#7905;ng chi ti&#7871;t</h3>
                 <button style="background:none; border:none; font-size:1.5rem; cursor:pointer;" data-ls-click="ls-33">✕</button>
             </div>
             <div style="font-size:0.92rem; line-height:2;">
                 <div style="display:flex; justify-content:space-between; font-weight:800; font-size:1.05rem; border-bottom:1px solid #f1f5f9; padding:4px 0;">
                     <span>Calories</span>
-                    <span><strong id="dnCaloriesVal">0</strong> / 2.150 kcal</span>
+                    <span><strong id="dnCaloriesVal">0</strong> / <span id="v6TargetCalories">&#8212;</span></span>
                 </div>
                 <div style="display:flex; justify-content:space-between; border-bottom:1px solid #f1f5f9; padding:4px 0;">
                     <span>Carbohydrates</span>
-                    <span><strong id="dnCarbsVal">0g</strong> / 268g</span>
+                    <span><strong id="dnCarbsVal">0g</strong> / <span id="v6TargetCarbs">&#8212;</span></span>
                 </div>
                 <div style="display:flex; justify-content:space-between; border-bottom:1px solid #f1f5f9; padding:4px 0;">
                     <span>Total Fat (Chất béo)</span>
-                    <span><strong id="dnFatVal">0g</strong> / 60g</span>
+                    <span><strong id="dnFatVal">0g</strong> / <span id="v6TargetFat">&#8212;</span></span>
                 </div>
                 <div style="display:flex; justify-content:space-between; border-bottom:1px solid #f1f5f9; padding:4px 0;">
                     <span>Protein (Đạm)</span>
-                    <span><strong id="dnProteinVal">0g</strong> / 134g</span>
+                    <span><strong id="dnProteinVal">0g</strong> / <span id="v6TargetProtein">&#8212;</span></span>
                 </div>
             </div>
             <button class="btn btn-primary" style="width:100%; margin-top:20px; justify-content:center;" data-ls-click="ls-34">Đóng cửa sổ</button>
@@ -2914,5 +2929,7 @@
     <script src="~/js/lifesmart-31.js?v=@DateTime.Now.Ticks"></script>
     <script src="~/js/lifesmart-v4.js?v=@DateTime.Now.Ticks"></script>
     <script src="~/js/lifesmart-timeline.js?v=@DateTime.Now.Ticks"></script>
+<script src="~/js/lifesmart-v6.js?v=@DateTime.Now.Ticks"></script>
+<script src="~/js/lifesmart-v7.js?v=@DateTime.Now.Ticks"></script>
 </body>
 </html>

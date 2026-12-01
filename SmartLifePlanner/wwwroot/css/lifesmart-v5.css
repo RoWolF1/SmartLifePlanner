@@ -1,0 +1,72 @@
+/* Vexora V5: only feature views; landing and navigation intentionally excluded. */
+body.v4-app :is(#view-etm-planner,#view-etm-statistics,#view-etm-water,#view-etm-sleep,#view-etm-movement,#view-etm-foods,#view-etm-timeline,#view-etm-profile){--ls-panel:#242424;--ls-bg:#191919;--ls-line:#383838;--dark:#f5f4ef;--gray:#b4b4ac;--ls-muted:#b4b4ac;--ls-accent:#e5f69b;--primary:var(--ls-accent);--border:var(--ls-line);color:var(--dark);font-size:14px;padding-bottom:24px}
+body.v4-app #view-etm-water{--ls-panel:#142630;--ls-bg:#0d1b23;--ls-line:#29434f;--ls-accent:#80dce9;--dark:#eafaff;--gray:#b0cbd4;--ls-muted:#b0cbd4}
+body.v4-app #view-etm-sleep{--ls-panel:#252230;--ls-bg:#1b1823;--ls-line:#40394e;--ls-accent:#d5b5fa;--dark:#f5efff;--gray:#c1b4d1;--ls-muted:#c1b4d1}
+body.v4-app #view-etm-movement{--ls-panel:#17372b;--ls-bg:#10271e;--ls-line:#315344;--ls-accent:#92edb5;--dark:#e9fff0;--gray:#b1d4bf;--ls-muted:#b1d4bf}
+body.v4-app #view-etm-profile{--ls-panel:#192b28;--ls-bg:#10201e;--ls-line:#304943;--ls-accent:#80d8bc}
+body.v4-app #view-etm-foods{--ls-panel:#eeece2;--ls-bg:#e1e3d7;--ls-line:#d0d3c5;--ls-accent:#174e39;--dark:#193d2d;--gray:#4d6254;--ls-muted:#4d6254}
+body.v4-app.ls-day-theme :is(#view-etm-planner,#view-etm-statistics,#view-etm-water,#view-etm-sleep,#view-etm-movement,#view-etm-timeline,#view-etm-profile){--ls-panel:#fff;--ls-bg:#eef1eb;--ls-line:#d8ded5;--dark:#233128;--gray:#526258;--ls-muted:#526258;--ls-accent:#c9df92}
+body.v4-app .view-container :is(#view-etm-planner,#view-etm-statistics,#view-etm-water,#view-etm-sleep,#view-etm-movement,#view-etm-foods,#view-etm-timeline,#view-etm-profile) :is(.ls-tile,.date-navigator-bar,.meal-group-card,.macro-column,[style*="background:#fff"],[style*="background: #fff"]){background:var(--ls-panel)!important;border-color:var(--ls-line)!important;color:var(--dark);border-radius:22px!important;box-shadow:none!important}
+body.v4-app .view-container :is(#view-etm-planner,#view-etm-statistics,#view-etm-water,#view-etm-sleep,#view-etm-movement,#view-etm-foods,#view-etm-timeline,#view-etm-profile) :is(.meal-item-row,.meal-item-img,.date-nav-btn,[style*="background:#f8fafc"],[style*="background:#f1f5f9"],input:not([type=checkbox]):not([type=radio]),select,textarea){background:var(--ls-bg)!important;color:var(--dark)!important;border-color:var(--ls-line)!important}
+body.v4-app .view-container :is(#view-etm-planner,#view-etm-statistics,#view-etm-water,#view-etm-sleep,#view-etm-movement,#view-etm-foods,#view-etm-timeline,#view-etm-profile) :is(h1,h2,h3,h4,label){color:var(--dark)!important}
+body.v4-app .view-container :is(#view-etm-planner,#view-etm-statistics,#view-etm-water,#view-etm-sleep,#view-etm-movement,#view-etm-foods,#view-etm-timeline,#view-etm-profile) :is(.btn-primary,.btn-orange,.ls-light){background:var(--ls-accent)!important;color:#19251c!important;border:0!important;border-radius:999px!important;min-height:42px;box-shadow:none!important}
+body.v4-app #view-etm-foods .ls-light{color:#fff!important}
+body.v4-app #view-etm-foods :is(input,select){color-scheme:light}
+body.v4-app .view-container :is(#view-etm-planner,#view-etm-statistics,#view-etm-water,#view-etm-sleep,#view-etm-movement,#view-etm-foods,#view-etm-timeline,#view-etm-profile) .ls-intro{margin:0 0 22px;padding:16px 0}
+body.v4-app .view-container :is(#view-etm-planner,#view-etm-statistics,#view-etm-water,#view-etm-sleep,#view-etm-movement,#view-etm-foods,#view-etm-timeline,#view-etm-profile) .ls-intro h1{font-size:clamp(26px,3vw,42px)!important;letter-spacing:-1.4px;line-height:1.15}
+body.v4-app #view-etm-foods .ls-intro h1{color:var(--dark)!important;background:var(--ls-panel);padding:12px 20px;border-radius:16px;display:inline-block}
+/* Nutrition: shared live values, four KPI tiles, separate plan and tracking layout. */
+#view-etm-planner .etm-split-layout{grid-template-columns:minmax(0,1fr)!important;gap:18px}
+#view-etm-planner .macro-column{grid-row:1;display:grid;grid-template-columns:minmax(140px,.7fr) minmax(0,2fr);gap:12px 24px;align-items:center}
+#view-etm-planner .macro-column>div:first-child{grid-column:1/-1;text-align:left!important;margin:0!important}
+#view-etm-planner .macro-pie-container{width:160px;height:160px!important;margin:0 auto!important;grid-row:2/4}
+#view-etm-planner .macro-column>.ls-note{grid-column:2;margin:0}
+#view-etm-planner .macro-column>div[style*="border-top"]{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));border:0!important;padding:0!important;gap:10px!important}
+#view-etm-planner .macro-column>div[style*="border-top"]>div{display:flex!important;flex-direction:column;gap:8px;padding:16px;border-radius:15px;background:var(--ls-bg);font-size:14px!important}
+#view-etm-planner .macro-column>div[style*="border-top"]>div:first-child{background:#e5f69b;color:#20271a}
+#view-etm-planner .macro-column>div[style*="border-top"]>div:first-child #trackedCaloVal{color:#20271a!important}
+#view-etm-planner .macro-column>div[style*="border-top"]>div>span:last-child{font-size:clamp(15px,1.6vw,23px);font-weight:700}
+#view-etm-planner .macro-column>button{grid-column:1/-1;margin:0!important}
+body:has(#tab-nav-plan.active) #mealsContainerList{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;gap:16px}
+body:has(#tab-nav-plan.active) #mealsContainerList .meal-item-row{flex-direction:column;align-items:stretch;gap:12px}
+body:has(#tab-nav-plan.active) #mealsContainerList .meal-item-row>div:first-child{flex-wrap:wrap}
+body:has(#tab-nav-plan.active) #mealsContainerList .meal-item-img{width:100%;height:100px;font-size:42px}
+body:has(#tab-nav-track.active) #mealsContainerList{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+#view-etm-planner .meal-item-row{min-height:68px!important;padding:12px;overflow-wrap:anywhere}
+#view-etm-planner .meal-group-header{flex-wrap:wrap;gap:8px}
+/* Hydration orb: existing JS controls fill height. */
+body.v4-app #view-etm-water .ls-bottle{width:min(240px,100%);height:auto;aspect-ratio:1;border-radius:50%;border:1px solid #5aabbc;background:radial-gradient(circle at 50% 20%,#244a5a,#0d202a 75%);box-shadow:0 0 36px #60c9e52b,inset 0 0 25px #5ac6e51c;margin:10px auto 24px;isolation:isolate}
+#view-etm-water .ls-bottle:before{display:none}
+body.v4-app #view-etm-water #lsBottleFill{background:linear-gradient(180deg,#84e2ec,#237e98);border-radius:42% 48% 0 0;transition:height .65s ease;overflow:hidden}
+#view-etm-water #lsBottleFill:after{content:"";position:absolute;top:0;left:-10%;width:120%;height:20px;border-radius:50%;background:#b4f3f6;opacity:.55;animation:v5wave 5s ease-in-out infinite alternate}
+@keyframes v5wave{to{transform:translateX(8%) rotate(5deg)}}
+#view-etm-water .ls-bottle i{top:45%;left:50%;transform:translate(-50%,-50%);font-size:36px;z-index:1}
+#view-etm-water .water-value{font-size:42px;color:var(--ls-accent)}
+#view-etm-water .water-glass{display:none}
+#view-etm-water #dash-water-progress{background:#63cde0!important}
+/* Recovery, movement, body and timeline */
+#view-etm-sleep #sleepScoreBadge{font-size:18px!important;padding:10px 16px!important;border-radius:999px!important}
+#view-etm-sleep #sleepDetailResult{padding:18px 0;line-height:1.65}
+#view-etm-movement .ls-move-summary{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:18px}
+body.v4-app #view-etm-movement .ls-move-summary .ls-tile:first-child{background:#92edb5!important;color:#123523!important}
+body.v4-app #view-etm-movement .ls-move-summary .ls-tile:first-child :is(strong,small,.ls-kicker){color:#123523!important}
+#view-etm-movement .ls-move-summary strong,#view-etm-movement #lsTimer{font-size:clamp(30px,4vw,56px)!important;font-variant-numeric:tabular-nums}
+#view-etm-profile :is(#profBmiVal,#profBmrVal,#profTdeeVal,#profTargetWater){font-size:clamp(22px,2.6vw,36px)!important;color:var(--ls-accent)!important}
+body.ls-day-theme #view-etm-profile :is(#profBmiVal,#profBmrVal,#profTdeeVal,#profTargetWater){color:#21684d!important}
+body.v4-app #view-etm-profile [style*="background:#ecfdf5"]{background:var(--ls-bg)!important;color:var(--dark)!important;border-color:var(--ls-line)!important}
+#view-etm-timeline .tl-content{border-radius:18px!important;background:var(--ls-bg)!important;border-left:5px solid #b7e66b!important;padding:14px!important}
+#view-etm-timeline .ls-tl-item:nth-child(3n+2) .tl-content{border-left-color:#75b8ee!important}
+#view-etm-timeline .ls-tl-item:nth-child(3n) .tl-content{border-left-color:#b4a0f5!important}
+#view-etm-timeline .tl-time{font-variant-numeric:tabular-nums;font-weight:700}
+#view-etm-timeline #tlBar{height:14px}
+/* Catalog: honest illustrated placeholders until real meal images are available. */
+#view-etm-foods #lsFoodList{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:18px}
+body.v4-app #view-etm-foods .ls-food{background:#e1e3d7!important;border:1px solid #d0d3c5!important;border-radius:22px;padding:18px;color:#193d2d}
+body.v4-app #view-etm-foods .ls-food-art{height:auto;aspect-ratio:1;max-height:190px;width:100%;border-radius:50%;background:radial-gradient(circle,#f9f8f0 0 58%,#c9cdbf 59% 62%,transparent 63%);font-size:66px}
+#view-etm-foods .ls-food button{margin-top:auto}
+#view-etm-statistics canvas{max-width:100%}
+#view-etm-statistics table{font-variant-numeric:tabular-nums}
+#view-etm-statistics table tbody tr:nth-child(even){background:var(--ls-bg)}
+@media(max-width:1000px){body:has(#tab-nav-plan.active) #mealsContainerList{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){#view-etm-planner .macro-column{grid-template-columns:1fr}#view-etm-planner .macro-column>.ls-note{grid-column:1}#view-etm-planner .macro-pie-container{grid-row:auto}body:has(#tab-nav-plan.active) #mealsContainerList,body:has(#tab-nav-track.active) #mealsContainerList,#view-etm-water>div[style*="grid-template-columns"],#view-etm-sleep>div[style*="grid-template-columns"],#view-etm-profile>div[style*="grid-template-columns"],#view-etm-statistics>div[style*="grid-template-columns"]{grid-template-columns:1fr!important}#view-etm-water [style*="repeat(4, 1fr)"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}#view-etm-water [style*="align-items:center; background:#f8fafc"]{flex-wrap:wrap}#view-etm-statistics>div:last-child{overflow-x:auto}#view-etm-statistics table{min-width:550px}}
+@media(prefers-reduced-motion:reduce){#view-etm-water #lsBottleFill,#view-etm-water #lsBottleFill:after{animation:none;transition:none}}

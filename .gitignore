@@ -396,3 +396,12 @@ AIService/models/
 
 # Temporary files
 *.zip
+# Local source exports
+/frontend_source.txt
+/AIService/generative_source.txt
+/AIService/recommendation_source.txt
+
+# Local backups
+*.cshtml.v*-backup-*
+**/*_backup/
+**/*_backup_*/
