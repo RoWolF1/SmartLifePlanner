@@ -1,0 +1,59 @@
+{
+  "version": "domain-v2.0-baseline",
+  "training_counts": {
+    "in_domain": 4100,
+    "ood": 308
+  },
+  "source_hashes": {
+    "data\\processed\\intent_v22\\train.csv": "4eefca8fb1a9a799f31cfa70738f45452bd2a64bae9d8dd12f8aab1beeed4a1c",
+    "data\\benchmark\\intent_independent\\development\\development.csv": "8ad38fc4e076a2784248839ea1839074790a8cb62f91b9b22d959dda32cc73bf",
+    "data\\benchmark\\intent_independent\\final\\frozen\\final.csv": "22564ac6bd7d13794e43e16dab2031eb41f7406afb3519bf49ea8dd1cf1a4b89"
+  },
+  "model_sha256": "879281cb157f3cb536e0052d6d287db1ae185f55488c3bd8e3e057d94975f53b",
+  "evaluation_scope": "old final v1.3 reused as v2.0 development; NOT independent",
+  "scored_samples": 500,
+  "ambiguous_unscored": 50,
+  "confusion_matrix_labels": [
+    "in_domain",
+    "ood"
+  ],
+  "confusion_matrix": [
+    [
+      437,
+      13
+    ],
+    [
+      9,
+      41
+    ]
+  ],
+  "classification_report": {
+    "in_domain": {
+      "precision": 0.9798206278026906,
+      "recall": 0.9711111111111111,
+      "f1-score": 0.9754464285714286,
+      "support": 450.0
+    },
+    "ood": {
+      "precision": 0.7592592592592593,
+      "recall": 0.82,
+      "f1-score": 0.7884615384615384,
+      "support": 50.0
+    },
+    "accuracy": 0.956,
+    "macro avg": {
+      "precision": 0.869539943530975,
+      "recall": 0.8955555555555555,
+      "f1-score": 0.8819539835164836,
+      "support": 500.0
+    },
+    "weighted avg": {
+      "precision": 0.9577644909483475,
+      "recall": 0.956,
+      "f1-score": 0.9567479395604396,
+      "support": 500.0
+    }
+  },
+  "synthetic_negatives": true,
+  "integration_ready": false
+}

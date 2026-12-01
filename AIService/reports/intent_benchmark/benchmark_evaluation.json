@@ -1,0 +1,53 @@
+{
+    "benchmark_samples": 200,
+    "total_intents": 20,
+    "human_reviewed_samples": 0,
+    "human_review_complete": false,
+    "evaluation_status": "preliminary",
+    "benchmark_sha256": "9e48dbbe7eb7aff54f957141352ac03fbe5a0661d95797f2f9d408fe9bb97068",
+    "model_sha256": {
+        "v2.0": "da287ae3cf0258222d570db7522174320e4cc0d6d41356bf375ce28c4b4ba00c",
+        "v2.1": "8d55c423ed2e38781857a8a0b97ab06c53785005c487cc5fa693ed96a62c836e"
+    },
+    "results": {
+        "v2.0": {
+            "accuracy": 0.725,
+            "precision_macro": 0.7384299034299036,
+            "recall_macro": 0.725,
+            "f1_macro": 0.7222723152918333,
+            "correct": 145,
+            "incorrect": 55,
+            "inference_seconds": 0.02203429999644868,
+            "average_latency_ms": 0.1101714999822434,
+            "zero_recall_intents": []
+        },
+        "v2.1": {
+            "accuracy": 0.83,
+            "precision_macro": 0.8506539294039295,
+            "recall_macro": 0.8299999999999998,
+            "f1_macro": 0.8306735300041936,
+            "correct": 166,
+            "incorrect": 34,
+            "inference_seconds": 0.014021499999216758,
+            "average_latency_ms": 0.07010749999608379,
+            "zero_recall_intents": []
+        }
+    },
+    "paired_comparison": {
+        "both_correct": 136,
+        "both_wrong": 25,
+        "improved_by_v21": 30,
+        "regressed_by_v21": 9,
+        "accuracy_change_pp": 10.499999999999998,
+        "f1_change_pp": 10.840121471236031
+    },
+    "acceptance_checks": {
+        "accuracy_at_least_85": false,
+        "f1_at_least_80": true,
+        "no_zero_recall": true,
+        "better_accuracy_than_v20": true,
+        "better_f1_than_v20": true
+    },
+    "benchmark_pass": false,
+    "integration_ready": false
+}

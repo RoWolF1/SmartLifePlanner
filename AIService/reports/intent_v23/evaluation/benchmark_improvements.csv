@@ -1,0 +1,11 @@
+﻿benchmark_id,text,intent,source,review_status,v2.0,v2.1,v2.2,v2.3
+progress_analysis_03,tìm những kiểu sinh hoạt lặp lại trong lịch sử của mình,progress_analysis,ai_authored_benchmark,pending,daily_planning,daily_planning,daily_planning,progress_analysis
+water_consumed_04,hom nay uong duoc may ml nuoc,water_consumed,ai_authored_benchmark,pending,water_remaining,water_remaining,water_remaining,water_consumed
+progress_analysis_10,tổng hợp biến động ăn ngủ và vận động từ lịch sử,progress_analysis,ai_authored_benchmark,pending,daily_planning,daily_planning,daily_planning,progress_analysis
+calorie_target_10,xem hạn mức kcal ban đầu trước khi ăn,calorie_target,ai_authored_benchmark,pending,calorie_remaining,calorie_consumed,calorie_consumed,calorie_target
+weight_prediction_01,giữ chế độ hiện tại thì 7 ngày nữa cân sẽ chỉ mấy ký?,weight_prediction,ai_authored_benchmark,pending,weight_query,water_remaining,water_remaining,weight_prediction
+water_remaining_07,lấy chỉ tiêu nước trừ lượng đã ghi giúp mình,water_remaining,ai_authored_benchmark,pending,water_remaining,water_consumed,water_consumed,water_remaining
+weight_prediction_07,bảy ngày nữa có khả năng tăng thêm mấy ký?,weight_prediction,ai_authored_benchmark,pending,weight_prediction,water_remaining,water_remaining,weight_prediction
+bmr_query_08,nhu cầu năng lượng để duy trì hô hấp và tuần hoàn lúc nghỉ?,bmr_query,ai_authored_benchmark,pending,bmr_query,tdee_query,tdee_query,bmr_query
+water_consumed_08,mình đã hoàn thành bao nhiêu lít nước trong ngày?,water_consumed,ai_authored_benchmark,pending,water_remaining,water_remaining,water_remaining,water_consumed
+bmi_query_01,chỉ số kg/m2 của mình hiện tại là mấy?,bmi_query,ai_authored_benchmark,pending,bmi_query,weight_query,weight_query,bmi_query

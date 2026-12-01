@@ -1,0 +1,13 @@
+﻿text,intent,family_id,source,prediction_v2.1,correct_v2.1,prediction_v2.2,correct_v2.2
+"bạn ơi, tổng thời gian tập luyện hôm nay",activity_tracking,activity_tracking_08,synthetic_template_v21,activity_tracking,True,daily_planning,False
+mình muốn biết: tổng thời gian tập luyện hôm nay,activity_tracking,activity_tracking_08,synthetic_template_v21,activity_tracking,True,daily_planning,False
+"trợ lý ơi, tổng thời gian tập luyện hôm nay",activity_tracking,activity_tracking_08,synthetic_template_v21,activity_tracking,True,daily_planning,False
+cho mình hỏi: tổng thời gian tập luyện hôm nay,activity_tracking,activity_tracking_08,synthetic_template_v21,activity_tracking,True,daily_planning,False
+hỗ trợ mình: tổng thời gian tập luyện hôm nay,activity_tracking,activity_tracking_08,synthetic_template_v21,activity_tracking,True,daily_planning,False
+tổng thời gian tập luyện hôm nay được không,activity_tracking,activity_tracking_08,synthetic_template_v21,activity_tracking,True,daily_planning,False
+mình cần biết: tổng thời gian tập luyện hôm nay,activity_tracking,activity_tracking_08,synthetic_template_v21,activity_tracking,True,daily_planning,False
+"giúp mình nhé, tổng thời gian tập luyện hôm nay",activity_tracking,activity_tracking_08,synthetic_template_v21,activity_tracking,True,daily_planning,False
+"ai ơi, tổng thời gian tập luyện hôm nay",activity_tracking,activity_tracking_08,synthetic_template_v21,activity_tracking,True,daily_planning,False
+vui lòng cho biết: tổng thời gian tập luyện hôm nay,activity_tracking,activity_tracking_08,synthetic_template_v21,activity_tracking,True,daily_planning,False
+giấc ngủ gần đây kéo dài mấy giờ,sleep_duration,sleep_duration_11,synthetic_template_v21,sleep_duration,True,sleep_waketime,False
+nhờ bạn hỗ trợ: tổng thời gian tập luyện hôm nay,activity_tracking,activity_tracking_08,synthetic_template_v21,activity_tracking,True,daily_planning,False

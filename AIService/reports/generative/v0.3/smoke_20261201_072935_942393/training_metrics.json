@@ -1,0 +1,82 @@
+{
+    "model_version": "slp-generative-v0.3",
+    "base_model": "Qwen/Qwen2.5-3B-Instruct",
+    "dataset_version": "slp-dataset-v0.3",
+    "dataset_source": "synthetic",
+    "evaluation_scope": "pipeline_smoke_test",
+    "method": "QLoRA-SFT",
+    "smoke_test": true,
+    "gpu": "NVIDIA GeForce RTX 5070",
+    "quantization": "NF4",
+    "compute_dtype": "BF16",
+    "train_samples": 16,
+    "validation_samples": 4,
+    "trainable_parameters": 29933568,
+    "total_parameters": 3115872256,
+    "trainable_percentage": 0.96068,
+    "lora_rank": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "learning_rate": 5e-05,
+    "optimizer": "paged_adamw_8bit",
+    "epochs_completed": 2.0,
+    "global_steps": 2,
+    "train_loss": 2.4845787286758423,
+    "validation_loss": 2.866956949234009,
+    "validation_perplexity": 17.583429436112116,
+    "training_seconds": 11.036,
+    "peak_allocated_vram_gb": 4.605,
+    "peak_reserved_vram_gb": 5.031,
+    "best_checkpoint": null,
+    "adapter_path": "E:\\Projects\\SmartLifePlanner\\AIService\\outputs\\generative\\v0.3\\smoke_adapters\\smoke_20261201_072935_942393",
+    "tensorboard_path": "E:\\Projects\\SmartLifePlanner\\AIService\\outputs\\generative\\v0.3\\tensorboard\\smoke_20261201_072935_942393",
+    "train_metrics": {
+        "train_runtime": 10.8638,
+        "train_samples_per_second": 2.946,
+        "train_steps_per_second": 0.184,
+        "total_flos": 117393829920768.0,
+        "train_loss": 2.4845787286758423,
+        "epoch": 2.0
+    },
+    "validation_metrics": {
+        "eval_loss": 2.866956949234009,
+        "eval_runtime": 0.3189,
+        "eval_samples_per_second": 12.544,
+        "eval_steps_per_second": 6.272,
+        "epoch": 2.0
+    },
+    "training_history": [
+        {
+            "loss": 2.4849,
+            "grad_norm": 4.679792881011963,
+            "learning_rate": 0.0,
+            "epoch": 1.0,
+            "step": 1
+        },
+        {
+            "loss": 2.4842,
+            "grad_norm": 4.684691905975342,
+            "learning_rate": 5e-05,
+            "epoch": 2.0,
+            "step": 2
+        },
+        {
+            "train_runtime": 10.8638,
+            "train_samples_per_second": 2.946,
+            "train_steps_per_second": 0.184,
+            "total_flos": 117393829920768.0,
+            "train_loss": 2.4845787286758423,
+            "epoch": 2.0,
+            "step": 2
+        },
+        {
+            "eval_loss": 2.866956949234009,
+            "eval_runtime": 0.3189,
+            "eval_samples_per_second": 12.544,
+            "eval_steps_per_second": 6.272,
+            "epoch": 2.0,
+            "step": 2
+        }
+    ],
+    "training_status": "completed"
+}

@@ -1,0 +1,12 @@
+{
+  "candidate_sha256": "22564ac6bd7d13794e43e16dab2031eb41f7406afb3519bf49ea8dd1cf1a4b89",
+  "targeted_source_sha256": "881254f5170d287e8c8e3fccc885cb6eb6ccf0f29e437c097cf48932675458a3",
+  "targeted_cases": 18,
+  "comparisons": 9900,
+  "exact_pairs": 0,
+  "flagged_pairs": 0,
+  "flagged_samples": 0,
+  "exact_passed": true,
+  "semantic_review_completed": false,
+  "scope": "test_router_v13.py only; separate TF-IDF corpus"
+}

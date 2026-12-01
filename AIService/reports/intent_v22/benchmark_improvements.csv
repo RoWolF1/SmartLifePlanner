@@ -1,0 +1,7 @@
+﻿benchmark_id,text,intent,source,review_status,prediction_v2.0,correct_v2.0,prediction_v2.1,correct_v2.1,prediction_v2.2,correct_v2.2
+sleep_score_04,diem ngu dem qua la may,sleep_score,ai_authored_benchmark,pending,sleep_bedtime,False,sleep_duration,False,sleep_score,True
+meal_recommendation_04,goi y mon an sang mai,meal_recommendation,ai_authored_benchmark,pending,general_question,False,daily_planning,False,meal_recommendation,True
+tdee_query_10,Xem giá trị TDEE mới nhất trong hồ sơ,tdee_query,ai_authored_benchmark,pending,tdee_query,True,weight_query,False,tdee_query,True
+sleep_bedtime_04,toi qua di ngu luc may gio,sleep_bedtime,ai_authored_benchmark,pending,sleep_bedtime,True,sleep_duration,False,sleep_bedtime,True
+calorie_remaining_05,con bao nhieu calo de an nua,calorie_remaining,ai_authored_benchmark,pending,calorie_consumed,False,calorie_consumed,False,calorie_remaining,True
+weight_prediction_04,du bao can nang 7 ngay toi,weight_prediction,ai_authored_benchmark,pending,sleep_duration,False,sleep_duration,False,weight_prediction,True

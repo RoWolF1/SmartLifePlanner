@@ -1,0 +1,88 @@
+{
+  "passed": 16,
+  "total": 16,
+  "synthetic_tests": true,
+  "api_integrated": false,
+  "tests": [
+    {
+      "test": "budget and catalog filter",
+      "passed": true,
+      "detail": "Returned normally"
+    },
+    {
+      "test": "zero remaining",
+      "passed": true,
+      "detail": "Returned normally"
+    },
+    {
+      "test": "over target",
+      "passed": true,
+      "detail": "Returned normally"
+    },
+    {
+      "test": "empty catalog",
+      "passed": true,
+      "detail": "Returned normally"
+    },
+    {
+      "test": "top k",
+      "passed": true,
+      "detail": "Returned normally"
+    },
+    {
+      "test": "negative consumption",
+      "passed": true,
+      "detail": "Invalid or missing: consumed_calories"
+    },
+    {
+      "test": "nonfinite consumption",
+      "passed": true,
+      "detail": "Invalid or missing: consumed_calories"
+    },
+    {
+      "test": "invalid meal type",
+      "passed": true,
+      "detail": "Invalid meal type"
+    },
+    {
+      "test": "duplicate ID",
+      "passed": true,
+      "detail": "Invalid or duplicate meal ID"
+    },
+    {
+      "test": "invalid age",
+      "passed": true,
+      "detail": "Invalid or missing: age"
+    },
+    {
+      "test": "invalid meal calories",
+      "passed": true,
+      "detail": "Invalid meal data"
+    },
+    {
+      "test": "wrong remaining",
+      "passed": true,
+      "detail": "Calorie mismatch"
+    },
+    {
+      "test": "wrong budget",
+      "passed": true,
+      "detail": "Calorie mismatch"
+    },
+    {
+      "test": "invented meal",
+      "passed": true,
+      "detail": "Unknown or duplicate meal"
+    },
+    {
+      "test": "changed calories",
+      "passed": true,
+      "detail": "Catalog data mismatch"
+    },
+    {
+      "test": "invalid score",
+      "passed": true,
+      "detail": "Invalid score"
+    }
+  ]
+}

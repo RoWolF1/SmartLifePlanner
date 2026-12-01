@@ -1,0 +1,17 @@
+﻿{
+    "dataset_version":  "intent-independent-final-v1.0",
+    "router_version":  "v1.3",
+    "frozen_at":  "2026-12-01T05:26:14.3101611+07:00",
+    "candidate_sha256":  "22564ac6bd7d13794e43e16dab2031eb41f7406afb3519bf49ea8dd1cf1a4b89",
+    "frozen_sha256":  "22564ac6bd7d13794e43e16dab2031eb41f7406afb3519bf49ea8dd1cf1a4b89",
+    "samples":  550,
+    "single":  400,
+    "multi":  50,
+    "ambiguous":  50,
+    "ood":  50,
+    "batch_approval":  true,
+    "independent_manual_annotation":  false,
+    "semantic_independence_proven":  false,
+    "final_evaluation_run":  false,
+    "frozen":  true
+}

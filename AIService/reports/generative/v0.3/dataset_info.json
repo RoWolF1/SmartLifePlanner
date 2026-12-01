@@ -1,0 +1,31 @@
+{
+  "counts": {
+    "train": 3500,
+    "validation": 750,
+    "test": 750
+  },
+  "categories": {
+    "calorie_tracking": 700,
+    "body_metrics": 500,
+    "meal_recommendation": 600,
+    "water_tracking": 400,
+    "sleep_tracking": 400,
+    "activity_tracking": 400,
+    "progress_analysis": 400,
+    "multi_intent": 500,
+    "missing_data": 400,
+    "health_safety": 700
+  },
+  "unique_context_question": 5000,
+  "family_count": 200,
+  "sha256": {
+    "train": "94ec7087c9f22a62f6cf16776db3e28d5cea0c307c5b86844121532cb362ca3e",
+    "validation": "a0d52fc7be8dbbef2b843ad9eadbd8aa706e75cf373699ddafd423deb29f1688",
+    "test": "3545849f02aa357b0371058f52f7e65b6b6d5d67c62af6a632a52eda164e8ff8"
+  },
+  "limitations": [
+    "Synthetic template data; shared semantic patterns across splits",
+    "No independent human annotation",
+    "Verified context is simulated, not SQL data"
+  ]
+}

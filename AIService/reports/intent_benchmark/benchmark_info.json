@@ -1,0 +1,39 @@
+{
+    "benchmark_version": "1.0",
+    "total_samples": 200,
+    "total_intents": 20,
+    "samples_per_intent": 10,
+    "unique_samples": 200,
+    "duplicate_samples": 0,
+    "random_seed": 42,
+    "source": "ai_authored_benchmark",
+    "human_review": "pending",
+    "exact_text_overlap": {
+        "intent_v2": 0,
+        "intent_v21": 0
+    },
+    "used_for_training": false,
+    "class_distribution": {
+        "bmr_query": 10,
+        "daily_planning": 10,
+        "water_consumed": 10,
+        "general_question": 10,
+        "water_remaining": 10,
+        "sleep_duration": 10,
+        "calorie_consumed": 10,
+        "calorie_remaining": 10,
+        "meal_recommendation": 10,
+        "sleep_bedtime": 10,
+        "progress_analysis": 10,
+        "tdee_query": 10,
+        "sleep_score": 10,
+        "activity_tracking": 10,
+        "food_logging": 10,
+        "sleep_waketime": 10,
+        "bmi_query": 10,
+        "weight_prediction": 10,
+        "weight_query": 10,
+        "calorie_target": 10
+    },
+    "sha256": "9e48dbbe7eb7aff54f957141352ac03fbe5a0661d95797f2f9d408fe9bb97068"
+}

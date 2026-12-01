@@ -1,0 +1,19 @@
+﻿text,intent,family_id,source,v2.1,v2.2,v2.3
+dự đoán trọng lượng dựa trên lịch sử?,weight_prediction,weight_prediction_09,synthetic_template_v21,weight_prediction,weight_prediction,progress_analysis
+mình cần biết: lần cân gần nhất ghi nhận bao nhiêu,weight_query,weight_query_09,synthetic_template_v21,weight_query,weight_query,water_consumed
+lần cân gần nhất ghi nhận bao nhiêu,weight_query,weight_query_09,synthetic_template_v21,weight_query,weight_query,water_consumed
+lần cân gần nhất ghi nhận bao nhiêu nhé,weight_query,weight_query_09,synthetic_template_v21,weight_query,weight_query,water_consumed
+dự đoán trọng lượng dựa trên lịch sử nhé,weight_prediction,weight_prediction_09,synthetic_template_v21,weight_prediction,weight_prediction,progress_analysis
+dự đoán trọng lượng dựa trên lịch sử được không,weight_prediction,weight_prediction_09,synthetic_template_v21,weight_prediction,weight_prediction,progress_analysis
+lần cân gần nhất ghi nhận bao nhiêu?,weight_query,weight_query_09,synthetic_template_v21,weight_query,weight_query,water_consumed
+"bạn ơi, lần cân gần nhất ghi nhận bao nhiêu",weight_query,weight_query_09,synthetic_template_v21,weight_query,weight_query,water_consumed
+dự đoán trọng lượng dựa trên lịch sử,weight_prediction,weight_prediction_09,synthetic_template_v21,weight_prediction,weight_prediction,progress_analysis
+vui lòng cho biết: lần cân gần nhất ghi nhận bao nhiêu,weight_query,weight_query_09,synthetic_template_v21,weight_query,weight_query,water_consumed
+mình muốn biết: lần cân gần nhất ghi nhận bao nhiêu,weight_query,weight_query_09,synthetic_template_v21,weight_query,weight_query,water_consumed
+"trợ lý ơi, lần cân gần nhất ghi nhận bao nhiêu",weight_query,weight_query_09,synthetic_template_v21,weight_query,weight_query,water_consumed
+hỗ trợ mình: lần cân gần nhất ghi nhận bao nhiêu,weight_query,weight_query_09,synthetic_template_v21,weight_query,weight_query,water_consumed
+"ai ơi, lần cân gần nhất ghi nhận bao nhiêu",weight_query,weight_query_09,synthetic_template_v21,weight_query,weight_query,water_consumed
+"giúp mình nhé, lần cân gần nhất ghi nhận bao nhiêu",weight_query,weight_query_09,synthetic_template_v21,weight_query,weight_query,water_consumed
+dự đoán trọng lượng dựa trên lịch sử với,weight_prediction,weight_prediction_09,synthetic_template_v21,weight_prediction,weight_prediction,progress_analysis
+cho mình hỏi: lần cân gần nhất ghi nhận bao nhiêu,weight_query,weight_query_09,synthetic_template_v21,weight_query,weight_query,water_consumed
+nhờ bạn hỗ trợ: lần cân gần nhất ghi nhận bao nhiêu,weight_query,weight_query_09,synthetic_template_v21,weight_query,weight_query,water_consumed

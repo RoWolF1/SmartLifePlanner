@@ -1,0 +1,46 @@
+{
+    "benchmark_version": "1.0",
+    "planned_total": 770,
+    "intent_classes": 20,
+    "splits": {
+        "development": {
+            "planned_samples": 220,
+            "distribution": {
+                "single": 160,
+                "ood": 20,
+                "multi": 20,
+                "ambiguous": 20
+            },
+            "language_distribution": {
+                "natural": 60,
+                "accent_free": 40,
+                "typo": 20,
+                "abbreviation": 20,
+                "complex": 20
+            },
+            "template": "E:\\Projects\\SmartLifePlanner\\AIService\\data\\benchmark\\intent_independent\\development\\development_template.csv",
+            "template_only": true
+        },
+        "final": {
+            "planned_samples": 550,
+            "distribution": {
+                "single": 400,
+                "ood": 50,
+                "multi": 50,
+                "ambiguous": 50
+            },
+            "language_distribution": {
+                "natural": 160,
+                "accent_free": 80,
+                "typo": 60,
+                "abbreviation": 40,
+                "complex": 60
+            },
+            "template": "E:\\Projects\\SmartLifePlanner\\AIService\\data\\benchmark\\intent_independent\\final\\final_template.csv",
+            "template_only": true
+        }
+    },
+    "dataset_ready": false,
+    "human_review_required": true,
+    "final_evaluation_ready": false
+}

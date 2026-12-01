@@ -1,0 +1,141 @@
+﻿text,intent,family_id,source,predicted_intent,correct
+"trợ lý ơi, kế hoạch giảm cân yêu cầu ăn bao nhiêu calo",calorie_target,calorie_target_16,synthetic_template_v21,calorie_remaining,False
+cơ thể đốt bao nhiêu calo trong cả ngày được không,tdee_query,tdee_query_10,synthetic_template_v21,calorie_target,False
+vui lòng cho biết: tính chênh lệch giữa mục tiêu và calo đã ăn,calorie_remaining,calorie_remaining_18,synthetic_template_v21,water_remaining,False
+tôi đã hoàn thành bao nhiêu ml nước được không,water_consumed,water_consumed_19,synthetic_template_v21,water_remaining,False
+chỉ số target calories của tôi với,calorie_target,calorie_target_15,synthetic_template_v21,bmi_query,False
+mình cần biết: chỉ số target calories của tôi,calorie_target,calorie_target_15,synthetic_template_v21,bmi_query,False
+thói quen nào tốt cho sức khỏe?,general_question,general_question_10,synthetic_template_v21,progress_analysis,False
+tôi đã hoàn thành bao nhiêu ml nước nhé,water_consumed,water_consumed_19,synthetic_template_v21,water_remaining,False
+cho mình hỏi: kế hoạch giảm cân yêu cầu ăn bao nhiêu calo,calorie_target,calorie_target_16,synthetic_template_v21,calorie_remaining,False
+"giúp mình nhé, protein có vai trò gì với cơ thể",general_question,general_question_07,synthetic_template_v21,bmi_query,False
+protein có vai trò gì với cơ thể với,general_question,general_question_07,synthetic_template_v21,bmi_query,False
+tính chênh lệch giữa mục tiêu và calo đã ăn,calorie_remaining,calorie_remaining_18,synthetic_template_v21,water_remaining,False
+so sánh tuần này với tuần trước,progress_analysis,progress_analysis_10,synthetic_template_v21,weight_prediction,False
+thói quen nào tốt cho sức khỏe với,general_question,general_question_10,synthetic_template_v21,progress_analysis,False
+nhờ bạn hỗ trợ: tính chênh lệch giữa mục tiêu và calo đã ăn,calorie_remaining,calorie_remaining_18,synthetic_template_v21,water_remaining,False
+"ai ơi, wake time gần nhất của tôi",sleep_waketime,sleep_waketime_12,synthetic_template_v21,sleep_bedtime,False
+mình muốn biết: tôi đã hoàn thành bao nhiêu ml nước,water_consumed,water_consumed_19,synthetic_template_v21,water_remaining,False
+"giúp mình nhé, chỉ số target calories của tôi",calorie_target,calorie_target_15,synthetic_template_v21,bmi_query,False
+mình muốn biết: tính chênh lệch giữa mục tiêu và calo đã ăn,calorie_remaining,calorie_remaining_18,synthetic_template_v21,water_remaining,False
+"bạn ơi, thói quen nào tốt cho sức khỏe",general_question,general_question_10,synthetic_template_v21,progress_analysis,False
+chỉ số target calories của tôi?,calorie_target,calorie_target_15,synthetic_template_v21,bmi_query,False
+cơ thể đốt bao nhiêu calo trong cả ngày,tdee_query,tdee_query_10,synthetic_template_v21,calorie_target,False
+vui lòng cho biết: thói quen nào tốt cho sức khỏe,general_question,general_question_10,synthetic_template_v21,progress_analysis,False
+mình muốn biết: cơ thể đốt bao nhiêu calo trong cả ngày,tdee_query,tdee_query_10,synthetic_template_v21,bmr_query,False
+thói quen nào tốt cho sức khỏe nhé,general_question,general_question_10,synthetic_template_v21,progress_analysis,False
+"trợ lý ơi, thói quen nào tốt cho sức khỏe",general_question,general_question_10,synthetic_template_v21,progress_analysis,False
+"giúp mình nhé, kế hoạch giảm cân yêu cầu ăn bao nhiêu calo",calorie_target,calorie_target_16,synthetic_template_v21,calorie_remaining,False
+nhờ bạn hỗ trợ: cơ thể đốt bao nhiêu calo trong cả ngày,tdee_query,tdee_query_10,synthetic_template_v21,bmr_query,False
+"trợ lý ơi, bmr mỗi ngày của tôi",bmr_query,bmr_query_08,synthetic_template_v21,calorie_target,False
+"ai ơi, thói quen nào tốt cho sức khỏe",general_question,general_question_10,synthetic_template_v21,progress_analysis,False
+"ai ơi, protein có vai trò gì với cơ thể",general_question,general_question_07,synthetic_template_v21,bmi_query,False
+mình cần biết: cơ thể đốt bao nhiêu calo trong cả ngày,tdee_query,tdee_query_10,synthetic_template_v21,bmr_query,False
+cho mình hỏi: protein có vai trò gì với cơ thể,general_question,general_question_07,synthetic_template_v21,bmi_query,False
+"giúp mình nhé, tính chênh lệch giữa mục tiêu và calo đã ăn",calorie_remaining,calorie_remaining_18,synthetic_template_v21,water_remaining,False
+mình cần biết: protein có vai trò gì với cơ thể,general_question,general_question_07,synthetic_template_v21,bmi_query,False
+"ai ơi, chỉ số target calories của tôi",calorie_target,calorie_target_15,synthetic_template_v21,bmi_query,False
+wake time gần nhất của tôi được không,sleep_waketime,sleep_waketime_12,synthetic_template_v21,sleep_bedtime,False
+kế hoạch giảm cân yêu cầu ăn bao nhiêu calo,calorie_target,calorie_target_16,synthetic_template_v21,calorie_remaining,False
+cho mình hỏi: thói quen nào tốt cho sức khỏe,general_question,general_question_10,synthetic_template_v21,progress_analysis,False
+wake time gần nhất của tôi?,sleep_waketime,sleep_waketime_12,synthetic_template_v21,sleep_bedtime,False
+"trợ lý ơi, wake time gần nhất của tôi",sleep_waketime,sleep_waketime_12,synthetic_template_v21,sleep_bedtime,False
+mình cần biết: thói quen nào tốt cho sức khỏe,general_question,general_question_10,synthetic_template_v21,progress_analysis,False
+vui lòng cho biết: kế hoạch giảm cân yêu cầu ăn bao nhiêu calo,calorie_target,calorie_target_16,synthetic_template_v21,calorie_remaining,False
+"ai ơi, tính chênh lệch giữa mục tiêu và calo đã ăn",calorie_remaining,calorie_remaining_18,synthetic_template_v21,water_remaining,False
+"giúp mình nhé, bmr mỗi ngày của tôi",bmr_query,bmr_query_08,synthetic_template_v21,calorie_target,False
+"giúp mình nhé, tôi đã hoàn thành bao nhiêu ml nước",water_consumed,water_consumed_19,synthetic_template_v21,water_remaining,False
+"bạn ơi, tôi đã hoàn thành bao nhiêu ml nước",water_consumed,water_consumed_19,synthetic_template_v21,water_remaining,False
+kế hoạch giảm cân yêu cầu ăn bao nhiêu calo nhé,calorie_target,calorie_target_16,synthetic_template_v21,calorie_remaining,False
+cơ thể đốt bao nhiêu calo trong cả ngày với,tdee_query,tdee_query_10,synthetic_template_v21,calorie_target,False
+vui lòng cho biết: protein có vai trò gì với cơ thể,general_question,general_question_07,synthetic_template_v21,bmi_query,False
+nhờ bạn hỗ trợ: wake time gần nhất của tôi,sleep_waketime,sleep_waketime_12,synthetic_template_v21,sleep_bedtime,False
+mình muốn biết: wake time gần nhất của tôi,sleep_waketime,sleep_waketime_12,synthetic_template_v21,sleep_bedtime,False
+hỗ trợ mình: wake time gần nhất của tôi,sleep_waketime,sleep_waketime_12,synthetic_template_v21,sleep_bedtime,False
+mình muốn biết: bmr mỗi ngày của tôi,bmr_query,bmr_query_08,synthetic_template_v21,calorie_target,False
+"trợ lý ơi, cơ thể đốt bao nhiêu calo trong cả ngày",tdee_query,tdee_query_10,synthetic_template_v21,bmr_query,False
+mình muốn biết: protein có vai trò gì với cơ thể,general_question,general_question_07,synthetic_template_v21,bmi_query,False
+"giúp mình nhé, thói quen nào tốt cho sức khỏe",general_question,general_question_10,synthetic_template_v21,progress_analysis,False
+kế hoạch giảm cân yêu cầu ăn bao nhiêu calo?,calorie_target,calorie_target_16,synthetic_template_v21,calorie_remaining,False
+mình cần biết: tính chênh lệch giữa mục tiêu và calo đã ăn,calorie_remaining,calorie_remaining_18,synthetic_template_v21,water_remaining,False
+mình cần biết: kế hoạch giảm cân yêu cầu ăn bao nhiêu calo,calorie_target,calorie_target_16,synthetic_template_v21,calorie_remaining,False
+hỗ trợ mình: tính chênh lệch giữa mục tiêu và calo đã ăn,calorie_remaining,calorie_remaining_18,synthetic_template_v21,water_remaining,False
+tôi đã hoàn thành bao nhiêu ml nước với,water_consumed,water_consumed_19,synthetic_template_v21,water_remaining,False
+wake time gần nhất của tôi với,sleep_waketime,sleep_waketime_12,synthetic_template_v21,sleep_bedtime,False
+chỉ số target calories của tôi nhé,calorie_target,calorie_target_15,synthetic_template_v21,bmi_query,False
+mình cần biết: bmr mỗi ngày của tôi,bmr_query,bmr_query_08,synthetic_template_v21,calorie_target,False
+vui lòng cho biết: chỉ số target calories của tôi,calorie_target,calorie_target_15,synthetic_template_v21,bmi_query,False
+so sánh tuần này với tuần trước?,progress_analysis,progress_analysis_10,synthetic_template_v21,weight_prediction,False
+"bạn ơi, kế hoạch giảm cân yêu cầu ăn bao nhiêu calo",calorie_target,calorie_target_16,synthetic_template_v21,calorie_remaining,False
+cơ thể đốt bao nhiêu calo trong cả ngày nhé,tdee_query,tdee_query_10,synthetic_template_v21,calorie_target,False
+protein có vai trò gì với cơ thể,general_question,general_question_07,synthetic_template_v21,bmi_query,False
+nhờ bạn hỗ trợ: chỉ số target calories của tôi,calorie_target,calorie_target_15,synthetic_template_v21,bmi_query,False
+bmr mỗi ngày của tôi,bmr_query,bmr_query_08,synthetic_template_v21,calorie_target,False
+nhờ bạn hỗ trợ: kế hoạch giảm cân yêu cầu ăn bao nhiêu calo,calorie_target,calorie_target_16,synthetic_template_v21,calorie_remaining,False
+cho mình hỏi: tính chênh lệch giữa mục tiêu và calo đã ăn,calorie_remaining,calorie_remaining_18,synthetic_template_v21,water_remaining,False
+nhờ bạn hỗ trợ: bmr mỗi ngày của tôi,bmr_query,bmr_query_08,synthetic_template_v21,calorie_target,False
+"bạn ơi, tính chênh lệch giữa mục tiêu và calo đã ăn",calorie_remaining,calorie_remaining_18,synthetic_template_v21,water_remaining,False
+cho mình hỏi: tôi đã hoàn thành bao nhiêu ml nước,water_consumed,water_consumed_19,synthetic_template_v21,water_remaining,False
+mình cần biết: wake time gần nhất của tôi,sleep_waketime,sleep_waketime_12,synthetic_template_v21,sleep_bedtime,False
+"ai ơi, kế hoạch giảm cân yêu cầu ăn bao nhiêu calo",calorie_target,calorie_target_16,synthetic_template_v21,calorie_remaining,False
+nhờ bạn hỗ trợ: thói quen nào tốt cho sức khỏe,general_question,general_question_10,synthetic_template_v21,progress_analysis,False
+"trợ lý ơi, chỉ số target calories của tôi",calorie_target,calorie_target_15,synthetic_template_v21,bmi_query,False
+mình muốn biết: thói quen nào tốt cho sức khỏe,general_question,general_question_10,synthetic_template_v21,progress_analysis,False
+tôi đã hoàn thành bao nhiêu ml nước?,water_consumed,water_consumed_19,synthetic_template_v21,water_remaining,False
+bmr mỗi ngày của tôi nhé,bmr_query,bmr_query_08,synthetic_template_v21,calorie_target,False
+cho mình hỏi: chỉ số target calories của tôi,calorie_target,calorie_target_15,synthetic_template_v21,bmi_query,False
+protein có vai trò gì với cơ thể được không,general_question,general_question_07,synthetic_template_v21,bmi_query,False
+tính chênh lệch giữa mục tiêu và calo đã ăn nhé,calorie_remaining,calorie_remaining_18,synthetic_template_v21,water_remaining,False
+"trợ lý ơi, tôi đã hoàn thành bao nhiêu ml nước",water_consumed,water_consumed_19,synthetic_template_v21,water_remaining,False
+kế hoạch giảm cân yêu cầu ăn bao nhiêu calo với,calorie_target,calorie_target_16,synthetic_template_v21,calorie_remaining,False
+cơ thể đốt bao nhiêu calo trong cả ngày?,tdee_query,tdee_query_10,synthetic_template_v21,calorie_target,False
+wake time gần nhất của tôi,sleep_waketime,sleep_waketime_12,synthetic_template_v21,sleep_bedtime,False
+"bạn ơi, cơ thể đốt bao nhiêu calo trong cả ngày",tdee_query,tdee_query_10,synthetic_template_v21,bmr_query,False
+"ai ơi, bmr mỗi ngày của tôi",bmr_query,bmr_query_08,synthetic_template_v21,calorie_target,False
+tính chênh lệch giữa mục tiêu và calo đã ăn với,calorie_remaining,calorie_remaining_18,synthetic_template_v21,water_remaining,False
+protein có vai trò gì với cơ thể nhé,general_question,general_question_07,synthetic_template_v21,bmi_query,False
+vui lòng cho biết: cơ thể đốt bao nhiêu calo trong cả ngày,tdee_query,tdee_query_10,synthetic_template_v21,bmr_query,False
+"bạn ơi, chỉ số target calories của tôi",calorie_target,calorie_target_15,synthetic_template_v21,bmi_query,False
+vui lòng cho biết: tôi đã hoàn thành bao nhiêu ml nước,water_consumed,water_consumed_19,synthetic_template_v21,water_remaining,False
+hỗ trợ mình: kế hoạch giảm cân yêu cầu ăn bao nhiêu calo,calorie_target,calorie_target_16,synthetic_template_v21,calorie_remaining,False
+hỗ trợ mình: thói quen nào tốt cho sức khỏe,general_question,general_question_10,synthetic_template_v21,progress_analysis,False
+mình muốn biết: kế hoạch giảm cân yêu cầu ăn bao nhiêu calo,calorie_target,calorie_target_16,synthetic_template_v21,calorie_remaining,False
+"giúp mình nhé, cơ thể đốt bao nhiêu calo trong cả ngày",tdee_query,tdee_query_10,synthetic_template_v21,bmr_query,False
+cho mình hỏi: wake time gần nhất của tôi,sleep_waketime,sleep_waketime_12,synthetic_template_v21,sleep_bedtime,False
+"bạn ơi, protein có vai trò gì với cơ thể",general_question,general_question_07,synthetic_template_v21,bmi_query,False
+so sánh tuần này với tuần trước nhé,progress_analysis,progress_analysis_10,synthetic_template_v21,weight_prediction,False
+"giúp mình nhé, wake time gần nhất của tôi",sleep_waketime,sleep_waketime_12,synthetic_template_v21,sleep_bedtime,False
+kế hoạch giảm cân yêu cầu ăn bao nhiêu calo được không,calorie_target,calorie_target_16,synthetic_template_v21,calorie_remaining,False
+"bạn ơi, wake time gần nhất của tôi",sleep_waketime,sleep_waketime_12,synthetic_template_v21,sleep_bedtime,False
+bmr mỗi ngày của tôi?,bmr_query,bmr_query_08,synthetic_template_v21,calorie_target,False
+chỉ số target calories của tôi,calorie_target,calorie_target_15,synthetic_template_v21,bmi_query,False
+thói quen nào tốt cho sức khỏe được không,general_question,general_question_10,synthetic_template_v21,progress_analysis,False
+thói quen nào tốt cho sức khỏe,general_question,general_question_10,synthetic_template_v21,progress_analysis,False
+tôi đã hoàn thành bao nhiêu ml nước,water_consumed,water_consumed_19,synthetic_template_v21,water_remaining,False
+wake time gần nhất của tôi nhé,sleep_waketime,sleep_waketime_12,synthetic_template_v21,sleep_bedtime,False
+"ai ơi, tôi đã hoàn thành bao nhiêu ml nước",water_consumed,water_consumed_19,synthetic_template_v21,water_remaining,False
+tính chênh lệch giữa mục tiêu và calo đã ăn được không,calorie_remaining,calorie_remaining_18,synthetic_template_v21,water_remaining,False
+protein có vai trò gì với cơ thể?,general_question,general_question_07,synthetic_template_v21,bmi_query,False
+vui lòng cho biết: wake time gần nhất của tôi,sleep_waketime,sleep_waketime_12,synthetic_template_v21,sleep_bedtime,False
+cho mình hỏi: bmr mỗi ngày của tôi,bmr_query,bmr_query_08,synthetic_template_v21,calorie_target,False
+mình cần biết: tôi đã hoàn thành bao nhiêu ml nước,water_consumed,water_consumed_19,synthetic_template_v21,water_remaining,False
+"ai ơi, cơ thể đốt bao nhiêu calo trong cả ngày",tdee_query,tdee_query_10,synthetic_template_v21,bmr_query,False
+nhờ bạn hỗ trợ: tôi đã hoàn thành bao nhiêu ml nước,water_consumed,water_consumed_19,synthetic_template_v21,water_remaining,False
+so sánh tuần này với tuần trước với,progress_analysis,progress_analysis_10,synthetic_template_v21,weight_prediction,False
+so sánh tuần này với tuần trước được không,progress_analysis,progress_analysis_10,synthetic_template_v21,weight_prediction,False
+hỗ trợ mình: chỉ số target calories của tôi,calorie_target,calorie_target_15,synthetic_template_v21,bmi_query,False
+hỗ trợ mình: tôi đã hoàn thành bao nhiêu ml nước,water_consumed,water_consumed_19,synthetic_template_v21,water_remaining,False
+vui lòng cho biết: bmr mỗi ngày của tôi,bmr_query,bmr_query_08,synthetic_template_v21,calorie_target,False
+hỗ trợ mình: protein có vai trò gì với cơ thể,general_question,general_question_07,synthetic_template_v21,bmi_query,False
+nhờ bạn hỗ trợ: protein có vai trò gì với cơ thể,general_question,general_question_07,synthetic_template_v21,bmi_query,False
+"bạn ơi, bmr mỗi ngày của tôi",bmr_query,bmr_query_08,synthetic_template_v21,calorie_target,False
+"trợ lý ơi, protein có vai trò gì với cơ thể",general_question,general_question_07,synthetic_template_v21,bmi_query,False
+mình muốn biết: chỉ số target calories của tôi,calorie_target,calorie_target_15,synthetic_template_v21,bmi_query,False
+hỗ trợ mình: cơ thể đốt bao nhiêu calo trong cả ngày,tdee_query,tdee_query_10,synthetic_template_v21,bmr_query,False
+tính chênh lệch giữa mục tiêu và calo đã ăn?,calorie_remaining,calorie_remaining_18,synthetic_template_v21,water_remaining,False
+cho mình hỏi: cơ thể đốt bao nhiêu calo trong cả ngày,tdee_query,tdee_query_10,synthetic_template_v21,bmr_query,False
+chỉ số target calories của tôi được không,calorie_target,calorie_target_15,synthetic_template_v21,bmi_query,False
+"trợ lý ơi, tính chênh lệch giữa mục tiêu và calo đã ăn",calorie_remaining,calorie_remaining_18,synthetic_template_v21,water_remaining,False
+hỗ trợ mình: bmr mỗi ngày của tôi,bmr_query,bmr_query_08,synthetic_template_v21,calorie_target,False
+bmr mỗi ngày của tôi với,bmr_query,bmr_query_08,synthetic_template_v21,calorie_target,False
+bmr mỗi ngày của tôi được không,bmr_query,bmr_query_08,synthetic_template_v21,calorie_target,False

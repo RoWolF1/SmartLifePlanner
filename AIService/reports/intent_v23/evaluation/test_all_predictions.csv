@@ -1,0 +1,901 @@
+﻿text,intent,family_id,source,v2.1,v2.2,v2.3
+mình cần biết: bmi tính theo kg trên mét vuông là bao nhiêu,bmi_query,bmi_query_17,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+nhờ bạn hỗ trợ: chạy mô hình dự đoán cân nặng,weight_prediction,weight_prediction_05,synthetic_template_v21,weight_prediction,weight_prediction,weight_prediction
+vui lòng cho biết: mức kcal cần đạt theo mục tiêu cân nặng,calorie_target,calorie_target_18,synthetic_template_v21,calorie_target,calorie_target,calorie_target
+cho mình hỏi: kiểm tra mức điểm ngủ đã ghi nhận,sleep_score,sleep_score_17,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+hôm nay tôi đã đi bao nhiêu bước nhé,activity_tracking,activity_tracking_00,synthetic_template_v21,activity_tracking,activity_tracking,activity_tracking
+mình muốn biết: thống kê nước đã uống hôm nay,water_consumed,water_consumed_07,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+"giúp mình nhé, thiết kế lịch trình cho ngày bận rộn",daily_planning,daily_planning_15,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+kiểm tra chỉ số chuyển hóa cơ bản với,bmr_query,bmr_query_03,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+"ai ơi, xem giá trị bmi cá nhân",bmi_query,bmi_query_06,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+"trợ lý ơi, tính toán chỉ số bmi hiện tại",bmi_query,bmi_query_19,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+tổng kcal đã nạp trong ngày?,calorie_consumed,calorie_consumed_01,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+tôi đã đi ngủ vào thời điểm nào?,sleep_bedtime,sleep_bedtime_16,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+"bạn ơi, số ml nước còn lại trong kế hoạch",water_remaining,water_remaining_14,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+tính bmr theo tuổi và thể trạng,bmr_query,bmr_query_18,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+mình cần biết: tổng mức tiêu hao calo bao gồm vận động,tdee_query,tdee_query_09,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+nhờ bạn hỗ trợ: tôi được bao nhiêu điểm ngủ tối qua,sleep_score,sleep_score_04,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+"bạn ơi, tổng calo từ nhật ký ăn uống",calorie_consumed,calorie_consumed_07,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+tư vấn món ăn cho bữa sáng được không,meal_recommendation,meal_recommendation_04,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+tư vấn món ăn cho bữa sáng nhé,meal_recommendation,meal_recommendation_04,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+vui lòng cho biết: xem giá trị bmi cá nhân,bmi_query,bmi_query_06,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+phần ngân sách dinh dưỡng chưa dùng được không,calorie_remaining,calorie_remaining_17,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+"giúp mình nhé, kiểm tra lượng nước đã ghi nhận",water_consumed,water_consumed_03,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+hỗ trợ mình: năng lượng tiêu hao theo mức vận động,tdee_query,tdee_query_06,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+tối nay tôi ăn 150g cá hồi với,food_logging,food_logging_03,synthetic_template_v21,food_logging,food_logging,food_logging
+"bạn ơi, nhật ký ghi nhận thời lượng ngủ bao nhiêu",sleep_duration,sleep_duration_13,synthetic_template_v21,sleep_duration,sleep_duration,sleep_duration
+hỗ trợ mình: bữa tối của tôi gồm đậu hũ và cơm,food_logging,food_logging_17,synthetic_template_v21,food_logging,food_logging,food_logging
+"bạn ơi, tổng thời gian tập luyện hôm nay",activity_tracking,activity_tracking_08,synthetic_template_v21,activity_tracking,daily_planning,daily_planning
+chạy mô hình dự đoán cân nặng được không,weight_prediction,weight_prediction_05,synthetic_template_v21,weight_prediction,weight_prediction,weight_prediction
+tôi đã thức dậy vào thời điểm nào được không,sleep_waketime,sleep_waketime_15,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+"trợ lý ơi, giấc ngủ gần nhất bắt đầu lúc nào",sleep_bedtime,sleep_bedtime_10,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+nhờ bạn hỗ trợ: chỉ tiêu kcal hằng ngày,calorie_target,calorie_target_06,synthetic_template_v21,calorie_target,calorie_target,calorie_target
+mình muốn biết: hôm nay đã ghi nhận bao nhiêu ml nước,water_consumed,water_consumed_12,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+lên kế hoạch cân bằng học tập và nghỉ ngơi nhé,daily_planning,daily_planning_04,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+"giúp mình nhé, giờ đi ngủ gần nhất của tôi",sleep_bedtime,sleep_bedtime_02,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+tôi được bao nhiêu điểm ngủ tối qua?,sleep_score,sleep_score_04,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+"giúp mình nhé, tính tdee cho tôi",tdee_query,tdee_query_01,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+mình muốn biết: tổng thời gian tập luyện hôm nay,activity_tracking,activity_tracking_08,synthetic_template_v21,activity_tracking,daily_planning,daily_planning
+kiểm tra mức điểm ngủ đã ghi nhận,sleep_score,sleep_score_17,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+tư vấn món ăn cho bữa sáng với,meal_recommendation,meal_recommendation_04,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+"bạn ơi, tính lượng calo tôi còn được phép ăn",calorie_remaining,calorie_remaining_05,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+"ai ơi, bmi tính theo kg trên mét vuông là bao nhiêu",bmi_query,bmi_query_17,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+mình muốn biết: mức kcal cần đạt theo mục tiêu cân nặng,calorie_target,calorie_target_18,synthetic_template_v21,calorie_target,calorie_target,calorie_target
+làm thế nào để giảm căng thẳng?,general_question,general_question_05,synthetic_template_v21,general_question,general_question,general_question
+cho mình hỏi: kiểm tra lượng nước đã ghi nhận,water_consumed,water_consumed_03,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+"giúp mình nhé, sáng hôm nay tôi tỉnh dậy vào giờ nào",sleep_waketime,sleep_waketime_13,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+mình muốn biết: tôi đạt bao nhiêu điểm chất lượng giấc ngủ,sleep_score,sleep_score_14,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+mình cần biết: phần ngân sách dinh dưỡng chưa dùng,calorie_remaining,calorie_remaining_17,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+tôi đã đi ngủ vào thời điểm nào được không,sleep_bedtime,sleep_bedtime_16,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+cho mình hỏi: phân tích xu hướng vận động gần đây,progress_analysis,progress_analysis_03,synthetic_template_v21,progress_analysis,progress_analysis,progress_analysis
+hỗ trợ mình: dự đoán trọng lượng dựa trên lịch sử,weight_prediction,weight_prediction_09,synthetic_template_v21,weight_prediction,weight_prediction,weight_prediction
+kiểm tra xu hướng thực hiện mục tiêu,progress_analysis,progress_analysis_18,synthetic_template_v21,progress_analysis,progress_analysis,progress_analysis
+cho mình hỏi: tối nay tôi ăn 150g cá hồi,food_logging,food_logging_03,synthetic_template_v21,food_logging,food_logging,food_logging
+"bạn ơi, khoảng thời gian ngủ đêm qua là bao lâu",sleep_duration,sleep_duration_19,synthetic_template_v21,sleep_duration,sleep_duration,sleep_duration
+thiết kế lịch trình cho ngày bận rộn nhé,daily_planning,daily_planning_15,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+mình muốn biết: kế hoạch ăn uống đặt bao nhiêu kcal,calorie_target,calorie_target_10,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+hỗ trợ mình: tôi còn bao nhiêu calo có thể sử dụng,calorie_remaining,calorie_remaining_19,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+nhờ bạn hỗ trợ: tổng calo từ nhật ký ăn uống,calorie_consumed,calorie_consumed_07,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+vui lòng cho biết: carbohydrate có chức năng gì,general_question,general_question_16,synthetic_template_v21,bmr_query,bmr_query,general_question
+mình cần biết: tạo kế hoạch quản lý thời gian,daily_planning,daily_planning_16,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+"giúp mình nhé, khoảng thời gian ngủ đêm qua là bao lâu",sleep_duration,sleep_duration_19,synthetic_template_v21,sleep_duration,sleep_duration,sleep_duration
+"trợ lý ơi, tổng thời gian tập luyện hôm nay",activity_tracking,activity_tracking_08,synthetic_template_v21,activity_tracking,daily_planning,daily_planning
+"giúp mình nhé, làm thế nào để giảm căng thẳng",general_question,general_question_05,synthetic_template_v21,general_question,general_question,general_question
+nhờ bạn hỗ trợ: hôm nay đã ghi nhận bao nhiêu ml nước,water_consumed,water_consumed_12,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+tìm giúp tôi món ăn giàu protein nhé,meal_recommendation,meal_recommendation_17,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+hỗ trợ mình: tính lượng calo tôi còn được phép ăn,calorie_remaining,calorie_remaining_05,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+tôi còn bao nhiêu calo có thể sử dụng?,calorie_remaining,calorie_remaining_19,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+nhờ bạn hỗ trợ: tôi đã thức dậy vào thời điểm nào,sleep_waketime,sleep_waketime_15,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+vui lòng cho biết: giấc ngủ gần nhất bắt đầu lúc nào,sleep_bedtime,sleep_bedtime_10,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+bữa tối của tôi gồm đậu hũ và cơm,food_logging,food_logging_17,synthetic_template_v21,food_logging,food_logging,food_logging
+mình cần biết: tư vấn món ăn cho bữa sáng,meal_recommendation,meal_recommendation_04,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+mình cần biết: tôi đạt bao nhiêu điểm chất lượng giấc ngủ,sleep_score,sleep_score_14,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+mình muốn biết: giấc ngủ gần đây kéo dài mấy giờ,sleep_duration,sleep_duration_11,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+dự đoán trọng lượng dựa trên lịch sử?,weight_prediction,weight_prediction_09,synthetic_template_v21,weight_prediction,weight_prediction,progress_analysis
+vui lòng cho biết: thiết kế lịch trình cho ngày bận rộn,daily_planning,daily_planning_15,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+tôi đã tiêu thụ bao nhiêu năng lượng được không,calorie_consumed,calorie_consumed_02,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+tính mức cân nặng dự kiến tuần sau được không,weight_prediction,weight_prediction_11,synthetic_template_v21,weight_prediction,weight_prediction,weight_prediction
+nhờ bạn hỗ trợ: làm thế nào để giảm căng thẳng,general_question,general_question_05,synthetic_template_v21,general_question,general_question,general_question
+"bạn ơi, tôi đã tiến bộ như thế nào",progress_analysis,progress_analysis_07,synthetic_template_v21,general_question,general_question,general_question
+cho mình hỏi: tính toán chỉ số bmi hiện tại,bmi_query,bmi_query_19,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+tôi đã thức dậy vào thời điểm nào,sleep_waketime,sleep_waketime_15,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+tôi đã đi ngủ vào thời điểm nào nhé,sleep_bedtime,sleep_bedtime_16,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+"trợ lý ơi, tổng kcal đã nạp trong ngày",calorie_consumed,calorie_consumed_01,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+hỗ trợ mình: tôi đã đi ngủ vào thời điểm nào,sleep_bedtime,sleep_bedtime_16,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+cho mình hỏi: bmi tính theo kg trên mét vuông là bao nhiêu,bmi_query,bmi_query_17,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+tính mức cân nặng dự kiến tuần sau nhé,weight_prediction,weight_prediction_11,synthetic_template_v21,weight_prediction,weight_prediction,weight_prediction
+"trợ lý ơi, lượng nước còn thiếu trong ngày",water_remaining,water_remaining_04,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+mình muốn biết: làm sao để hạn chế thức khuya,general_question,general_question_17,synthetic_template_v21,general_question,general_question,general_question
+kiểm tra xu hướng thực hiện mục tiêu nhé,progress_analysis,progress_analysis_18,synthetic_template_v21,progress_analysis,progress_analysis,progress_analysis
+tính lượng calo tôi còn được phép ăn nhé,calorie_remaining,calorie_remaining_05,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+vui lòng cho biết: giấc ngủ gần đây kéo dài mấy giờ,sleep_duration,sleep_duration_11,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+"ai ơi, bữa tối của tôi gồm đậu hũ và cơm",food_logging,food_logging_17,synthetic_template_v21,food_logging,food_logging,food_logging
+cho mình hỏi: nhật ký ghi nhận thời lượng ngủ bao nhiêu,sleep_duration,sleep_duration_13,synthetic_template_v21,sleep_duration,sleep_duration,sleep_duration
+mình muốn biết: lượng nước còn thiếu trong ngày,water_remaining,water_remaining_04,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+tôi chưa đạt mục tiêu nước bao nhiêu ml?,water_remaining,water_remaining_09,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+hỗ trợ mình: tôi chưa đạt mục tiêu nước bao nhiêu ml,water_remaining,water_remaining_09,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+cho mình hỏi: làm thế nào để giảm căng thẳng,general_question,general_question_05,synthetic_template_v21,general_question,general_question,general_question
+nhờ bạn hỗ trợ: bmi tính theo kg trên mét vuông là bao nhiêu,bmi_query,bmi_query_17,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+mình muốn biết: tính lượng calo tôi còn được phép ăn,calorie_remaining,calorie_remaining_05,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+mình muốn biết: sáng hôm nay tôi tỉnh dậy vào giờ nào,sleep_waketime,sleep_waketime_13,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+mình cần biết: kiểm tra lượng nước đã ghi nhận,water_consumed,water_consumed_03,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+"trợ lý ơi, khoảng thời gian ngủ đêm qua là bao lâu",sleep_duration,sleep_duration_19,synthetic_template_v21,sleep_duration,sleep_duration,sleep_duration
+tìm giúp tôi món ăn giàu protein,meal_recommendation,meal_recommendation_17,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+giờ đi ngủ gần nhất của tôi nhé,sleep_bedtime,sleep_bedtime_02,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+mình muốn biết: tối nay tôi ăn 150g cá hồi,food_logging,food_logging_03,synthetic_template_v21,food_logging,food_logging,food_logging
+mình cần biết: lần cân gần nhất ghi nhận bao nhiêu,weight_query,weight_query_09,synthetic_template_v21,weight_query,weight_query,water_consumed
+mức kcal cần đạt theo mục tiêu cân nặng,calorie_target,calorie_target_18,synthetic_template_v21,calorie_target,calorie_target,calorie_target
+mình cần biết: sáng hôm nay tôi tỉnh dậy vào giờ nào,sleep_waketime,sleep_waketime_13,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+mình muốn biết: tôi còn bao nhiêu calo có thể sử dụng,calorie_remaining,calorie_remaining_19,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+kiểm tra lượng nước đã ghi nhận nhé,water_consumed,water_consumed_03,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+"trợ lý ơi, tôi còn bao nhiêu calo có thể sử dụng",calorie_remaining,calorie_remaining_19,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+tôi hiện tại nặng bao nhiêu với,weight_query,weight_query_06,synthetic_template_v21,weight_query,weight_query,weight_query
+"giúp mình nhé, số ml nước còn lại trong kế hoạch",water_remaining,water_remaining_14,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+mình muốn biết: tôi chưa đạt mục tiêu nước bao nhiêu ml,water_remaining,water_remaining_09,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+"ai ơi, kiểm tra xu hướng thực hiện mục tiêu",progress_analysis,progress_analysis_18,synthetic_template_v21,progress_analysis,progress_analysis,progress_analysis
+"bạn ơi, dự đoán trọng lượng dựa trên lịch sử",weight_prediction,weight_prediction_09,synthetic_template_v21,weight_prediction,weight_prediction,weight_prediction
+"trợ lý ơi, kiểm tra xu hướng thực hiện mục tiêu",progress_analysis,progress_analysis_18,synthetic_template_v21,progress_analysis,progress_analysis,progress_analysis
+số ml nước còn lại trong kế hoạch được không,water_remaining,water_remaining_14,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+lần cân gần nhất ghi nhận bao nhiêu,weight_query,weight_query_09,synthetic_template_v21,weight_query,weight_query,water_consumed
+mình cần biết: tính bmr theo tuổi và thể trạng,bmr_query,bmr_query_18,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+số kg hiện tại trong hồ sơ được không,weight_query,weight_query_08,synthetic_template_v21,weight_query,weight_query,weight_query
+mình muốn biết: bữa tối của tôi gồm đậu hũ và cơm,food_logging,food_logging_17,synthetic_template_v21,food_logging,food_logging,food_logging
+cho mình hỏi: tạo kế hoạch quản lý thời gian,daily_planning,daily_planning_16,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+mình cần biết: tôi còn bao nhiêu calo có thể sử dụng,calorie_remaining,calorie_remaining_19,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+cho mình hỏi: tư vấn món ăn cho bữa sáng,meal_recommendation,meal_recommendation_04,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+"bạn ơi, lượng nước còn thiếu trong ngày",water_remaining,water_remaining_04,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+hỗ trợ mình: bmi tính theo kg trên mét vuông là bao nhiêu,bmi_query,bmi_query_17,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+"giúp mình nhé, mức kcal cần đạt theo mục tiêu cân nặng",calorie_target,calorie_target_18,synthetic_template_v21,calorie_target,calorie_target,calorie_target
+vui lòng cho biết: dự đoán trọng lượng dựa trên lịch sử,weight_prediction,weight_prediction_09,synthetic_template_v21,weight_prediction,weight_prediction,weight_prediction
+tư vấn món ăn cho bữa sáng,meal_recommendation,meal_recommendation_04,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+tôi đã tiêu thụ bao nhiêu năng lượng với,calorie_consumed,calorie_consumed_02,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+hỗ trợ mình: nhật ký ghi nhận thời lượng ngủ bao nhiêu,sleep_duration,sleep_duration_13,synthetic_template_v21,sleep_duration,sleep_duration,sleep_duration
+kiểm tra lượng nước đã ghi nhận,water_consumed,water_consumed_03,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+vui lòng cho biết: làm sao để hạn chế thức khuya,general_question,general_question_17,synthetic_template_v21,general_question,general_question,general_question
+xem giá trị bmi cá nhân?,bmi_query,bmi_query_06,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+lượng nước còn thiếu trong ngày?,water_remaining,water_remaining_04,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+mình muốn biết: lên kế hoạch cân bằng học tập và nghỉ ngơi,daily_planning,daily_planning_04,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+nhờ bạn hỗ trợ: kiểm tra mức điểm ngủ đã ghi nhận,sleep_score,sleep_score_17,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+lần cân gần nhất ghi nhận bao nhiêu nhé,weight_query,weight_query_09,synthetic_template_v21,weight_query,weight_query,water_consumed
+"ai ơi, phân tích xu hướng vận động gần đây",progress_analysis,progress_analysis_03,synthetic_template_v21,progress_analysis,progress_analysis,progress_analysis
+vui lòng cho biết: chỉ tiêu kcal hằng ngày,calorie_target,calorie_target_06,synthetic_template_v21,calorie_target,calorie_target,calorie_target
+"ai ơi, kế hoạch ăn uống đặt bao nhiêu kcal",calorie_target,calorie_target_10,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+xem giá trị bmi cá nhân với,bmi_query,bmi_query_06,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+"giúp mình nhé, tôi đã thức dậy vào thời điểm nào",sleep_waketime,sleep_waketime_15,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+thiết kế lịch trình cho ngày bận rộn?,daily_planning,daily_planning_15,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+"ai ơi, tổng mức tiêu hao calo bao gồm vận động",tdee_query,tdee_query_09,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+lên kế hoạch cân bằng học tập và nghỉ ngơi với,daily_planning,daily_planning_04,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+"trợ lý ơi, tôi hiện tại nặng bao nhiêu",weight_query,weight_query_06,synthetic_template_v21,weight_query,weight_query,weight_query
+tổng kcal đã nạp trong ngày nhé,calorie_consumed,calorie_consumed_01,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+giấc ngủ gần nhất bắt đầu lúc nào được không,sleep_bedtime,sleep_bedtime_10,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+vui lòng cho biết: hôm nay tôi đã đi bao nhiêu bước,activity_tracking,activity_tracking_00,synthetic_template_v21,activity_tracking,activity_tracking,activity_tracking
+tổng thời gian tập luyện hôm nay,activity_tracking,activity_tracking_08,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+"ai ơi, tôi đã thức dậy vào thời điểm nào",sleep_waketime,sleep_waketime_15,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+mình muốn biết: carbohydrate có chức năng gì,general_question,general_question_16,synthetic_template_v21,bmr_query,bmr_query,general_question
+mình muốn biết: tôi đã đi ngủ vào thời điểm nào,sleep_bedtime,sleep_bedtime_16,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+"ai ơi, tư vấn món ăn cho bữa sáng",meal_recommendation,meal_recommendation_04,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+"bạn ơi, tính bmr theo tuổi và thể trạng",bmr_query,bmr_query_18,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+"giúp mình nhé, bmi tính theo kg trên mét vuông là bao nhiêu",bmi_query,bmi_query_17,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+"trợ lý ơi, tìm giúp tôi món ăn giàu protein",meal_recommendation,meal_recommendation_17,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+"trợ lý ơi, lên kế hoạch cân bằng học tập và nghỉ ngơi",daily_planning,daily_planning_04,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+vui lòng cho biết: tính toán chỉ số bmi hiện tại,bmi_query,bmi_query_19,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+vui lòng cho biết: tôi đã ăn 50g bánh mì,food_logging,food_logging_08,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+"trợ lý ơi, sáng hôm nay tôi tỉnh dậy vào giờ nào",sleep_waketime,sleep_waketime_13,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+mình muốn biết: tính tdee cho tôi,tdee_query,tdee_query_01,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+cho mình hỏi: làm sao để hạn chế thức khuya,general_question,general_question_17,synthetic_template_v21,general_question,general_question,general_question
+phân tích xu hướng vận động gần đây,progress_analysis,progress_analysis_03,synthetic_template_v21,progress_analysis,progress_analysis,progress_analysis
+"ai ơi, tôi đã tiến bộ như thế nào",progress_analysis,progress_analysis_07,synthetic_template_v21,general_question,general_question,general_question
+nhờ bạn hỗ trợ: hôm nay tôi đã đi bao nhiêu bước,activity_tracking,activity_tracking_00,synthetic_template_v21,activity_tracking,activity_tracking,activity_tracking
+tính toán chỉ số bmi hiện tại?,bmi_query,bmi_query_19,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+mình cần biết: hôm nay đã ghi nhận bao nhiêu ml nước,water_consumed,water_consumed_12,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+tôi đã tiến bộ như thế nào được không,progress_analysis,progress_analysis_07,synthetic_template_v21,general_question,general_question,general_question
+"trợ lý ơi, bữa tối của tôi gồm đậu hũ và cơm",food_logging,food_logging_17,synthetic_template_v21,food_logging,food_logging,food_logging
+"ai ơi, carbohydrate có chức năng gì",general_question,general_question_16,synthetic_template_v21,bmr_query,bmr_query,general_question
+mình muốn biết: kiểm tra chỉ số chuyển hóa cơ bản,bmr_query,bmr_query_03,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+nhờ bạn hỗ trợ: tìm giúp tôi món ăn giàu protein,meal_recommendation,meal_recommendation_17,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+mình cần biết: nhật ký ghi nhận thời lượng ngủ bao nhiêu,sleep_duration,sleep_duration_13,synthetic_template_v21,sleep_duration,sleep_duration,sleep_duration
+mình cần biết: số kg hiện tại trong hồ sơ,weight_query,weight_query_08,synthetic_template_v21,weight_query,weight_query,weight_query
+"ai ơi, khoảng thời gian ngủ đêm qua là bao lâu",sleep_duration,sleep_duration_19,synthetic_template_v21,sleep_duration,sleep_duration,sleep_duration
+vui lòng cho biết: số ml nước còn lại trong kế hoạch,water_remaining,water_remaining_14,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+"bạn ơi, hôm nay tôi đã đi bao nhiêu bước",activity_tracking,activity_tracking_00,synthetic_template_v21,activity_tracking,activity_tracking,activity_tracking
+"bạn ơi, xem giá trị bmi cá nhân",bmi_query,bmi_query_06,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+cho mình hỏi: tổng thời gian tập luyện hôm nay,activity_tracking,activity_tracking_08,synthetic_template_v21,activity_tracking,daily_planning,daily_planning
+bữa tối của tôi gồm đậu hũ và cơm?,food_logging,food_logging_17,synthetic_template_v21,food_logging,food_logging,food_logging
+"bạn ơi, mức kcal cần đạt theo mục tiêu cân nặng",calorie_target,calorie_target_18,synthetic_template_v21,calorie_target,calorie_target,calorie_target
+nhờ bạn hỗ trợ: tổng mức tiêu hao calo bao gồm vận động,tdee_query,tdee_query_09,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+thiết kế lịch trình cho ngày bận rộn với,daily_planning,daily_planning_15,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+"trợ lý ơi, tôi đạt bao nhiêu điểm chất lượng giấc ngủ",sleep_score,sleep_score_14,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+tỷ lệ chuyển hóa cơ bản của tôi,bmr_query,bmr_query_11,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+"ai ơi, thiết kế lịch trình cho ngày bận rộn",daily_planning,daily_planning_15,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+tôi đã ăn 50g bánh mì với,food_logging,food_logging_08,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+cho mình hỏi: hôm nay tôi đã đi bao nhiêu bước,activity_tracking,activity_tracking_00,synthetic_template_v21,activity_tracking,activity_tracking,activity_tracking
+nhờ bạn hỗ trợ: xem giá trị bmi cá nhân,bmi_query,bmi_query_06,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+tìm giúp tôi món ăn giàu protein?,meal_recommendation,meal_recommendation_17,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+cho mình hỏi: tôi được bao nhiêu điểm ngủ tối qua,sleep_score,sleep_score_04,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+tính mức cân nặng dự kiến tuần sau?,weight_prediction,weight_prediction_11,synthetic_template_v21,weight_prediction,weight_prediction,weight_prediction
+vui lòng cho biết: làm thế nào để giảm căng thẳng,general_question,general_question_05,synthetic_template_v21,general_question,general_question,general_question
+tính toán chỉ số bmi hiện tại,bmi_query,bmi_query_19,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+"bạn ơi, tôi được bao nhiêu điểm ngủ tối qua",sleep_score,sleep_score_04,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+mình cần biết: carbohydrate có chức năng gì,general_question,general_question_16,synthetic_template_v21,bmr_query,bmr_query,general_question
+"bạn ơi, số kg hiện tại trong hồ sơ",weight_query,weight_query_08,synthetic_template_v21,weight_query,weight_query,weight_query
+"bạn ơi, tư vấn món ăn cho bữa sáng",meal_recommendation,meal_recommendation_04,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+"bạn ơi, tôi chưa đạt mục tiêu nước bao nhiêu ml",water_remaining,water_remaining_09,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+cho mình hỏi: khoảng thời gian ngủ đêm qua là bao lâu,sleep_duration,sleep_duration_19,synthetic_template_v21,sleep_duration,sleep_duration,sleep_duration
+cho mình hỏi: năng lượng tiêu hao theo mức vận động,tdee_query,tdee_query_06,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+lên kế hoạch cân bằng học tập và nghỉ ngơi,daily_planning,daily_planning_04,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+tính tdee cho tôi?,tdee_query,tdee_query_01,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+mình cần biết: giờ đi ngủ gần nhất của tôi,sleep_bedtime,sleep_bedtime_02,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+tối nay tôi ăn 150g cá hồi,food_logging,food_logging_03,synthetic_template_v21,food_logging,food_logging,food_logging
+nhờ bạn hỗ trợ: tôi chưa đạt mục tiêu nước bao nhiêu ml,water_remaining,water_remaining_09,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+"ai ơi, tính mức cân nặng dự kiến tuần sau",weight_prediction,weight_prediction_11,synthetic_template_v21,weight_prediction,weight_prediction,weight_prediction
+tính tdee cho tôi nhé,tdee_query,tdee_query_01,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+hỗ trợ mình: carbohydrate có chức năng gì,general_question,general_question_16,synthetic_template_v21,bmr_query,bmr_query,general_question
+vui lòng cho biết: tôi đã đi ngủ vào thời điểm nào,sleep_bedtime,sleep_bedtime_16,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+"trợ lý ơi, làm thế nào để giảm căng thẳng",general_question,general_question_05,synthetic_template_v21,general_question,general_question,general_question
+kiểm tra lượng nước đã ghi nhận?,water_consumed,water_consumed_03,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+nhờ bạn hỗ trợ: kiểm tra xu hướng thực hiện mục tiêu,progress_analysis,progress_analysis_18,synthetic_template_v21,progress_analysis,progress_analysis,progress_analysis
+vui lòng cho biết: có món gì phù hợp để duy trì cân nặng,meal_recommendation,meal_recommendation_15,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+phân tích xu hướng vận động gần đây nhé,progress_analysis,progress_analysis_03,synthetic_template_v21,progress_analysis,progress_analysis,progress_analysis
+mình cần biết: lên kế hoạch cân bằng học tập và nghỉ ngơi,daily_planning,daily_planning_04,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+tổng hoạt động thể chất hôm nay được không,activity_tracking,activity_tracking_03,synthetic_template_v21,activity_tracking,activity_tracking,activity_tracking
+vui lòng cho biết: phân tích xu hướng vận động gần đây,progress_analysis,progress_analysis_03,synthetic_template_v21,progress_analysis,progress_analysis,progress_analysis
+mình cần biết: tổng calo từ nhật ký ăn uống,calorie_consumed,calorie_consumed_07,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+tối nay tôi ăn 150g cá hồi được không,food_logging,food_logging_03,synthetic_template_v21,food_logging,food_logging,food_logging
+có món gì phù hợp để duy trì cân nặng?,meal_recommendation,meal_recommendation_15,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+tính bmr theo tuổi và thể trạng với,bmr_query,bmr_query_18,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+vui lòng cho biết: tính lượng calo tôi còn được phép ăn,calorie_remaining,calorie_remaining_05,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+cho mình hỏi: tôi đạt bao nhiêu điểm chất lượng giấc ngủ,sleep_score,sleep_score_14,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+giấc ngủ gần nhất bắt đầu lúc nào?,sleep_bedtime,sleep_bedtime_10,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+dự đoán trọng lượng dựa trên lịch sử nhé,weight_prediction,weight_prediction_09,synthetic_template_v21,weight_prediction,weight_prediction,progress_analysis
+mình muốn biết: làm thế nào để giảm căng thẳng,general_question,general_question_05,synthetic_template_v21,general_question,general_question,general_question
+vui lòng cho biết: lên kế hoạch cân bằng học tập và nghỉ ngơi,daily_planning,daily_planning_04,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+mình muốn biết: tìm giúp tôi món ăn giàu protein,meal_recommendation,meal_recommendation_17,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+số kg hiện tại trong hồ sơ?,weight_query,weight_query_08,synthetic_template_v21,weight_query,weight_query,weight_query
+tối nay tôi ăn 150g cá hồi?,food_logging,food_logging_03,synthetic_template_v21,food_logging,food_logging,food_logging
+hỗ trợ mình: hôm nay tôi đã đi bao nhiêu bước,activity_tracking,activity_tracking_00,synthetic_template_v21,activity_tracking,activity_tracking,activity_tracking
+mình muốn biết: chỉ tiêu kcal hằng ngày,calorie_target,calorie_target_06,synthetic_template_v21,calorie_target,calorie_target,calorie_target
+"ai ơi, tôi đã đi ngủ vào thời điểm nào",sleep_bedtime,sleep_bedtime_16,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+mình muốn biết: giấc ngủ gần nhất bắt đầu lúc nào,sleep_bedtime,sleep_bedtime_10,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+hỗ trợ mình: kế hoạch ăn uống đặt bao nhiêu kcal,calorie_target,calorie_target_10,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+tôi đã tiêu thụ bao nhiêu năng lượng nhé,calorie_consumed,calorie_consumed_02,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+giờ đi ngủ gần nhất của tôi với,sleep_bedtime,sleep_bedtime_02,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+cho mình hỏi: tính mức cân nặng dự kiến tuần sau,weight_prediction,weight_prediction_11,synthetic_template_v21,weight_prediction,weight_prediction,weight_prediction
+nhật ký ghi nhận thời lượng ngủ bao nhiêu với,sleep_duration,sleep_duration_13,synthetic_template_v21,sleep_duration,sleep_duration,sleep_duration
+"ai ơi, tối nay tôi ăn 150g cá hồi",food_logging,food_logging_03,synthetic_template_v21,food_logging,food_logging,food_logging
+hỗ trợ mình: có món gì phù hợp để duy trì cân nặng,meal_recommendation,meal_recommendation_15,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+"bạn ơi, tạo kế hoạch quản lý thời gian",daily_planning,daily_planning_16,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+cho mình hỏi: có món gì phù hợp để duy trì cân nặng,meal_recommendation,meal_recommendation_15,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+giờ đi ngủ gần nhất của tôi được không,sleep_bedtime,sleep_bedtime_02,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+"giúp mình nhé, có món gì phù hợp để duy trì cân nặng",meal_recommendation,meal_recommendation_15,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+tôi hiện tại nặng bao nhiêu?,weight_query,weight_query_06,synthetic_template_v21,weight_query,weight_query,weight_query
+"bạn ơi, tôi đã ăn 50g bánh mì",food_logging,food_logging_08,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+tôi đạt bao nhiêu điểm chất lượng giấc ngủ?,sleep_score,sleep_score_14,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+"bạn ơi, tôi đã thức dậy vào thời điểm nào",sleep_waketime,sleep_waketime_15,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+cho mình hỏi: sáng hôm nay tôi tỉnh dậy vào giờ nào,sleep_waketime,sleep_waketime_13,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+tôi còn bao nhiêu calo có thể sử dụng,calorie_remaining,calorie_remaining_19,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+mình cần biết: dự đoán trọng lượng dựa trên lịch sử,weight_prediction,weight_prediction_09,synthetic_template_v21,weight_prediction,weight_prediction,weight_prediction
+tính toán chỉ số bmi hiện tại với,bmi_query,bmi_query_19,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+"ai ơi, tổng calo từ nhật ký ăn uống",calorie_consumed,calorie_consumed_07,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+mình cần biết: kế hoạch ăn uống đặt bao nhiêu kcal,calorie_target,calorie_target_10,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+mình cần biết: kiểm tra mức điểm ngủ đã ghi nhận,sleep_score,sleep_score_17,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+"giúp mình nhé, chạy mô hình dự đoán cân nặng",weight_prediction,weight_prediction_05,synthetic_template_v21,weight_prediction,weight_prediction,weight_prediction
+"ai ơi, làm sao để hạn chế thức khuya",general_question,general_question_17,synthetic_template_v21,general_question,general_question,general_question
+tôi đã tiến bộ như thế nào với,progress_analysis,progress_analysis_07,synthetic_template_v21,general_question,general_question,general_question
+vui lòng cho biết: tỷ lệ chuyển hóa cơ bản của tôi,bmr_query,bmr_query_11,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+mình cần biết: kiểm tra xu hướng thực hiện mục tiêu,progress_analysis,progress_analysis_18,synthetic_template_v21,progress_analysis,progress_analysis,progress_analysis
+"ai ơi, nhật ký ghi nhận thời lượng ngủ bao nhiêu",sleep_duration,sleep_duration_13,synthetic_template_v21,sleep_duration,sleep_duration,sleep_duration
+mình cần biết: giấc ngủ gần nhất bắt đầu lúc nào,sleep_bedtime,sleep_bedtime_10,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+nhờ bạn hỗ trợ: sáng hôm nay tôi tỉnh dậy vào giờ nào,sleep_waketime,sleep_waketime_13,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+tôi đã thức dậy vào thời điểm nào?,sleep_waketime,sleep_waketime_15,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+kiểm tra lượng nước đã ghi nhận với,water_consumed,water_consumed_03,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+mình muốn biết: tạo kế hoạch quản lý thời gian,daily_planning,daily_planning_16,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+hỗ trợ mình: tính tdee cho tôi,tdee_query,tdee_query_01,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+tính tdee cho tôi được không,tdee_query,tdee_query_01,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+"giúp mình nhé, lên kế hoạch cân bằng học tập và nghỉ ngơi",daily_planning,daily_planning_04,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+"giúp mình nhé, tổng calo từ nhật ký ăn uống",calorie_consumed,calorie_consumed_07,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+"bạn ơi, tôi hiện tại nặng bao nhiêu",weight_query,weight_query_06,synthetic_template_v21,weight_query,weight_query,weight_query
+hỗ trợ mình: kiểm tra xu hướng thực hiện mục tiêu,progress_analysis,progress_analysis_18,synthetic_template_v21,progress_analysis,progress_analysis,progress_analysis
+dự đoán trọng lượng dựa trên lịch sử được không,weight_prediction,weight_prediction_09,synthetic_template_v21,weight_prediction,weight_prediction,progress_analysis
+nhờ bạn hỗ trợ: lượng nước còn thiếu trong ngày,water_remaining,water_remaining_04,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+vui lòng cho biết: tính bmr theo tuổi và thể trạng,bmr_query,bmr_query_18,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+tính mức cân nặng dự kiến tuần sau,weight_prediction,weight_prediction_11,synthetic_template_v21,weight_prediction,weight_prediction,weight_prediction
+nhờ bạn hỗ trợ: tính lượng calo tôi còn được phép ăn,calorie_remaining,calorie_remaining_05,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+nhờ bạn hỗ trợ: tôi hiện tại nặng bao nhiêu,weight_query,weight_query_06,synthetic_template_v21,weight_query,weight_query,weight_query
+số ml nước còn lại trong kế hoạch?,water_remaining,water_remaining_14,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+mình muốn biết: xem giá trị bmi cá nhân,bmi_query,bmi_query_06,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+"ai ơi, kiểm tra chỉ số chuyển hóa cơ bản",bmr_query,bmr_query_03,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+tôi được bao nhiêu điểm ngủ tối qua được không,sleep_score,sleep_score_04,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+mình muốn biết: tôi đã tiến bộ như thế nào,progress_analysis,progress_analysis_07,synthetic_template_v21,general_question,general_question,general_question
+tổng calo từ nhật ký ăn uống,calorie_consumed,calorie_consumed_07,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+"bạn ơi, tôi đã tiêu thụ bao nhiêu năng lượng",calorie_consumed,calorie_consumed_02,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+cho mình hỏi: tổng hoạt động thể chất hôm nay,activity_tracking,activity_tracking_03,synthetic_template_v21,activity_tracking,activity_tracking,activity_tracking
+"ai ơi, giấc ngủ gần nhất bắt đầu lúc nào",sleep_bedtime,sleep_bedtime_10,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+tính lượng calo tôi còn được phép ăn,calorie_remaining,calorie_remaining_05,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+"ai ơi, lên kế hoạch cân bằng học tập và nghỉ ngơi",daily_planning,daily_planning_04,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+cho mình hỏi: hôm nay đã ghi nhận bao nhiêu ml nước,water_consumed,water_consumed_12,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+tôi đã thức dậy vào thời điểm nào với,sleep_waketime,sleep_waketime_15,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+tôi đã đi ngủ vào thời điểm nào,sleep_bedtime,sleep_bedtime_16,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+tôi đã tiêu thụ bao nhiêu năng lượng?,calorie_consumed,calorie_consumed_02,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+"bạn ơi, tổng kcal đã nạp trong ngày",calorie_consumed,calorie_consumed_01,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+vui lòng cho biết: tổng hoạt động thể chất hôm nay,activity_tracking,activity_tracking_03,synthetic_template_v21,activity_tracking,activity_tracking,activity_tracking
+nhờ bạn hỗ trợ: khoảng thời gian ngủ đêm qua là bao lâu,sleep_duration,sleep_duration_19,synthetic_template_v21,sleep_duration,sleep_duration,sleep_duration
+"bạn ơi, carbohydrate có chức năng gì",general_question,general_question_16,synthetic_template_v21,bmr_query,bmr_query,general_question
+"bạn ơi, bmi tính theo kg trên mét vuông là bao nhiêu",bmi_query,bmi_query_17,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+mình muốn biết: kiểm tra mức điểm ngủ đã ghi nhận,sleep_score,sleep_score_17,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+"trợ lý ơi, tối nay tôi ăn 150g cá hồi",food_logging,food_logging_03,synthetic_template_v21,food_logging,food_logging,food_logging
+lần cân gần nhất ghi nhận bao nhiêu?,weight_query,weight_query_09,synthetic_template_v21,weight_query,weight_query,water_consumed
+tổng calo từ nhật ký ăn uống?,calorie_consumed,calorie_consumed_07,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+"trợ lý ơi, kế hoạch ăn uống đặt bao nhiêu kcal",calorie_target,calorie_target_10,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+cho mình hỏi: tính lượng calo tôi còn được phép ăn,calorie_remaining,calorie_remaining_05,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+khoảng thời gian ngủ đêm qua là bao lâu nhé,sleep_duration,sleep_duration_19,synthetic_template_v21,sleep_duration,sleep_duration,sleep_duration
+"giúp mình nhé, tôi chưa đạt mục tiêu nước bao nhiêu ml",water_remaining,water_remaining_09,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+"ai ơi, tỷ lệ chuyển hóa cơ bản của tôi",bmr_query,bmr_query_11,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+"trợ lý ơi, kiểm tra lượng nước đã ghi nhận",water_consumed,water_consumed_03,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+tôi đã ăn 50g bánh mì nhé,food_logging,food_logging_08,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+phần ngân sách dinh dưỡng chưa dùng nhé,calorie_remaining,calorie_remaining_17,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+tổng hoạt động thể chất hôm nay nhé,activity_tracking,activity_tracking_03,synthetic_template_v21,activity_tracking,activity_tracking,activity_tracking
+"giúp mình nhé, giấc ngủ gần đây kéo dài mấy giờ",sleep_duration,sleep_duration_11,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+"giúp mình nhé, tỷ lệ chuyển hóa cơ bản của tôi",bmr_query,bmr_query_11,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+"bạn ơi, tìm giúp tôi món ăn giàu protein",meal_recommendation,meal_recommendation_17,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+xem giá trị bmi cá nhân nhé,bmi_query,bmi_query_06,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+"bạn ơi, kiểm tra mức điểm ngủ đã ghi nhận",sleep_score,sleep_score_17,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+"giúp mình nhé, tối nay tôi ăn 150g cá hồi",food_logging,food_logging_03,synthetic_template_v21,food_logging,food_logging,food_logging
+"giúp mình nhé, giấc ngủ gần nhất bắt đầu lúc nào",sleep_bedtime,sleep_bedtime_10,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+hôm nay tôi đã đi bao nhiêu bước,activity_tracking,activity_tracking_00,synthetic_template_v21,activity_tracking,activity_tracking,activity_tracking
+sáng hôm nay tôi tỉnh dậy vào giờ nào nhé,sleep_waketime,sleep_waketime_13,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+hỗ trợ mình: tư vấn món ăn cho bữa sáng,meal_recommendation,meal_recommendation_04,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+có món gì phù hợp để duy trì cân nặng với,meal_recommendation,meal_recommendation_15,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+tính toán chỉ số bmi hiện tại nhé,bmi_query,bmi_query_19,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+mình muốn biết: có món gì phù hợp để duy trì cân nặng,meal_recommendation,meal_recommendation_15,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+vui lòng cho biết: tính mức cân nặng dự kiến tuần sau,weight_prediction,weight_prediction_11,synthetic_template_v21,weight_prediction,weight_prediction,weight_prediction
+"bạn ơi, thống kê nước đã uống hôm nay",water_consumed,water_consumed_07,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+"giúp mình nhé, kế hoạch ăn uống đặt bao nhiêu kcal",calorie_target,calorie_target_10,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+nhờ bạn hỗ trợ: năng lượng tiêu hao theo mức vận động,tdee_query,tdee_query_06,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+tôi được bao nhiêu điểm ngủ tối qua,sleep_score,sleep_score_04,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+tính tdee cho tôi với,tdee_query,tdee_query_01,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+tôi đã ăn 50g bánh mì,food_logging,food_logging_08,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+hỗ trợ mình: tổng thời gian tập luyện hôm nay,activity_tracking,activity_tracking_08,synthetic_template_v21,activity_tracking,daily_planning,daily_planning
+chạy mô hình dự đoán cân nặng nhé,weight_prediction,weight_prediction_05,synthetic_template_v21,weight_prediction,weight_prediction,weight_prediction
+bữa tối của tôi gồm đậu hũ và cơm nhé,food_logging,food_logging_17,synthetic_template_v21,food_logging,food_logging,food_logging
+nhờ bạn hỗ trợ: tính toán chỉ số bmi hiện tại,bmi_query,bmi_query_19,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+xem giá trị bmi cá nhân được không,bmi_query,bmi_query_06,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+hỗ trợ mình: lên kế hoạch cân bằng học tập và nghỉ ngơi,daily_planning,daily_planning_04,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+tạo kế hoạch quản lý thời gian với,daily_planning,daily_planning_16,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+carbohydrate có chức năng gì với,general_question,general_question_16,synthetic_template_v21,bmr_query,bmr_query,general_question
+"trợ lý ơi, số kg hiện tại trong hồ sơ",weight_query,weight_query_08,synthetic_template_v21,weight_query,weight_query,weight_query
+tổng hoạt động thể chất hôm nay,activity_tracking,activity_tracking_03,synthetic_template_v21,activity_tracking,activity_tracking,activity_tracking
+cho mình hỏi: tôi còn bao nhiêu calo có thể sử dụng,calorie_remaining,calorie_remaining_19,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+carbohydrate có chức năng gì,general_question,general_question_16,synthetic_template_v21,bmr_query,bmr_query,general_question
+kiểm tra lượng nước đã ghi nhận được không,water_consumed,water_consumed_03,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+nhờ bạn hỗ trợ: phần ngân sách dinh dưỡng chưa dùng,calorie_remaining,calorie_remaining_17,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+khoảng thời gian ngủ đêm qua là bao lâu?,sleep_duration,sleep_duration_19,synthetic_template_v21,sleep_duration,sleep_duration,sleep_duration
+sáng hôm nay tôi tỉnh dậy vào giờ nào được không,sleep_waketime,sleep_waketime_13,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+lần gần nhất tôi dậy vào mấy giờ với,sleep_waketime,sleep_waketime_18,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+hỗ trợ mình: giấc ngủ gần nhất bắt đầu lúc nào,sleep_bedtime,sleep_bedtime_10,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+hỗ trợ mình: giờ đi ngủ gần nhất của tôi,sleep_bedtime,sleep_bedtime_02,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+mình muốn biết: lần gần nhất tôi dậy vào mấy giờ,sleep_waketime,sleep_waketime_18,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+"trợ lý ơi, tổng calo từ nhật ký ăn uống",calorie_consumed,calorie_consumed_07,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+hỗ trợ mình: tôi đạt bao nhiêu điểm chất lượng giấc ngủ,sleep_score,sleep_score_14,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+"giúp mình nhé, tư vấn món ăn cho bữa sáng",meal_recommendation,meal_recommendation_04,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+tìm giúp tôi món ăn giàu protein với,meal_recommendation,meal_recommendation_17,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+mình muốn biết: tôi đã tiêu thụ bao nhiêu năng lượng,calorie_consumed,calorie_consumed_02,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+kế hoạch ăn uống đặt bao nhiêu kcal được không,calorie_target,calorie_target_10,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+"trợ lý ơi, hôm nay đã ghi nhận bao nhiêu ml nước",water_consumed,water_consumed_12,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+tôi chưa đạt mục tiêu nước bao nhiêu ml được không,water_remaining,water_remaining_09,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+"trợ lý ơi, bmi tính theo kg trên mét vuông là bao nhiêu",bmi_query,bmi_query_17,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+"bạn ơi, kiểm tra chỉ số chuyển hóa cơ bản",bmr_query,bmr_query_03,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+cho mình hỏi: giờ đi ngủ gần nhất của tôi,sleep_bedtime,sleep_bedtime_02,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+giấc ngủ gần nhất bắt đầu lúc nào,sleep_bedtime,sleep_bedtime_10,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+"trợ lý ơi, kiểm tra chỉ số chuyển hóa cơ bản",bmr_query,bmr_query_03,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+kiểm tra chỉ số chuyển hóa cơ bản nhé,bmr_query,bmr_query_03,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+"giúp mình nhé, tôi đã tiến bộ như thế nào",progress_analysis,progress_analysis_07,synthetic_template_v21,general_question,general_question,general_question
+cho mình hỏi: tỷ lệ chuyển hóa cơ bản của tôi,bmr_query,bmr_query_11,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+mình cần biết: số ml nước còn lại trong kế hoạch,water_remaining,water_remaining_14,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+"giúp mình nhé, tính toán chỉ số bmi hiện tại",bmi_query,bmi_query_19,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+mình muốn biết: tôi đã ăn 50g bánh mì,food_logging,food_logging_08,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+"giúp mình nhé, số kg hiện tại trong hồ sơ",weight_query,weight_query_08,synthetic_template_v21,weight_query,weight_query,weight_query
+mình muốn biết: tính mức cân nặng dự kiến tuần sau,weight_prediction,weight_prediction_11,synthetic_template_v21,weight_prediction,weight_prediction,weight_prediction
+cho mình hỏi: dự đoán trọng lượng dựa trên lịch sử,weight_prediction,weight_prediction_09,synthetic_template_v21,weight_prediction,weight_prediction,weight_prediction
+"bạn ơi, giấc ngủ gần đây kéo dài mấy giờ",sleep_duration,sleep_duration_11,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+giấc ngủ gần đây kéo dài mấy giờ nhé,sleep_duration,sleep_duration_11,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+tính bmr theo tuổi và thể trạng nhé,bmr_query,bmr_query_18,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+"giúp mình nhé, tổng hoạt động thể chất hôm nay",activity_tracking,activity_tracking_03,synthetic_template_v21,activity_tracking,activity_tracking,activity_tracking
+tôi hiện tại nặng bao nhiêu được không,weight_query,weight_query_06,synthetic_template_v21,weight_query,weight_query,weight_query
+"ai ơi, tổng hoạt động thể chất hôm nay",activity_tracking,activity_tracking_03,synthetic_template_v21,activity_tracking,activity_tracking,activity_tracking
+mình muốn biết: tổng hoạt động thể chất hôm nay,activity_tracking,activity_tracking_03,synthetic_template_v21,activity_tracking,activity_tracking,activity_tracking
+nhờ bạn hỗ trợ: tối nay tôi ăn 150g cá hồi,food_logging,food_logging_03,synthetic_template_v21,food_logging,food_logging,food_logging
+mình muốn biết: tổng kcal đã nạp trong ngày,calorie_consumed,calorie_consumed_01,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+tôi chưa đạt mục tiêu nước bao nhiêu ml nhé,water_remaining,water_remaining_09,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+hỗ trợ mình: khoảng thời gian ngủ đêm qua là bao lâu,sleep_duration,sleep_duration_19,synthetic_template_v21,sleep_duration,sleep_duration,sleep_duration
+hôm nay đã ghi nhận bao nhiêu ml nước nhé,water_consumed,water_consumed_12,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+mình cần biết: chạy mô hình dự đoán cân nặng,weight_prediction,weight_prediction_05,synthetic_template_v21,weight_prediction,weight_prediction,weight_prediction
+mình muốn biết: tổng calo từ nhật ký ăn uống,calorie_consumed,calorie_consumed_07,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+"giúp mình nhé, kiểm tra mức điểm ngủ đã ghi nhận",sleep_score,sleep_score_17,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+"giúp mình nhé, lượng nước còn thiếu trong ngày",water_remaining,water_remaining_04,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+kiểm tra mức điểm ngủ đã ghi nhận được không,sleep_score,sleep_score_17,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+tổng kcal đã nạp trong ngày được không,calorie_consumed,calorie_consumed_01,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+vui lòng cho biết: năng lượng tiêu hao theo mức vận động,tdee_query,tdee_query_06,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+năng lượng tiêu hao theo mức vận động nhé,tdee_query,tdee_query_06,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+hỗ trợ mình: tổng mức tiêu hao calo bao gồm vận động,tdee_query,tdee_query_09,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+làm thế nào để giảm căng thẳng nhé,general_question,general_question_05,synthetic_template_v21,general_question,general_question,general_question
+hỗ trợ mình: mức kcal cần đạt theo mục tiêu cân nặng,calorie_target,calorie_target_18,synthetic_template_v21,calorie_target,calorie_target,calorie_target
+có món gì phù hợp để duy trì cân nặng được không,meal_recommendation,meal_recommendation_15,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+vui lòng cho biết: bữa tối của tôi gồm đậu hũ và cơm,food_logging,food_logging_17,synthetic_template_v21,food_logging,food_logging,food_logging
+tổng mức tiêu hao calo bao gồm vận động,tdee_query,tdee_query_09,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+nhờ bạn hỗ trợ: tổng hoạt động thể chất hôm nay,activity_tracking,activity_tracking_03,synthetic_template_v21,activity_tracking,activity_tracking,activity_tracking
+hỗ trợ mình: tổng hoạt động thể chất hôm nay,activity_tracking,activity_tracking_03,synthetic_template_v21,activity_tracking,activity_tracking,activity_tracking
+"trợ lý ơi, tôi đã thức dậy vào thời điểm nào",sleep_waketime,sleep_waketime_15,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+chỉ tiêu kcal hằng ngày với,calorie_target,calorie_target_06,synthetic_template_v21,calorie_target,calorie_target,calorie_target
+cho mình hỏi: tôi đã tiến bộ như thế nào,progress_analysis,progress_analysis_07,synthetic_template_v21,general_question,general_question,general_question
+mình cần biết: tôi đã tiến bộ như thế nào,progress_analysis,progress_analysis_07,synthetic_template_v21,general_question,general_question,general_question
+"ai ơi, tôi chưa đạt mục tiêu nước bao nhiêu ml",water_remaining,water_remaining_09,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+carbohydrate có chức năng gì được không,general_question,general_question_16,synthetic_template_v21,bmr_query,bmr_query,general_question
+"bạn ơi, phần ngân sách dinh dưỡng chưa dùng",calorie_remaining,calorie_remaining_17,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+mình muốn biết: giờ đi ngủ gần nhất của tôi,sleep_bedtime,sleep_bedtime_02,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+mình muốn biết: phân tích xu hướng vận động gần đây,progress_analysis,progress_analysis_03,synthetic_template_v21,progress_analysis,progress_analysis,progress_analysis
+"trợ lý ơi, có món gì phù hợp để duy trì cân nặng",meal_recommendation,meal_recommendation_15,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+cho mình hỏi: tôi đã ăn 50g bánh mì,food_logging,food_logging_08,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+nhờ bạn hỗ trợ: giấc ngủ gần nhất bắt đầu lúc nào,sleep_bedtime,sleep_bedtime_10,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+tổng thời gian tập luyện hôm nay được không,activity_tracking,activity_tracking_08,synthetic_template_v21,activity_tracking,daily_planning,daily_planning
+"ai ơi, chỉ tiêu kcal hằng ngày",calorie_target,calorie_target_06,synthetic_template_v21,calorie_target,calorie_target,calorie_target
+mình cần biết: tổng thời gian tập luyện hôm nay,activity_tracking,activity_tracking_08,synthetic_template_v21,activity_tracking,daily_planning,daily_planning
+"bạn ơi, tối nay tôi ăn 150g cá hồi",food_logging,food_logging_03,synthetic_template_v21,food_logging,food_logging,food_logging
+tính lượng calo tôi còn được phép ăn?,calorie_remaining,calorie_remaining_05,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+vui lòng cho biết: kiểm tra mức điểm ngủ đã ghi nhận,sleep_score,sleep_score_17,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+cho mình hỏi: lượng nước còn thiếu trong ngày,water_remaining,water_remaining_04,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+số kg hiện tại trong hồ sơ,weight_query,weight_query_08,synthetic_template_v21,weight_query,weight_query,weight_query
+mình cần biết: tôi đã đi ngủ vào thời điểm nào,sleep_bedtime,sleep_bedtime_16,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+hỗ trợ mình: tối nay tôi ăn 150g cá hồi,food_logging,food_logging_03,synthetic_template_v21,food_logging,food_logging,food_logging
+thống kê nước đã uống hôm nay được không,water_consumed,water_consumed_07,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+cho mình hỏi: giấc ngủ gần nhất bắt đầu lúc nào,sleep_bedtime,sleep_bedtime_10,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+phần ngân sách dinh dưỡng chưa dùng với,calorie_remaining,calorie_remaining_17,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+chỉ tiêu kcal hằng ngày?,calorie_target,calorie_target_06,synthetic_template_v21,calorie_target,calorie_target,calorie_target
+cho mình hỏi: tính bmr theo tuổi và thể trạng,bmr_query,bmr_query_18,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+cho mình hỏi: tôi đã đi ngủ vào thời điểm nào,sleep_bedtime,sleep_bedtime_16,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+hỗ trợ mình: tìm giúp tôi món ăn giàu protein,meal_recommendation,meal_recommendation_17,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+mình muốn biết: tổng mức tiêu hao calo bao gồm vận động,tdee_query,tdee_query_09,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+"trợ lý ơi, thiết kế lịch trình cho ngày bận rộn",daily_planning,daily_planning_15,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+nhờ bạn hỗ trợ: tôi còn bao nhiêu calo có thể sử dụng,calorie_remaining,calorie_remaining_19,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+mình cần biết: tôi chưa đạt mục tiêu nước bao nhiêu ml,water_remaining,water_remaining_09,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+nhờ bạn hỗ trợ: tư vấn món ăn cho bữa sáng,meal_recommendation,meal_recommendation_04,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+hôm nay đã ghi nhận bao nhiêu ml nước với,water_consumed,water_consumed_12,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+nhờ bạn hỗ trợ: tôi đã tiêu thụ bao nhiêu năng lượng,calorie_consumed,calorie_consumed_02,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+bmi tính theo kg trên mét vuông là bao nhiêu được không,bmi_query,bmi_query_17,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+tôi hiện tại nặng bao nhiêu nhé,weight_query,weight_query_06,synthetic_template_v21,weight_query,weight_query,weight_query
+hỗ trợ mình: giấc ngủ gần đây kéo dài mấy giờ,sleep_duration,sleep_duration_11,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+mình muốn biết: thiết kế lịch trình cho ngày bận rộn,daily_planning,daily_planning_15,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+tính toán chỉ số bmi hiện tại được không,bmi_query,bmi_query_19,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+khoảng thời gian ngủ đêm qua là bao lâu với,sleep_duration,sleep_duration_19,synthetic_template_v21,sleep_duration,sleep_duration,sleep_duration
+hỗ trợ mình: phần ngân sách dinh dưỡng chưa dùng,calorie_remaining,calorie_remaining_17,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+tạo kế hoạch quản lý thời gian nhé,daily_planning,daily_planning_16,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+nhờ bạn hỗ trợ: lần gần nhất tôi dậy vào mấy giờ,sleep_waketime,sleep_waketime_18,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+vui lòng cho biết: khoảng thời gian ngủ đêm qua là bao lâu,sleep_duration,sleep_duration_19,synthetic_template_v21,sleep_duration,sleep_duration,sleep_duration
+cho mình hỏi: kế hoạch ăn uống đặt bao nhiêu kcal,calorie_target,calorie_target_10,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+bmi tính theo kg trên mét vuông là bao nhiêu nhé,bmi_query,bmi_query_17,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+lượng nước còn thiếu trong ngày được không,water_remaining,water_remaining_04,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+tính bmr theo tuổi và thể trạng?,bmr_query,bmr_query_18,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+nhờ bạn hỗ trợ: tính bmr theo tuổi và thể trạng,bmr_query,bmr_query_18,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+vui lòng cho biết: kiểm tra lượng nước đã ghi nhận,water_consumed,water_consumed_03,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+vui lòng cho biết: tạo kế hoạch quản lý thời gian,daily_planning,daily_planning_16,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+hỗ trợ mình: chỉ tiêu kcal hằng ngày,calorie_target,calorie_target_06,synthetic_template_v21,calorie_target,calorie_target,calorie_target
+tổng thời gian tập luyện hôm nay nhé,activity_tracking,activity_tracking_08,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+"ai ơi, tôi hiện tại nặng bao nhiêu",weight_query,weight_query_06,synthetic_template_v21,weight_query,weight_query,weight_query
+mình cần biết: tôi được bao nhiêu điểm ngủ tối qua,sleep_score,sleep_score_04,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+vui lòng cho biết: số kg hiện tại trong hồ sơ,weight_query,weight_query_08,synthetic_template_v21,weight_query,weight_query,weight_query
+mình cần biết: làm sao để hạn chế thức khuya,general_question,general_question_17,synthetic_template_v21,general_question,general_question,general_question
+giấc ngủ gần nhất bắt đầu lúc nào nhé,sleep_bedtime,sleep_bedtime_10,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+mình muốn biết: tỷ lệ chuyển hóa cơ bản của tôi,bmr_query,bmr_query_11,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+nhờ bạn hỗ trợ: tạo kế hoạch quản lý thời gian,daily_planning,daily_planning_16,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+năng lượng tiêu hao theo mức vận động với,tdee_query,tdee_query_06,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+hỗ trợ mình: tỷ lệ chuyển hóa cơ bản của tôi,bmr_query,bmr_query_11,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+kế hoạch ăn uống đặt bao nhiêu kcal nhé,calorie_target,calorie_target_10,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+"bạn ơi, tính mức cân nặng dự kiến tuần sau",weight_prediction,weight_prediction_11,synthetic_template_v21,weight_prediction,weight_prediction,weight_prediction
+"bạn ơi, lần gần nhất tôi dậy vào mấy giờ",sleep_waketime,sleep_waketime_18,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+"giúp mình nhé, xem giá trị bmi cá nhân",bmi_query,bmi_query_06,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+vui lòng cho biết: tôi chưa đạt mục tiêu nước bao nhiêu ml,water_remaining,water_remaining_09,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+tạo kế hoạch quản lý thời gian?,daily_planning,daily_planning_16,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+nhờ bạn hỗ trợ: tôi đã ăn 50g bánh mì,food_logging,food_logging_08,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+cho mình hỏi: tôi đã thức dậy vào thời điểm nào,sleep_waketime,sleep_waketime_15,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+cho mình hỏi: tổng calo từ nhật ký ăn uống,calorie_consumed,calorie_consumed_07,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+vui lòng cho biết: tổng mức tiêu hao calo bao gồm vận động,tdee_query,tdee_query_09,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+hỗ trợ mình: tôi được bao nhiêu điểm ngủ tối qua,sleep_score,sleep_score_04,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+nhờ bạn hỗ trợ: tính mức cân nặng dự kiến tuần sau,weight_prediction,weight_prediction_11,synthetic_template_v21,weight_prediction,weight_prediction,weight_prediction
+cho mình hỏi: số ml nước còn lại trong kế hoạch,water_remaining,water_remaining_14,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+làm sao để hạn chế thức khuya với,general_question,general_question_17,synthetic_template_v21,general_question,general_question,general_question
+mức kcal cần đạt theo mục tiêu cân nặng?,calorie_target,calorie_target_18,synthetic_template_v21,calorie_target,calorie_target,calorie_target
+tôi đạt bao nhiêu điểm chất lượng giấc ngủ được không,sleep_score,sleep_score_14,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+lên kế hoạch cân bằng học tập và nghỉ ngơi được không,daily_planning,daily_planning_04,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+vui lòng cho biết: tìm giúp tôi món ăn giàu protein,meal_recommendation,meal_recommendation_17,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+lên kế hoạch cân bằng học tập và nghỉ ngơi?,daily_planning,daily_planning_04,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+hỗ trợ mình: tôi đã ăn 50g bánh mì,food_logging,food_logging_08,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+mình muốn biết: bmi tính theo kg trên mét vuông là bao nhiêu,bmi_query,bmi_query_17,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+"trợ lý ơi, tôi đã ăn 50g bánh mì",food_logging,food_logging_08,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+làm sao để hạn chế thức khuya?,general_question,general_question_17,synthetic_template_v21,general_question,general_question,general_question
+vui lòng cho biết: tôi đã tiến bộ như thế nào,progress_analysis,progress_analysis_07,synthetic_template_v21,general_question,general_question,general_question
+nhật ký ghi nhận thời lượng ngủ bao nhiêu được không,sleep_duration,sleep_duration_13,synthetic_template_v21,sleep_duration,sleep_duration,sleep_duration
+vui lòng cho biết: kế hoạch ăn uống đặt bao nhiêu kcal,calorie_target,calorie_target_10,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+"bạn ơi, tôi còn bao nhiêu calo có thể sử dụng",calorie_remaining,calorie_remaining_19,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+mình muốn biết: số kg hiện tại trong hồ sơ,weight_query,weight_query_08,synthetic_template_v21,weight_query,weight_query,weight_query
+"bạn ơi, kiểm tra lượng nước đã ghi nhận",water_consumed,water_consumed_03,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+"ai ơi, tính bmr theo tuổi và thể trạng",bmr_query,bmr_query_18,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+"bạn ơi, lần cân gần nhất ghi nhận bao nhiêu",weight_query,weight_query_09,synthetic_template_v21,weight_query,weight_query,water_consumed
+mình cần biết: xem giá trị bmi cá nhân,bmi_query,bmi_query_06,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+"ai ơi, tính tdee cho tôi",tdee_query,tdee_query_01,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+cho mình hỏi: chỉ tiêu kcal hằng ngày,calorie_target,calorie_target_06,synthetic_template_v21,calorie_target,calorie_target,calorie_target
+cho mình hỏi: giấc ngủ gần đây kéo dài mấy giờ,sleep_duration,sleep_duration_11,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+hỗ trợ mình: kiểm tra chỉ số chuyển hóa cơ bản,bmr_query,bmr_query_03,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+có món gì phù hợp để duy trì cân nặng,meal_recommendation,meal_recommendation_15,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+cho mình hỏi: kiểm tra xu hướng thực hiện mục tiêu,progress_analysis,progress_analysis_18,synthetic_template_v21,progress_analysis,progress_analysis,progress_analysis
+hỗ trợ mình: kiểm tra mức điểm ngủ đã ghi nhận,sleep_score,sleep_score_17,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+vui lòng cho biết: lượng nước còn thiếu trong ngày,water_remaining,water_remaining_04,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+hỗ trợ mình: số ml nước còn lại trong kế hoạch,water_remaining,water_remaining_14,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+nhờ bạn hỗ trợ: tổng kcal đã nạp trong ngày,calorie_consumed,calorie_consumed_01,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+tổng calo từ nhật ký ăn uống với,calorie_consumed,calorie_consumed_07,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+tạo kế hoạch quản lý thời gian được không,daily_planning,daily_planning_16,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+tối nay tôi ăn 150g cá hồi nhé,food_logging,food_logging_03,synthetic_template_v21,food_logging,food_logging,food_logging
+tôi hiện tại nặng bao nhiêu,weight_query,weight_query_06,synthetic_template_v21,weight_query,weight_query,weight_query
+"ai ơi, tôi đã tiêu thụ bao nhiêu năng lượng",calorie_consumed,calorie_consumed_02,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+tỷ lệ chuyển hóa cơ bản của tôi được không,bmr_query,bmr_query_11,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+"bạn ơi, tổng mức tiêu hao calo bao gồm vận động",tdee_query,tdee_query_09,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+bmi tính theo kg trên mét vuông là bao nhiêu với,bmi_query,bmi_query_17,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+bữa tối của tôi gồm đậu hũ và cơm được không,food_logging,food_logging_17,synthetic_template_v21,food_logging,food_logging,food_logging
+dự đoán trọng lượng dựa trên lịch sử,weight_prediction,weight_prediction_09,synthetic_template_v21,weight_prediction,weight_prediction,progress_analysis
+tổng calo từ nhật ký ăn uống được không,calorie_consumed,calorie_consumed_07,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+"trợ lý ơi, phân tích xu hướng vận động gần đây",progress_analysis,progress_analysis_03,synthetic_template_v21,progress_analysis,progress_analysis,progress_analysis
+"bạn ơi, làm thế nào để giảm căng thẳng",general_question,general_question_05,synthetic_template_v21,general_question,general_question,general_question
+"trợ lý ơi, tính mức cân nặng dự kiến tuần sau",weight_prediction,weight_prediction_11,synthetic_template_v21,weight_prediction,weight_prediction,weight_prediction
+vui lòng cho biết: tối nay tôi ăn 150g cá hồi,food_logging,food_logging_03,synthetic_template_v21,food_logging,food_logging,food_logging
+"trợ lý ơi, tổng hoạt động thể chất hôm nay",activity_tracking,activity_tracking_03,synthetic_template_v21,activity_tracking,activity_tracking,activity_tracking
+chạy mô hình dự đoán cân nặng,weight_prediction,weight_prediction_05,synthetic_template_v21,weight_prediction,weight_prediction,weight_prediction
+cho mình hỏi: tổng mức tiêu hao calo bao gồm vận động,tdee_query,tdee_query_09,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+"giúp mình nhé, thống kê nước đã uống hôm nay",water_consumed,water_consumed_07,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+có món gì phù hợp để duy trì cân nặng nhé,meal_recommendation,meal_recommendation_15,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+mình muốn biết: dự đoán trọng lượng dựa trên lịch sử,weight_prediction,weight_prediction_09,synthetic_template_v21,weight_prediction,weight_prediction,weight_prediction
+mình cần biết: hôm nay tôi đã đi bao nhiêu bước,activity_tracking,activity_tracking_00,synthetic_template_v21,activity_tracking,activity_tracking,activity_tracking
+vui lòng cho biết: tôi đã tiêu thụ bao nhiêu năng lượng,calorie_consumed,calorie_consumed_02,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+cho mình hỏi: mức kcal cần đạt theo mục tiêu cân nặng,calorie_target,calorie_target_18,synthetic_template_v21,calorie_target,calorie_target,calorie_target
+hôm nay đã ghi nhận bao nhiêu ml nước,water_consumed,water_consumed_12,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+kiểm tra mức điểm ngủ đã ghi nhận nhé,sleep_score,sleep_score_17,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+"bạn ơi, năng lượng tiêu hao theo mức vận động",tdee_query,tdee_query_06,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+"trợ lý ơi, tôi chưa đạt mục tiêu nước bao nhiêu ml",water_remaining,water_remaining_09,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+hỗ trợ mình: tổng calo từ nhật ký ăn uống,calorie_consumed,calorie_consumed_07,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+"bạn ơi, thiết kế lịch trình cho ngày bận rộn",daily_planning,daily_planning_15,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+khoảng thời gian ngủ đêm qua là bao lâu được không,sleep_duration,sleep_duration_19,synthetic_template_v21,sleep_duration,sleep_duration,sleep_duration
+"ai ơi, hôm nay tôi đã đi bao nhiêu bước",activity_tracking,activity_tracking_00,synthetic_template_v21,activity_tracking,activity_tracking,activity_tracking
+kiểm tra chỉ số chuyển hóa cơ bản được không,bmr_query,bmr_query_03,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+"bạn ơi, bữa tối của tôi gồm đậu hũ và cơm",food_logging,food_logging_17,synthetic_template_v21,food_logging,food_logging,food_logging
+kế hoạch ăn uống đặt bao nhiêu kcal?,calorie_target,calorie_target_10,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+tôi đạt bao nhiêu điểm chất lượng giấc ngủ nhé,sleep_score,sleep_score_14,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+vui lòng cho biết: lần cân gần nhất ghi nhận bao nhiêu,weight_query,weight_query_09,synthetic_template_v21,weight_query,weight_query,water_consumed
+"ai ơi, tôi còn bao nhiêu calo có thể sử dụng",calorie_remaining,calorie_remaining_19,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+kiểm tra chỉ số chuyển hóa cơ bản,bmr_query,bmr_query_03,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+"giúp mình nhé, nhật ký ghi nhận thời lượng ngủ bao nhiêu",sleep_duration,sleep_duration_13,synthetic_template_v21,sleep_duration,sleep_duration,sleep_duration
+tính lượng calo tôi còn được phép ăn với,calorie_remaining,calorie_remaining_05,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+mình cần biết: thiết kế lịch trình cho ngày bận rộn,daily_planning,daily_planning_15,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+"bạn ơi, tính tdee cho tôi",tdee_query,tdee_query_01,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+sáng hôm nay tôi tỉnh dậy vào giờ nào?,sleep_waketime,sleep_waketime_13,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+mình muốn biết: kiểm tra lượng nước đã ghi nhận,water_consumed,water_consumed_03,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+"bạn ơi, tôi đạt bao nhiêu điểm chất lượng giấc ngủ",sleep_score,sleep_score_14,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+"trợ lý ơi, dự đoán trọng lượng dựa trên lịch sử",weight_prediction,weight_prediction_09,synthetic_template_v21,weight_prediction,weight_prediction,weight_prediction
+"bạn ơi, giờ đi ngủ gần nhất của tôi",sleep_bedtime,sleep_bedtime_02,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+mình muốn biết: lần cân gần nhất ghi nhận bao nhiêu,weight_query,weight_query_09,synthetic_template_v21,weight_query,weight_query,water_consumed
+cho mình hỏi: xem giá trị bmi cá nhân,bmi_query,bmi_query_06,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+"giúp mình nhé, dự đoán trọng lượng dựa trên lịch sử",weight_prediction,weight_prediction_09,synthetic_template_v21,weight_prediction,weight_prediction,weight_prediction
+tổng kcal đã nạp trong ngày,calorie_consumed,calorie_consumed_01,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+"ai ơi, lần gần nhất tôi dậy vào mấy giờ",sleep_waketime,sleep_waketime_18,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+hỗ trợ mình: tổng kcal đã nạp trong ngày,calorie_consumed,calorie_consumed_01,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+tổng hoạt động thể chất hôm nay với,activity_tracking,activity_tracking_03,synthetic_template_v21,activity_tracking,activity_tracking,activity_tracking
+nhờ bạn hỗ trợ: giờ đi ngủ gần nhất của tôi,sleep_bedtime,sleep_bedtime_02,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+vui lòng cho biết: bmi tính theo kg trên mét vuông là bao nhiêu,bmi_query,bmi_query_17,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+vui lòng cho biết: tôi hiện tại nặng bao nhiêu,weight_query,weight_query_06,synthetic_template_v21,weight_query,weight_query,weight_query
+"ai ơi, hôm nay đã ghi nhận bao nhiêu ml nước",water_consumed,water_consumed_12,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+giờ đi ngủ gần nhất của tôi?,sleep_bedtime,sleep_bedtime_02,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+"trợ lý ơi, tôi được bao nhiêu điểm ngủ tối qua",sleep_score,sleep_score_04,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+phân tích xu hướng vận động gần đây được không,progress_analysis,progress_analysis_03,synthetic_template_v21,progress_analysis,progress_analysis,progress_analysis
+thiết kế lịch trình cho ngày bận rộn,daily_planning,daily_planning_15,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+"ai ơi, tôi đạt bao nhiêu điểm chất lượng giấc ngủ",sleep_score,sleep_score_14,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+mình cần biết: chỉ tiêu kcal hằng ngày,calorie_target,calorie_target_06,synthetic_template_v21,calorie_target,calorie_target,calorie_target
+"giúp mình nhé, tổng thời gian tập luyện hôm nay",activity_tracking,activity_tracking_08,synthetic_template_v21,activity_tracking,daily_planning,daily_planning
+vui lòng cho biết: tính tdee cho tôi,tdee_query,tdee_query_01,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+mình muốn biết: tư vấn món ăn cho bữa sáng,meal_recommendation,meal_recommendation_04,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+cho mình hỏi: chạy mô hình dự đoán cân nặng,weight_prediction,weight_prediction_05,synthetic_template_v21,weight_prediction,weight_prediction,weight_prediction
+làm thế nào để giảm căng thẳng,general_question,general_question_05,synthetic_template_v21,general_question,general_question,general_question
+"giúp mình nhé, chỉ tiêu kcal hằng ngày",calorie_target,calorie_target_06,synthetic_template_v21,calorie_target,calorie_target,calorie_target
+hôm nay tôi đã đi bao nhiêu bước?,activity_tracking,activity_tracking_00,synthetic_template_v21,activity_tracking,activity_tracking,activity_tracking
+"trợ lý ơi, lần cân gần nhất ghi nhận bao nhiêu",weight_query,weight_query_09,synthetic_template_v21,weight_query,weight_query,water_consumed
+"bạn ơi, làm sao để hạn chế thức khuya",general_question,general_question_17,synthetic_template_v21,general_question,general_question,general_question
+phân tích xu hướng vận động gần đây với,progress_analysis,progress_analysis_03,synthetic_template_v21,progress_analysis,progress_analysis,progress_analysis
+cho mình hỏi: tôi hiện tại nặng bao nhiêu,weight_query,weight_query_06,synthetic_template_v21,weight_query,weight_query,weight_query
+nhờ bạn hỗ trợ: thống kê nước đã uống hôm nay,water_consumed,water_consumed_07,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+"bạn ơi, sáng hôm nay tôi tỉnh dậy vào giờ nào",sleep_waketime,sleep_waketime_13,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+"trợ lý ơi, phần ngân sách dinh dưỡng chưa dùng",calorie_remaining,calorie_remaining_17,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+lượng nước còn thiếu trong ngày nhé,water_remaining,water_remaining_04,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+"giúp mình nhé, tính mức cân nặng dự kiến tuần sau",weight_prediction,weight_prediction_11,synthetic_template_v21,weight_prediction,weight_prediction,weight_prediction
+"bạn ơi, tôi đã đi ngủ vào thời điểm nào",sleep_bedtime,sleep_bedtime_16,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+số kg hiện tại trong hồ sơ với,weight_query,weight_query_08,synthetic_template_v21,weight_query,weight_query,weight_query
+hỗ trợ mình: lần cân gần nhất ghi nhận bao nhiêu,weight_query,weight_query_09,synthetic_template_v21,weight_query,weight_query,water_consumed
+"trợ lý ơi, nhật ký ghi nhận thời lượng ngủ bao nhiêu",sleep_duration,sleep_duration_13,synthetic_template_v21,sleep_duration,sleep_duration,sleep_duration
+cho mình hỏi: số kg hiện tại trong hồ sơ,weight_query,weight_query_08,synthetic_template_v21,weight_query,weight_query,weight_query
+cho mình hỏi: tổng kcal đã nạp trong ngày,calorie_consumed,calorie_consumed_01,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+vui lòng cho biết: sáng hôm nay tôi tỉnh dậy vào giờ nào,sleep_waketime,sleep_waketime_13,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+vui lòng cho biết: tổng calo từ nhật ký ăn uống,calorie_consumed,calorie_consumed_07,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+"trợ lý ơi, kiểm tra mức điểm ngủ đã ghi nhận",sleep_score,sleep_score_17,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+cho mình hỏi: lần gần nhất tôi dậy vào mấy giờ,sleep_waketime,sleep_waketime_18,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+tổng mức tiêu hao calo bao gồm vận động với,tdee_query,tdee_query_09,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+hỗ trợ mình: tính bmr theo tuổi và thể trạng,bmr_query,bmr_query_18,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+"bạn ơi, kế hoạch ăn uống đặt bao nhiêu kcal",calorie_target,calorie_target_10,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+kiểm tra mức điểm ngủ đã ghi nhận với,sleep_score,sleep_score_17,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+tỷ lệ chuyển hóa cơ bản của tôi?,bmr_query,bmr_query_11,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+vui lòng cho biết: tư vấn món ăn cho bữa sáng,meal_recommendation,meal_recommendation_04,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+"giúp mình nhé, tìm giúp tôi món ăn giàu protein",meal_recommendation,meal_recommendation_17,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+"ai ơi, tôi được bao nhiêu điểm ngủ tối qua",sleep_score,sleep_score_04,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+"bạn ơi, tỷ lệ chuyển hóa cơ bản của tôi",bmr_query,bmr_query_11,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+"trợ lý ơi, xem giá trị bmi cá nhân",bmi_query,bmi_query_06,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+hỗ trợ mình: tôi đã tiêu thụ bao nhiêu năng lượng,calorie_consumed,calorie_consumed_02,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+làm thế nào để giảm căng thẳng được không,general_question,general_question_05,synthetic_template_v21,general_question,general_question,general_question
+chạy mô hình dự đoán cân nặng với,weight_prediction,weight_prediction_05,synthetic_template_v21,weight_prediction,weight_prediction,weight_prediction
+"giúp mình nhé, phần ngân sách dinh dưỡng chưa dùng",calorie_remaining,calorie_remaining_17,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+"trợ lý ơi, thống kê nước đã uống hôm nay",water_consumed,water_consumed_07,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+"trợ lý ơi, chạy mô hình dự đoán cân nặng",weight_prediction,weight_prediction_05,synthetic_template_v21,weight_prediction,weight_prediction,weight_prediction
+"bạn ơi, tổng hoạt động thể chất hôm nay",activity_tracking,activity_tracking_03,synthetic_template_v21,activity_tracking,activity_tracking,activity_tracking
+hôm nay đã ghi nhận bao nhiêu ml nước được không,water_consumed,water_consumed_12,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+"ai ơi, tổng thời gian tập luyện hôm nay",activity_tracking,activity_tracking_08,synthetic_template_v21,activity_tracking,daily_planning,daily_planning
+mình cần biết: phân tích xu hướng vận động gần đây,progress_analysis,progress_analysis_03,synthetic_template_v21,progress_analysis,progress_analysis,progress_analysis
+chỉ tiêu kcal hằng ngày,calorie_target,calorie_target_06,synthetic_template_v21,calorie_target,calorie_target,calorie_target
+"bạn ơi, lên kế hoạch cân bằng học tập và nghỉ ngơi",daily_planning,daily_planning_04,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+sáng hôm nay tôi tỉnh dậy vào giờ nào với,sleep_waketime,sleep_waketime_13,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+mình muốn biết: nhật ký ghi nhận thời lượng ngủ bao nhiêu,sleep_duration,sleep_duration_13,synthetic_template_v21,sleep_duration,sleep_duration,sleep_duration
+"giúp mình nhé, tôi đạt bao nhiêu điểm chất lượng giấc ngủ",sleep_score,sleep_score_14,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+mình muốn biết: năng lượng tiêu hao theo mức vận động,tdee_query,tdee_query_06,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+tôi đã thức dậy vào thời điểm nào nhé,sleep_waketime,sleep_waketime_15,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+"ai ơi, mức kcal cần đạt theo mục tiêu cân nặng",calorie_target,calorie_target_18,synthetic_template_v21,calorie_target,calorie_target,calorie_target
+"ai ơi, kiểm tra mức điểm ngủ đã ghi nhận",sleep_score,sleep_score_17,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+nhờ bạn hỗ trợ: thiết kế lịch trình cho ngày bận rộn,daily_planning,daily_planning_15,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+tìm giúp tôi món ăn giàu protein được không,meal_recommendation,meal_recommendation_17,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+"ai ơi, tổng kcal đã nạp trong ngày",calorie_consumed,calorie_consumed_01,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+năng lượng tiêu hao theo mức vận động,tdee_query,tdee_query_06,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+mình muốn biết: số ml nước còn lại trong kế hoạch,water_remaining,water_remaining_14,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+"ai ơi, giấc ngủ gần đây kéo dài mấy giờ",sleep_duration,sleep_duration_11,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+tôi đã tiến bộ như thế nào?,progress_analysis,progress_analysis_07,synthetic_template_v21,general_question,general_question,general_question
+cho mình hỏi: tôi đã tiêu thụ bao nhiêu năng lượng,calorie_consumed,calorie_consumed_02,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+tổng kcal đã nạp trong ngày với,calorie_consumed,calorie_consumed_01,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+lần gần nhất tôi dậy vào mấy giờ được không,sleep_waketime,sleep_waketime_18,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+mình muốn biết: chạy mô hình dự đoán cân nặng,weight_prediction,weight_prediction_05,synthetic_template_v21,weight_prediction,weight_prediction,weight_prediction
+sáng hôm nay tôi tỉnh dậy vào giờ nào,sleep_waketime,sleep_waketime_13,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+mình cần biết: tôi đã ăn 50g bánh mì,food_logging,food_logging_08,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+kiểm tra xu hướng thực hiện mục tiêu với,progress_analysis,progress_analysis_18,synthetic_template_v21,progress_analysis,progress_analysis,progress_analysis
+bữa tối của tôi gồm đậu hũ và cơm với,food_logging,food_logging_17,synthetic_template_v21,food_logging,food_logging,food_logging
+tính lượng calo tôi còn được phép ăn được không,calorie_remaining,calorie_remaining_05,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+mình muốn biết: tính bmr theo tuổi và thể trạng,bmr_query,bmr_query_18,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+số ml nước còn lại trong kế hoạch,water_remaining,water_remaining_14,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+tôi được bao nhiêu điểm ngủ tối qua với,sleep_score,sleep_score_04,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+"trợ lý ơi, tôi đã tiêu thụ bao nhiêu năng lượng",calorie_consumed,calorie_consumed_02,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+"giúp mình nhé, tôi hiện tại nặng bao nhiêu",weight_query,weight_query_06,synthetic_template_v21,weight_query,weight_query,weight_query
+tôi còn bao nhiêu calo có thể sử dụng nhé,calorie_remaining,calorie_remaining_19,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+nhờ bạn hỗ trợ: tôi đạt bao nhiêu điểm chất lượng giấc ngủ,sleep_score,sleep_score_14,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+hỗ trợ mình: tạo kế hoạch quản lý thời gian,daily_planning,daily_planning_16,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+cho mình hỏi: lên kế hoạch cân bằng học tập và nghỉ ngơi,daily_planning,daily_planning_04,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+carbohydrate có chức năng gì nhé,general_question,general_question_16,synthetic_template_v21,bmr_query,bmr_query,general_question
+mình cần biết: tỷ lệ chuyển hóa cơ bản của tôi,bmr_query,bmr_query_11,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+"trợ lý ơi, tính lượng calo tôi còn được phép ăn",calorie_remaining,calorie_remaining_05,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+"giúp mình nhé, tính lượng calo tôi còn được phép ăn",calorie_remaining,calorie_remaining_05,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+mình cần biết: có món gì phù hợp để duy trì cân nặng,meal_recommendation,meal_recommendation_15,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+mức kcal cần đạt theo mục tiêu cân nặng với,calorie_target,calorie_target_18,synthetic_template_v21,calorie_target,calorie_target,calorie_target
+"trợ lý ơi, tư vấn món ăn cho bữa sáng",meal_recommendation,meal_recommendation_04,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+cho mình hỏi: tôi chưa đạt mục tiêu nước bao nhiêu ml,water_remaining,water_remaining_09,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+tính bmr theo tuổi và thể trạng được không,bmr_query,bmr_query_18,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+vui lòng cho biết: tôi đã thức dậy vào thời điểm nào,sleep_waketime,sleep_waketime_15,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+"trợ lý ơi, carbohydrate có chức năng gì",general_question,general_question_16,synthetic_template_v21,bmr_query,bmr_query,general_question
+nhờ bạn hỗ trợ: tính tdee cho tôi,tdee_query,tdee_query_01,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+"giúp mình nhé, tổng mức tiêu hao calo bao gồm vận động",tdee_query,tdee_query_09,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+hỗ trợ mình: chạy mô hình dự đoán cân nặng,weight_prediction,weight_prediction_05,synthetic_template_v21,weight_prediction,weight_prediction,weight_prediction
+tôi còn bao nhiêu calo có thể sử dụng được không,calorie_remaining,calorie_remaining_19,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+mình muốn biết: tôi đã thức dậy vào thời điểm nào,sleep_waketime,sleep_waketime_15,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+tính mức cân nặng dự kiến tuần sau với,weight_prediction,weight_prediction_11,synthetic_template_v21,weight_prediction,weight_prediction,weight_prediction
+tính tdee cho tôi,tdee_query,tdee_query_01,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+"ai ơi, dự đoán trọng lượng dựa trên lịch sử",weight_prediction,weight_prediction_09,synthetic_template_v21,weight_prediction,weight_prediction,weight_prediction
+"giúp mình nhé, tôi được bao nhiêu điểm ngủ tối qua",sleep_score,sleep_score_04,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+thống kê nước đã uống hôm nay với,water_consumed,water_consumed_07,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+tổng mức tiêu hao calo bao gồm vận động?,tdee_query,tdee_query_09,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+mình cần biết: làm thế nào để giảm căng thẳng,general_question,general_question_05,synthetic_template_v21,general_question,general_question,general_question
+hỗ trợ mình: số kg hiện tại trong hồ sơ,weight_query,weight_query_08,synthetic_template_v21,weight_query,weight_query,weight_query
+nhờ bạn hỗ trợ: tôi đã đi ngủ vào thời điểm nào,sleep_bedtime,sleep_bedtime_16,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+"trợ lý ơi, chỉ tiêu kcal hằng ngày",calorie_target,calorie_target_06,synthetic_template_v21,calorie_target,calorie_target,calorie_target
+nhờ bạn hỗ trợ: kiểm tra lượng nước đã ghi nhận,water_consumed,water_consumed_03,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+tư vấn món ăn cho bữa sáng?,meal_recommendation,meal_recommendation_04,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+tôi đã đi ngủ vào thời điểm nào với,sleep_bedtime,sleep_bedtime_16,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+"giúp mình nhé, kiểm tra chỉ số chuyển hóa cơ bản",bmr_query,bmr_query_03,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+nhờ bạn hỗ trợ: mức kcal cần đạt theo mục tiêu cân nặng,calorie_target,calorie_target_18,synthetic_template_v21,calorie_target,calorie_target,calorie_target
+lượng nước còn thiếu trong ngày,water_remaining,water_remaining_04,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+tôi đạt bao nhiêu điểm chất lượng giấc ngủ với,sleep_score,sleep_score_14,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+hỗ trợ mình: sáng hôm nay tôi tỉnh dậy vào giờ nào,sleep_waketime,sleep_waketime_13,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+làm sao để hạn chế thức khuya,general_question,general_question_17,synthetic_template_v21,general_question,general_question,general_question
+"ai ơi, lần cân gần nhất ghi nhận bao nhiêu",weight_query,weight_query_09,synthetic_template_v21,weight_query,weight_query,water_consumed
+hỗ trợ mình: hôm nay đã ghi nhận bao nhiêu ml nước,water_consumed,water_consumed_12,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+mức kcal cần đạt theo mục tiêu cân nặng nhé,calorie_target,calorie_target_18,synthetic_template_v21,calorie_target,calorie_target,calorie_target
+cho mình hỏi: tính tdee cho tôi,tdee_query,tdee_query_01,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+tổng mức tiêu hao calo bao gồm vận động được không,tdee_query,tdee_query_09,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+mình cần biết: bữa tối của tôi gồm đậu hũ và cơm,food_logging,food_logging_17,synthetic_template_v21,food_logging,food_logging,food_logging
+vui lòng cho biết: lần gần nhất tôi dậy vào mấy giờ,sleep_waketime,sleep_waketime_18,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+nhờ bạn hỗ trợ: có món gì phù hợp để duy trì cân nặng,meal_recommendation,meal_recommendation_15,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+"ai ơi, số kg hiện tại trong hồ sơ",weight_query,weight_query_08,synthetic_template_v21,weight_query,weight_query,weight_query
+tôi đã ăn 50g bánh mì được không,food_logging,food_logging_08,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+kế hoạch ăn uống đặt bao nhiêu kcal,calorie_target,calorie_target_10,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+kiểm tra mức điểm ngủ đã ghi nhận?,sleep_score,sleep_score_17,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+lần gần nhất tôi dậy vào mấy giờ,sleep_waketime,sleep_waketime_18,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+"giúp mình nhé, tạo kế hoạch quản lý thời gian",daily_planning,daily_planning_16,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+hỗ trợ mình: làm thế nào để giảm căng thẳng,general_question,general_question_05,synthetic_template_v21,general_question,general_question,general_question
+"ai ơi, làm thế nào để giảm căng thẳng",general_question,general_question_05,synthetic_template_v21,general_question,general_question,general_question
+mình muốn biết: phần ngân sách dinh dưỡng chưa dùng,calorie_remaining,calorie_remaining_17,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+vui lòng cho biết: chạy mô hình dự đoán cân nặng,weight_prediction,weight_prediction_05,synthetic_template_v21,weight_prediction,weight_prediction,weight_prediction
+cho mình hỏi: thống kê nước đã uống hôm nay,water_consumed,water_consumed_07,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+tôi đã tiến bộ như thế nào,progress_analysis,progress_analysis_07,synthetic_template_v21,general_question,general_question,general_question
+nhờ bạn hỗ trợ: bữa tối của tôi gồm đậu hũ và cơm,food_logging,food_logging_17,synthetic_template_v21,food_logging,food_logging,food_logging
+"bạn ơi, giấc ngủ gần nhất bắt đầu lúc nào",sleep_bedtime,sleep_bedtime_10,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+"trợ lý ơi, lần gần nhất tôi dậy vào mấy giờ",sleep_waketime,sleep_waketime_18,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+"giúp mình nhé, lần cân gần nhất ghi nhận bao nhiêu",weight_query,weight_query_09,synthetic_template_v21,weight_query,weight_query,water_consumed
+dự đoán trọng lượng dựa trên lịch sử với,weight_prediction,weight_prediction_09,synthetic_template_v21,weight_prediction,weight_prediction,progress_analysis
+"ai ơi, chạy mô hình dự đoán cân nặng",weight_prediction,weight_prediction_05,synthetic_template_v21,weight_prediction,weight_prediction,weight_prediction
+mình muốn biết: tôi được bao nhiêu điểm ngủ tối qua,sleep_score,sleep_score_04,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+mình cần biết: lượng nước còn thiếu trong ngày,water_remaining,water_remaining_04,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+mình cần biết: tôi đã thức dậy vào thời điểm nào,sleep_waketime,sleep_waketime_15,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+thống kê nước đã uống hôm nay,water_consumed,water_consumed_07,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+nhờ bạn hỗ trợ: nhật ký ghi nhận thời lượng ngủ bao nhiêu,sleep_duration,sleep_duration_13,synthetic_template_v21,sleep_duration,sleep_duration,sleep_duration
+cho mình hỏi: lần cân gần nhất ghi nhận bao nhiêu,weight_query,weight_query_09,synthetic_template_v21,weight_query,weight_query,water_consumed
+giấc ngủ gần đây kéo dài mấy giờ?,sleep_duration,sleep_duration_11,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+bmi tính theo kg trên mét vuông là bao nhiêu,bmi_query,bmi_query_17,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+mức kcal cần đạt theo mục tiêu cân nặng được không,calorie_target,calorie_target_18,synthetic_template_v21,calorie_target,calorie_target,calorie_target
+mình cần biết: năng lượng tiêu hao theo mức vận động,tdee_query,tdee_query_06,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+tôi đã tiêu thụ bao nhiêu năng lượng,calorie_consumed,calorie_consumed_02,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+giấc ngủ gần nhất bắt đầu lúc nào với,sleep_bedtime,sleep_bedtime_10,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+tổng thời gian tập luyện hôm nay với,activity_tracking,activity_tracking_08,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+mình cần biết: giấc ngủ gần đây kéo dài mấy giờ,sleep_duration,sleep_duration_11,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+"giúp mình nhé, tôi đã tiêu thụ bao nhiêu năng lượng",calorie_consumed,calorie_consumed_02,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+mình cần biết: lần gần nhất tôi dậy vào mấy giờ,sleep_waketime,sleep_waketime_18,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+mình cần biết: tôi hiện tại nặng bao nhiêu,weight_query,weight_query_06,synthetic_template_v21,weight_query,weight_query,weight_query
+hỗ trợ mình: kiểm tra lượng nước đã ghi nhận,water_consumed,water_consumed_03,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+chạy mô hình dự đoán cân nặng?,weight_prediction,weight_prediction_05,synthetic_template_v21,weight_prediction,weight_prediction,weight_prediction
+thống kê nước đã uống hôm nay?,water_consumed,water_consumed_07,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+"giúp mình nhé, tính bmr theo tuổi và thể trạng",bmr_query,bmr_query_18,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+mình cần biết: khoảng thời gian ngủ đêm qua là bao lâu,sleep_duration,sleep_duration_19,synthetic_template_v21,sleep_duration,sleep_duration,sleep_duration
+"bạn ơi, chỉ tiêu kcal hằng ngày",calorie_target,calorie_target_06,synthetic_template_v21,calorie_target,calorie_target,calorie_target
+nhật ký ghi nhận thời lượng ngủ bao nhiêu nhé,sleep_duration,sleep_duration_13,synthetic_template_v21,sleep_duration,sleep_duration,sleep_duration
+mình cần biết: tính tdee cho tôi,tdee_query,tdee_query_01,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+nhờ bạn hỗ trợ: phân tích xu hướng vận động gần đây,progress_analysis,progress_analysis_03,synthetic_template_v21,progress_analysis,progress_analysis,progress_analysis
+vui lòng cho biết: nhật ký ghi nhận thời lượng ngủ bao nhiêu,sleep_duration,sleep_duration_13,synthetic_template_v21,sleep_duration,sleep_duration,sleep_duration
+lượng nước còn thiếu trong ngày với,water_remaining,water_remaining_04,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+cho mình hỏi: phần ngân sách dinh dưỡng chưa dùng,calorie_remaining,calorie_remaining_17,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+hỗ trợ mình: làm sao để hạn chế thức khuya,general_question,general_question_17,synthetic_template_v21,general_question,general_question,general_question
+carbohydrate có chức năng gì?,general_question,general_question_16,synthetic_template_v21,bmr_query,bmr_query,general_question
+"ai ơi, thống kê nước đã uống hôm nay",water_consumed,water_consumed_07,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+vui lòng cho biết: phần ngân sách dinh dưỡng chưa dùng,calorie_remaining,calorie_remaining_17,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+"trợ lý ơi, hôm nay tôi đã đi bao nhiêu bước",activity_tracking,activity_tracking_00,synthetic_template_v21,activity_tracking,activity_tracking,activity_tracking
+hỗ trợ mình: lần gần nhất tôi dậy vào mấy giờ,sleep_waketime,sleep_waketime_18,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+"trợ lý ơi, số ml nước còn lại trong kế hoạch",water_remaining,water_remaining_14,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+tôi đạt bao nhiêu điểm chất lượng giấc ngủ,sleep_score,sleep_score_14,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+vui lòng cho biết: thống kê nước đã uống hôm nay,water_consumed,water_consumed_07,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+nhờ bạn hỗ trợ: giấc ngủ gần đây kéo dài mấy giờ,sleep_duration,sleep_duration_11,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+mình cần biết: thống kê nước đã uống hôm nay,water_consumed,water_consumed_07,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+"trợ lý ơi, tổng mức tiêu hao calo bao gồm vận động",tdee_query,tdee_query_09,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+mình cần biết: kiểm tra chỉ số chuyển hóa cơ bản,bmr_query,bmr_query_03,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+"giúp mình nhé, hôm nay đã ghi nhận bao nhiêu ml nước",water_consumed,water_consumed_12,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+khoảng thời gian ngủ đêm qua là bao lâu,sleep_duration,sleep_duration_19,synthetic_template_v21,sleep_duration,sleep_duration,sleep_duration
+mình cần biết: tìm giúp tôi món ăn giàu protein,meal_recommendation,meal_recommendation_17,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+vui lòng cho biết: giờ đi ngủ gần nhất của tôi,sleep_bedtime,sleep_bedtime_02,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+"bạn ơi, tính toán chỉ số bmi hiện tại",bmi_query,bmi_query_19,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+vui lòng cho biết: tổng thời gian tập luyện hôm nay,activity_tracking,activity_tracking_08,synthetic_template_v21,activity_tracking,daily_planning,daily_planning
+"ai ơi, phần ngân sách dinh dưỡng chưa dùng",calorie_remaining,calorie_remaining_17,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+tỷ lệ chuyển hóa cơ bản của tôi nhé,bmr_query,bmr_query_11,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+mình cần biết: tổng hoạt động thể chất hôm nay,activity_tracking,activity_tracking_03,synthetic_template_v21,activity_tracking,activity_tracking,activity_tracking
+"ai ơi, lượng nước còn thiếu trong ngày",water_remaining,water_remaining_04,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+nhờ bạn hỗ trợ: kế hoạch ăn uống đặt bao nhiêu kcal,calorie_target,calorie_target_10,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+kiểm tra xu hướng thực hiện mục tiêu được không,progress_analysis,progress_analysis_18,synthetic_template_v21,progress_analysis,progress_analysis,progress_analysis
+nhờ bạn hỗ trợ: carbohydrate có chức năng gì,general_question,general_question_16,synthetic_template_v21,bmr_query,bmr_query,general_question
+tạo kế hoạch quản lý thời gian,daily_planning,daily_planning_16,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+cho mình hỏi: tìm giúp tôi món ăn giàu protein,meal_recommendation,meal_recommendation_17,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+"ai ơi, sáng hôm nay tôi tỉnh dậy vào giờ nào",sleep_waketime,sleep_waketime_13,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+"trợ lý ơi, làm sao để hạn chế thức khuya",general_question,general_question_17,synthetic_template_v21,general_question,general_question,general_question
+vui lòng cho biết: tôi đạt bao nhiêu điểm chất lượng giấc ngủ,sleep_score,sleep_score_14,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+"giúp mình nhé, tôi đã đi ngủ vào thời điểm nào",sleep_bedtime,sleep_bedtime_16,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+vui lòng cho biết: tổng kcal đã nạp trong ngày,calorie_consumed,calorie_consumed_01,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+hỗ trợ mình: xem giá trị bmi cá nhân,bmi_query,bmi_query_06,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+vui lòng cho biết: kiểm tra xu hướng thực hiện mục tiêu,progress_analysis,progress_analysis_18,synthetic_template_v21,progress_analysis,progress_analysis,progress_analysis
+lần gần nhất tôi dậy vào mấy giờ?,sleep_waketime,sleep_waketime_18,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+nhờ bạn hỗ trợ: kiểm tra chỉ số chuyển hóa cơ bản,bmr_query,bmr_query_03,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+số kg hiện tại trong hồ sơ nhé,weight_query,weight_query_08,synthetic_template_v21,weight_query,weight_query,weight_query
+"trợ lý ơi, tôi đã đi ngủ vào thời điểm nào",sleep_bedtime,sleep_bedtime_16,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+mình cần biết: tính toán chỉ số bmi hiện tại,bmi_query,bmi_query_19,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+tổng hoạt động thể chất hôm nay?,activity_tracking,activity_tracking_03,synthetic_template_v21,activity_tracking,activity_tracking,activity_tracking
+"giúp mình nhé, tổng kcal đã nạp trong ngày",calorie_consumed,calorie_consumed_01,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+hôm nay tôi đã đi bao nhiêu bước với,activity_tracking,activity_tracking_00,synthetic_template_v21,activity_tracking,activity_tracking,activity_tracking
+hỗ trợ mình: tôi đã tiến bộ như thế nào,progress_analysis,progress_analysis_07,synthetic_template_v21,general_question,general_question,general_question
+làm sao để hạn chế thức khuya được không,general_question,general_question_17,synthetic_template_v21,general_question,general_question,general_question
+"ai ơi, tính lượng calo tôi còn được phép ăn",calorie_remaining,calorie_remaining_05,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+thống kê nước đã uống hôm nay nhé,water_consumed,water_consumed_07,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+tôi còn bao nhiêu calo có thể sử dụng với,calorie_remaining,calorie_remaining_19,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+số ml nước còn lại trong kế hoạch nhé,water_remaining,water_remaining_14,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+bmi tính theo kg trên mét vuông là bao nhiêu?,bmi_query,bmi_query_17,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+"giúp mình nhé, bữa tối của tôi gồm đậu hũ và cơm",food_logging,food_logging_17,synthetic_template_v21,food_logging,food_logging,food_logging
+hỗ trợ mình: thống kê nước đã uống hôm nay,water_consumed,water_consumed_07,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+"ai ơi, năng lượng tiêu hao theo mức vận động",tdee_query,tdee_query_06,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+"bạn ơi, hôm nay đã ghi nhận bao nhiêu ml nước",water_consumed,water_consumed_12,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+"ai ơi, tạo kế hoạch quản lý thời gian",daily_planning,daily_planning_16,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+"trợ lý ơi, năng lượng tiêu hao theo mức vận động",tdee_query,tdee_query_06,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+chỉ tiêu kcal hằng ngày nhé,calorie_target,calorie_target_06,synthetic_template_v21,calorie_target,calorie_target,calorie_target
+vui lòng cho biết: hôm nay đã ghi nhận bao nhiêu ml nước,water_consumed,water_consumed_12,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+phân tích xu hướng vận động gần đây?,progress_analysis,progress_analysis_03,synthetic_template_v21,progress_analysis,progress_analysis,progress_analysis
+tôi đã tiến bộ như thế nào nhé,progress_analysis,progress_analysis_07,synthetic_template_v21,general_question,general_question,general_question
+nhờ bạn hỗ trợ: lần cân gần nhất ghi nhận bao nhiêu,weight_query,weight_query_09,synthetic_template_v21,weight_query,weight_query,water_consumed
+kế hoạch ăn uống đặt bao nhiêu kcal với,calorie_target,calorie_target_10,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+vui lòng cho biết: tôi còn bao nhiêu calo có thể sử dụng,calorie_remaining,calorie_remaining_19,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+mình cần biết: tổng kcal đã nạp trong ngày,calorie_consumed,calorie_consumed_01,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+giấc ngủ gần đây kéo dài mấy giờ,sleep_duration,sleep_duration_11,synthetic_template_v21,sleep_duration,sleep_waketime,sleep_waketime
+"ai ơi, kiểm tra lượng nước đã ghi nhận",water_consumed,water_consumed_03,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+"giúp mình nhé, làm sao để hạn chế thức khuya",general_question,general_question_17,synthetic_template_v21,general_question,general_question,general_question
+năng lượng tiêu hao theo mức vận động?,tdee_query,tdee_query_06,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+"bạn ơi, kiểm tra xu hướng thực hiện mục tiêu",progress_analysis,progress_analysis_18,synthetic_template_v21,progress_analysis,progress_analysis,progress_analysis
+tôi chưa đạt mục tiêu nước bao nhiêu ml,water_remaining,water_remaining_09,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+"trợ lý ơi, tính bmr theo tuổi và thể trạng",bmr_query,bmr_query_18,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+giấc ngủ gần đây kéo dài mấy giờ được không,sleep_duration,sleep_duration_11,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+làm thế nào để giảm căng thẳng với,general_question,general_question_05,synthetic_template_v21,general_question,general_question,general_question
+nhờ bạn hỗ trợ: tổng thời gian tập luyện hôm nay,activity_tracking,activity_tracking_08,synthetic_template_v21,activity_tracking,daily_planning,daily_planning
+hỗ trợ mình: tính mức cân nặng dự kiến tuần sau,weight_prediction,weight_prediction_11,synthetic_template_v21,weight_prediction,weight_prediction,weight_prediction
+"trợ lý ơi, giấc ngủ gần đây kéo dài mấy giờ",sleep_duration,sleep_duration_11,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+xem giá trị bmi cá nhân,bmi_query,bmi_query_06,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+phần ngân sách dinh dưỡng chưa dùng?,calorie_remaining,calorie_remaining_17,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+mình muốn biết: hôm nay tôi đã đi bao nhiêu bước,activity_tracking,activity_tracking_00,synthetic_template_v21,activity_tracking,activity_tracking,activity_tracking
+hỗ trợ mình: lượng nước còn thiếu trong ngày,water_remaining,water_remaining_04,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+"ai ơi, giờ đi ngủ gần nhất của tôi",sleep_bedtime,sleep_bedtime_02,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+"ai ơi, có món gì phù hợp để duy trì cân nặng",meal_recommendation,meal_recommendation_15,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+"giúp mình nhé, phân tích xu hướng vận động gần đây",progress_analysis,progress_analysis_03,synthetic_template_v21,progress_analysis,progress_analysis,progress_analysis
+làm sao để hạn chế thức khuya nhé,general_question,general_question_17,synthetic_template_v21,general_question,general_question,general_question
+"trợ lý ơi, tỷ lệ chuyển hóa cơ bản của tôi",bmr_query,bmr_query_11,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+cho mình hỏi: bữa tối của tôi gồm đậu hũ và cơm,food_logging,food_logging_17,synthetic_template_v21,food_logging,food_logging,food_logging
+nhật ký ghi nhận thời lượng ngủ bao nhiêu,sleep_duration,sleep_duration_13,synthetic_template_v21,sleep_duration,sleep_duration,sleep_duration
+tôi đã ăn 50g bánh mì?,food_logging,food_logging_08,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+số ml nước còn lại trong kế hoạch với,water_remaining,water_remaining_14,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+chỉ tiêu kcal hằng ngày được không,calorie_target,calorie_target_06,synthetic_template_v21,calorie_target,calorie_target,calorie_target
+"giúp mình nhé, hôm nay tôi đã đi bao nhiêu bước",activity_tracking,activity_tracking_00,synthetic_template_v21,activity_tracking,activity_tracking,activity_tracking
+mình cần biết: tối nay tôi ăn 150g cá hồi,food_logging,food_logging_03,synthetic_template_v21,food_logging,food_logging,food_logging
+tôi được bao nhiêu điểm ngủ tối qua nhé,sleep_score,sleep_score_04,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+cho mình hỏi: carbohydrate có chức năng gì,general_question,general_question_16,synthetic_template_v21,bmr_query,bmr_query,general_question
+nhờ bạn hỗ trợ: lên kế hoạch cân bằng học tập và nghỉ ngơi,daily_planning,daily_planning_04,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+mình cần biết: tôi đã tiêu thụ bao nhiêu năng lượng,calorie_consumed,calorie_consumed_02,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+"bạn ơi, chạy mô hình dự đoán cân nặng",weight_prediction,weight_prediction_05,synthetic_template_v21,weight_prediction,weight_prediction,weight_prediction
+lần cân gần nhất ghi nhận bao nhiêu được không,weight_query,weight_query_09,synthetic_template_v21,weight_query,weight_query,weight_query
+lần gần nhất tôi dậy vào mấy giờ nhé,sleep_waketime,sleep_waketime_18,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+nhờ bạn hỗ trợ: dự đoán trọng lượng dựa trên lịch sử,weight_prediction,weight_prediction_09,synthetic_template_v21,weight_prediction,weight_prediction,weight_prediction
+nhờ bạn hỗ trợ: tôi đã tiến bộ như thế nào,progress_analysis,progress_analysis_07,synthetic_template_v21,general_question,general_question,general_question
+hỗ trợ mình: tôi hiện tại nặng bao nhiêu,weight_query,weight_query_06,synthetic_template_v21,weight_query,weight_query,weight_query
+"trợ lý ơi, giờ đi ngủ gần nhất của tôi",sleep_bedtime,sleep_bedtime_02,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+mình cần biết: tính mức cân nặng dự kiến tuần sau,weight_prediction,weight_prediction_11,synthetic_template_v21,weight_prediction,weight_prediction,weight_prediction
+mình cần biết: mức kcal cần đạt theo mục tiêu cân nặng,calorie_target,calorie_target_18,synthetic_template_v21,calorie_target,calorie_target,calorie_target
+giấc ngủ gần đây kéo dài mấy giờ với,sleep_duration,sleep_duration_11,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+nhật ký ghi nhận thời lượng ngủ bao nhiêu?,sleep_duration,sleep_duration_13,synthetic_template_v21,sleep_duration,sleep_duration,sleep_duration
+"trợ lý ơi, tính tdee cho tôi",tdee_query,tdee_query_01,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+"giúp mình nhé, tôi còn bao nhiêu calo có thể sử dụng",calorie_remaining,calorie_remaining_19,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+"ai ơi, số ml nước còn lại trong kế hoạch",water_remaining,water_remaining_14,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+năng lượng tiêu hao theo mức vận động được không,tdee_query,tdee_query_06,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+"bạn ơi, phân tích xu hướng vận động gần đây",progress_analysis,progress_analysis_03,synthetic_template_v21,progress_analysis,progress_analysis,progress_analysis
+"giúp mình nhé, năng lượng tiêu hao theo mức vận động",tdee_query,tdee_query_06,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+giờ đi ngủ gần nhất của tôi,sleep_bedtime,sleep_bedtime_02,synthetic_template_v21,sleep_bedtime,sleep_bedtime,sleep_bedtime
+"ai ơi, tính toán chỉ số bmi hiện tại",bmi_query,bmi_query_19,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+"giúp mình nhé, kiểm tra xu hướng thực hiện mục tiêu",progress_analysis,progress_analysis_18,synthetic_template_v21,progress_analysis,progress_analysis,progress_analysis
+mình muốn biết: khoảng thời gian ngủ đêm qua là bao lâu,sleep_duration,sleep_duration_19,synthetic_template_v21,sleep_duration,sleep_duration,sleep_duration
+nhờ bạn hỗ trợ: số kg hiện tại trong hồ sơ,weight_query,weight_query_08,synthetic_template_v21,weight_query,weight_query,weight_query
+hôm nay đã ghi nhận bao nhiêu ml nước?,water_consumed,water_consumed_12,synthetic_template_v21,water_consumed,water_consumed,water_consumed
+"trợ lý ơi, mức kcal cần đạt theo mục tiêu cân nặng",calorie_target,calorie_target_18,synthetic_template_v21,calorie_target,calorie_target,calorie_target
+tổng thời gian tập luyện hôm nay?,activity_tracking,activity_tracking_08,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+"trợ lý ơi, tạo kế hoạch quản lý thời gian",daily_planning,daily_planning_16,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+"trợ lý ơi, tôi đã tiến bộ như thế nào",progress_analysis,progress_analysis_07,synthetic_template_v21,general_question,general_question,general_question
+tổng calo từ nhật ký ăn uống nhé,calorie_consumed,calorie_consumed_07,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+thiết kế lịch trình cho ngày bận rộn được không,daily_planning,daily_planning_15,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+mình cần biết: tính lượng calo tôi còn được phép ăn,calorie_remaining,calorie_remaining_05,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+nhờ bạn hỗ trợ: làm sao để hạn chế thức khuya,general_question,general_question_17,synthetic_template_v21,general_question,general_question,general_question
+tôi chưa đạt mục tiêu nước bao nhiêu ml với,water_remaining,water_remaining_09,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+"ai ơi, tìm giúp tôi món ăn giàu protein",meal_recommendation,meal_recommendation_17,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+hỗ trợ mình: phân tích xu hướng vận động gần đây,progress_analysis,progress_analysis_03,synthetic_template_v21,progress_analysis,progress_analysis,progress_analysis
+"giúp mình nhé, tôi đã ăn 50g bánh mì",food_logging,food_logging_08,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+nhờ bạn hỗ trợ: số ml nước còn lại trong kế hoạch,water_remaining,water_remaining_14,synthetic_template_v21,water_remaining,water_remaining,water_remaining
+hỗ trợ mình: thiết kế lịch trình cho ngày bận rộn,daily_planning,daily_planning_15,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+hỗ trợ mình: tôi đã thức dậy vào thời điểm nào,sleep_waketime,sleep_waketime_15,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+nhờ bạn hỗ trợ: tỷ lệ chuyển hóa cơ bản của tôi,bmr_query,bmr_query_11,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+"giúp mình nhé, lần gần nhất tôi dậy vào mấy giờ",sleep_waketime,sleep_waketime_18,synthetic_template_v21,sleep_waketime,sleep_waketime,sleep_waketime
+lần cân gần nhất ghi nhận bao nhiêu với,weight_query,weight_query_09,synthetic_template_v21,weight_query,weight_query,weight_query
+kiểm tra chỉ số chuyển hóa cơ bản?,bmr_query,bmr_query_03,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+"giúp mình nhé, carbohydrate có chức năng gì",general_question,general_question_16,synthetic_template_v21,bmr_query,bmr_query,general_question
+hỗ trợ mình: tính toán chỉ số bmi hiện tại,bmi_query,bmi_query_19,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+kiểm tra xu hướng thực hiện mục tiêu?,progress_analysis,progress_analysis_18,synthetic_template_v21,progress_analysis,progress_analysis,progress_analysis
+"ai ơi, tôi đã ăn 50g bánh mì",food_logging,food_logging_08,synthetic_template_v21,calorie_consumed,calorie_consumed,calorie_consumed
+phần ngân sách dinh dưỡng chưa dùng,calorie_remaining,calorie_remaining_17,synthetic_template_v21,calorie_remaining,calorie_remaining,calorie_remaining
+mình muốn biết: kiểm tra xu hướng thực hiện mục tiêu,progress_analysis,progress_analysis_18,synthetic_template_v21,progress_analysis,progress_analysis,progress_analysis
+vui lòng cho biết: kiểm tra chỉ số chuyển hóa cơ bản,bmr_query,bmr_query_03,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+vui lòng cho biết: tôi được bao nhiêu điểm ngủ tối qua,sleep_score,sleep_score_04,synthetic_template_v21,sleep_score,sleep_score,sleep_score
+hôm nay tôi đã đi bao nhiêu bước được không,activity_tracking,activity_tracking_00,synthetic_template_v21,activity_tracking,activity_tracking,activity_tracking
+tổng mức tiêu hao calo bao gồm vận động nhé,tdee_query,tdee_query_09,synthetic_template_v21,tdee_query,tdee_query,tdee_query
+mình muốn biết: tính toán chỉ số bmi hiện tại,bmi_query,bmi_query_19,synthetic_template_v21,bmi_query,bmi_query,bmi_query
+cho mình hỏi: kiểm tra chỉ số chuyển hóa cơ bản,bmr_query,bmr_query_03,synthetic_template_v21,bmr_query,bmr_query,bmr_query
+cho mình hỏi: thiết kế lịch trình cho ngày bận rộn,daily_planning,daily_planning_15,synthetic_template_v21,daily_planning,daily_planning,daily_planning
+mình muốn biết: tôi hiện tại nặng bao nhiêu,weight_query,weight_query_06,synthetic_template_v21,weight_query,weight_query,weight_query
+"bạn ơi, có món gì phù hợp để duy trì cân nặng",meal_recommendation,meal_recommendation_15,synthetic_template_v21,meal_recommendation,meal_recommendation,meal_recommendation
+tỷ lệ chuyển hóa cơ bản của tôi với,bmr_query,bmr_query_11,synthetic_template_v21,bmr_query,bmr_query,bmr_query

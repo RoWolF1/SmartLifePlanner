@@ -1,0 +1,101 @@
+﻿family_id,intent,base_text,variants,assigned_split,semantic_review
+v23_progress_analysis_001,progress_analysis,Trong tháng vừa rồi tôi duy trì mục tiêu sức khỏe được bao nhiêu ngày,5,train,pending
+v23_progress_analysis_002,progress_analysis,Những ngày thiếu ngủ có đi kèm mức vận động thấp hơn không,5,train,pending
+v23_progress_analysis_003,progress_analysis,Hãy tìm mối liên hệ giữa thời gian ngủ và số bước chân đã ghi nhận,5,train,pending
+v23_progress_analysis_004,progress_analysis,Thói quen ăn uống của tôi ổn định hơn hay kém đi trong tháng này,5,train,pending
+v23_progress_analysis_005,progress_analysis,Ngày nào trong lịch sử tôi thường không đạt mục tiêu nước,5,train,pending
+v23_progress_analysis_006,progress_analysis,Tôi đã duy trì việc tập thể dục đều đặn trong hai tuần qua chưa,5,train,pending
+v23_progress_analysis_007,progress_analysis,Nhận xét sự chênh lệch lượng calo giữa ngày thường và cuối tuần,5,train,pending
+v23_progress_analysis_008,progress_analysis,Tìm các giai đoạn tôi ít vận động nhất trong tháng,5,train,pending
+v23_progress_analysis_009,progress_analysis,Tỷ lệ hoàn thành mục tiêu dinh dưỡng tháng này thay đổi ra sao,5,train,pending
+v23_progress_analysis_010,progress_analysis,Nhật ký cho thấy tôi thường ngủ muộn vào những ngày nào,5,train,pending
+v23_progress_analysis_011,progress_analysis,Mức độ ổn định của giờ thức dậy trong tháng qua thế nào,5,train,pending
+v23_progress_analysis_012,progress_analysis,Tôi có đang hình thành thói quen uống nước đều đặn hơn không,5,train,pending
+v23_progress_analysis_013,progress_analysis,Phân tích những ngày lượng calo vượt mức cho phép,5,train,pending
+v23_progress_analysis_014,progress_analysis,Trong lịch sử những ngày nào tôi có nhiều hoạt động nhất,5,train,pending
+v23_progress_analysis_015,progress_analysis,Hãy nhận xét mức độ nhất quán của chế độ sinh hoạt đã ghi nhận,5,train,pending
+v23_progress_analysis_016,progress_analysis,Số ngày hoàn thành mục tiêu vận động có tăng dần không,5,train,pending
+v23_progress_analysis_017,progress_analysis,Thời lượng ngủ trung bình của tôi thay đổi thế nào qua các tháng,5,train,pending
+v23_progress_analysis_018,progress_analysis,Cân nặng thực tế đã biến động ra sao kể từ đầu tháng,5,train,pending
+v23_progress_analysis_019,progress_analysis,Đánh giá mức độ tuân thủ chế độ ăn trong 30 ngày đã qua,5,train,pending
+v23_progress_analysis_020,progress_analysis,Phát hiện những ngày có hành vi sinh hoạt khác thường,5,train,pending
+v23_progress_analysis_021,progress_analysis,Những chỉ số nào đã cải thiện kể từ khi tôi bắt đầu theo dõi,5,train,pending
+v23_progress_analysis_022,progress_analysis,Tôi thường bỏ lỡ mục tiêu nào nhất trong các ngày đã ghi nhận,5,train,pending
+v23_progress_analysis_023,progress_analysis,Mức tiêu thụ năng lượng có ổn định trong thời gian qua không,5,train,pending
+v23_progress_analysis_024,progress_analysis,So sánh số ngày đạt đủ nước giữa hai tháng gần nhất,5,train,pending
+v23_progress_analysis_025,progress_analysis,Tìm những giai đoạn điểm ngủ của tôi giảm liên tục,5,train,pending
+v23_progress_analysis_026,progress_analysis,Hãy phân tích mức độ dao động số bước chân theo ngày,5,train,pending
+v23_progress_analysis_027,progress_analysis,Đánh giá kết quả thực hiện chế độ giảm cân trong tháng đã qua,5,train,pending
+v23_progress_analysis_028,progress_analysis,Dựa vào nhật ký hãy nhận xét sự đều đặn của các bữa ăn,5,train,pending
+v23_progress_analysis_029,progress_analysis,Thống kê tỷ lệ ngày đạt đồng thời mục tiêu ngủ và vận động,5,train,pending
+v23_progress_analysis_030,progress_analysis,Tôi đã thay đổi thói quen sức khỏe ra sao kể từ lần đầu ghi nhật ký,5,train,pending
+v23_daily_planning_001,daily_planning,Hãy chia ngày mai thành các khung giờ học ăn và nghỉ,5,train,pending
+v23_daily_planning_002,daily_planning,Tạo lịch buổi sáng trước khi tôi đến trường,5,train,pending
+v23_daily_planning_003,daily_planning,Sắp xếp các nhiệm vụ cho một ngày có nhiều tiết học,5,train,pending
+v23_daily_planning_004,daily_planning,Tôi cần một lịch trình cuối tuần cân bằng giữa học và tập luyện,5,train,pending
+v23_daily_planning_005,daily_planning,Bố trí thời gian chuẩn bị bữa ăn trong ngày mai,5,train,pending
+v23_daily_planning_006,daily_planning,Hãy tạo lịch nhắc nghỉ giải lao giữa các buổi học,5,train,pending
+v23_daily_planning_007,daily_planning,Xây dựng thời gian biểu cho ngày thi sắp tới,5,train,pending
+v23_daily_planning_008,daily_planning,Tôi muốn phân bổ công việc vào các khoảng thời gian rảnh,5,train,pending
+v23_daily_planning_009,daily_planning,Thiết lập lịch tập thể dục sau giờ tan học,5,train,pending
+v23_daily_planning_010,daily_planning,Lên lịch buổi tối để tôi hoàn thành bài tập và đi ngủ đúng giờ,5,train,pending
+v23_daily_planning_011,daily_planning,Tạo danh sách hoạt động theo thứ tự thời gian cho ngày mới,5,train,pending
+v23_daily_planning_012,daily_planning,Giúp tôi bố trí các khoảng nghỉ trong lịch làm việc ngày mai,5,train,pending
+v23_daily_planning_013,daily_planning,Tôi muốn xây dựng một thời gian biểu cho tuần học mới,5,train,pending
+v23_daily_planning_014,daily_planning,Hãy dành các khung giờ cố định để ăn uống trong lịch của tôi,5,train,pending
+v23_daily_planning_015,daily_planning,Sắp lịch cho ngày mai để tôi có đủ thời gian phục hồi,5,train,pending
+v23_weight_prediction_001,weight_prediction,Nếu duy trì mức năng lượng hiện tại thì cuối tháng tôi có thể nặng bao nhiêu,5,train,pending
+v23_weight_prediction_002,weight_prediction,Ước tính số cân của tôi vào ngày thứ bảy tới,5,train,pending
+v23_weight_prediction_003,weight_prediction,Theo mô hình dự báo thì trọng lượng cơ thể sắp tới là bao nhiêu,5,train,pending
+v23_weight_prediction_004,weight_prediction,Nếu tiếp tục chế độ ăn này cân nặng tương lai sẽ biến động ra sao,5,train,pending
+v23_weight_prediction_005,weight_prediction,Tôi muốn biết giá trị cân nặng dự kiến trong bảy ngày tiếp theo,5,train,pending
+v23_weight_prediction_006,weight_prediction,Với dữ liệu hiện có hãy ước lượng số kg của tôi sau hai tuần,5,train,pending
+v23_weight_prediction_007,weight_prediction,Liệu trọng lượng cơ thể sẽ tăng lên vào tuần sau không,5,train,pending
+v23_weight_prediction_008,weight_prediction,Tính thử cân nặng tương lai dựa vào mức vận động hiện tại,5,train,pending
+v23_weight_prediction_009,weight_prediction,Mô hình học máy ước tính tôi sẽ nặng bao nhiêu vào cuối tuần,5,train,pending
+v23_weight_prediction_010,weight_prediction,Nếu không thay đổi thói quen ăn uống số kg tuần tới sẽ thế nào,5,train,pending
+v23_weight_prediction_011,weight_prediction,Hãy đưa ra giá trị dự kiến của lần cân vào tuần sau,5,train,pending
+v23_weight_prediction_012,weight_prediction,Cân nặng của tôi có khả năng giảm trong những ngày sắp tới không,5,train,pending
+v23_weight_prediction_013,weight_prediction,Tôi muốn xem xu hướng trọng lượng được mô hình dự báo cho tương lai,5,train,pending
+v23_weight_prediction_014,weight_prediction,Ước lượng cân nặng sau một thời gian duy trì mức calo hiện tại,5,train,pending
+v23_weight_prediction_015,weight_prediction,Dựa vào các bản ghi cân nặng hãy dự báo giá trị của tuần kế tiếp,5,train,pending
+v23_calorie_target_001,calorie_target,Ứng dụng đặt định mức năng lượng cho tôi ở mức nào,5,train,pending
+v23_calorie_target_002,calorie_target,Tổng chỉ tiêu ăn uống trong một ngày là bao nhiêu kcal,5,train,pending
+v23_calorie_target_003,calorie_target,Mức calo được cấu hình cho mục tiêu hiện tại của tôi là gì,5,train,pending
+v23_calorie_target_004,calorie_target,Tôi được giao chỉ tiêu nạp năng lượng bao nhiêu mỗi ngày,5,train,pending
+v23_calorie_target_005,calorie_target,Xem giá trị mục tiêu năng lượng trong thông tin cá nhân,5,train,pending
+v23_calorie_target_006,calorie_target,Cho tôi biết định mức ăn uống trước khi tính các bữa đã ăn,5,train,pending
+v23_calorie_target_007,calorie_target,Mức năng lượng hằng ngày được ứng dụng khuyến nghị là bao nhiêu,5,train,pending
+v23_calorie_target_008,calorie_target,Chỉ tiêu calo nguyên ngày của chế độ duy trì cân nặng là gì,5,train,pending
+v23_calorie_target_009,calorie_target,Kiểm tra tổng ngân sách năng lượng được đặt cho hôm nay,5,train,pending
+v23_calorie_target_010,calorie_target,Giá trị giới hạn kcal trong kế hoạch dinh dưỡng hiện tại là bao nhiêu,5,train,pending
+v23_water_consumed_001,water_consumed,Cộng lượng nước từ tất cả bản ghi uống nước hôm nay,5,train,pending
+v23_water_consumed_002,water_consumed,Nhật ký hôm nay cho thấy tôi đã nạp tổng cộng mấy ml,5,train,pending
+v23_water_consumed_003,water_consumed,Tổng dung tích nước được ghi nhận từ đầu ngày là bao nhiêu,5,train,pending
+v23_water_consumed_004,water_consumed,Kiểm tra số lít nước thực tế tôi đã uống,5,train,pending
+v23_water_consumed_005,water_consumed,Cho xem lượng nước tích lũy qua các lần uống hôm nay,5,train,pending
+v23_water_consumed_006,water_consumed,Từ các lần ghi nước hãy tính tổng lượng đã tiêu thụ,5,train,pending
+v23_water_consumed_007,water_consumed,Hiện nhật ký nước của tôi đang ghi nhận tổng bao nhiêu ml,5,train,pending
+v23_water_consumed_008,water_consumed,Tôi đã bổ sung được bao nhiêu lít chất lỏng trong ngày,5,train,pending
+v23_water_consumed_009,water_consumed,Tính tổng nước từ những lần uống đã được lưu,5,train,pending
+v23_water_consumed_010,water_consumed,Số ml nước thực tế đã nạp từ lúc bắt đầu ngày là bao nhiêu,5,train,pending
+v23_general_question_001,general_question,Tại sao việc duy trì thói quen lành mạnh lại quan trọng,5,train,pending
+v23_general_question_002,general_question,Giải thích vai trò của chất xơ đối với hệ tiêu hóa,5,train,pending
+v23_general_question_003,general_question,Tại sao cơ thể cần thời gian nghỉ ngơi sau vận động,5,train,pending
+v23_general_question_004,general_question,Thực phẩm chế biến sẵn có đặc điểm dinh dưỡng gì,5,train,pending
+v23_general_question_005,general_question,Làm thế nào để hình thành thói quen tốt lâu dài,5,train,pending
+v23_general_question_006,general_question,Giấc ngủ có vai trò gì đối với khả năng tập trung,5,train,pending
+v23_general_question_007,general_question,Protein và carbohydrate khác nhau như thế nào,5,train,pending
+v23_general_question_008,general_question,Tại sao không nên ngồi liên tục trong thời gian dài,5,train,pending
+v23_general_question_009,general_question,Giải thích lợi ích của việc ăn uống đa dạng,5,train,pending
+v23_general_question_010,general_question,Những yếu tố nào thường ảnh hưởng đến chất lượng sinh hoạt,5,train,pending
+v23_calorie_remaining_001,calorie_remaining,Sau khi trừ các bữa đã ghi nhận tôi còn ngân sách ăn uống bao nhiêu,5,train,pending
+v23_calorie_remaining_002,calorie_remaining,Phần năng lượng chưa sử dụng của hôm nay là bao nhiêu kcal,5,train,pending
+v23_calorie_remaining_003,calorie_remaining,Từ giờ đến cuối ngày tôi có thể nạp thêm bao nhiêu năng lượng,5,train,pending
+v23_calorie_remaining_004,calorie_remaining,Hạn mức kcal chưa dùng hết trong ngày hiện còn bao nhiêu,5,train,pending
+v23_calorie_remaining_005,calorie_remaining,Tôi còn bao nhiêu năng lượng để dành cho các bữa tiếp theo,5,train,pending
+v23_water_remaining_001,water_remaining,Cần bổ sung thêm bao nhiêu ml để chạm chỉ tiêu nước hôm nay,5,train,pending
+v23_water_remaining_002,water_remaining,Khoảng cách giữa lượng nước đã uống và mục tiêu là bao nhiêu,5,train,pending
+v23_water_remaining_003,water_remaining,Từ bây giờ tôi phải uống thêm mấy lít mới đủ,5,train,pending
+v23_water_remaining_004,water_remaining,Phần nước chưa hoàn thành theo chỉ tiêu hôm nay là bao nhiêu,5,train,pending
+v23_water_remaining_005,water_remaining,Tính lượng nước cần nạp thêm sau khi trừ các lần đã uống,5,train,pending

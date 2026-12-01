@@ -1,0 +1,62 @@
+{
+    "router_version": "hybrid-intent-v1.0-dev",
+    "optimization_method": "grid_search",
+    "development_samples": 220,
+    "sample_distribution": {
+        "single": 160,
+        "ood": 20,
+        "multi": 20,
+        "ambiguous": 20
+    },
+    "configurations_evaluated": 36864,
+    "eligible_configurations": 0,
+    "targets": {
+        "route_accuracy": 0.95,
+        "single_coverage": 0.7,
+        "ood_protection": 0.95,
+        "multi_protection": 0.9,
+        "ambiguous_protection": 0.9
+    },
+    "best_config": {
+        "route_confidence": 0.9,
+        "probability_margin": 0.0,
+        "raw_margin": 0.0,
+        "route_raw_score": -0.4,
+        "reject_raw_score": -0.7,
+        "reject_confidence": 0.2
+    },
+    "best_metrics": {
+        "routed_total": 40,
+        "correct_routes": 39,
+        "unsafe_routes": 1,
+        "route_accuracy": 0.975,
+        "single_coverage": 0.24375,
+        "correct_single_coverage": 0.24375,
+        "ood_protection": 1.0,
+        "multi_protection": 0.95,
+        "ambiguous_protection": 1.0,
+        "ood_reject_rate": 0.0,
+        "single_false_reject_rate": 0.00625,
+        "multi_false_reject_rate": 0.0,
+        "ambiguous_false_reject_rate": 0.0,
+        "clarify_count": 179,
+        "reject_count": 1,
+        "targets_passed": 4,
+        "all_targets_pass": false,
+        "reject_constraints_pass": true,
+        "eligible": false
+    },
+    "selection_status": "development_targets_not_met",
+    "base_model_sha256": "7c009d6f9b4a30a35d379debcc13fd20d9cef5f009f0908c2d9d9f8181b09946",
+    "calibrated_model_sha256": "40e6d93a1b49302d851ae0d104d387dd7f39991c8373d37d14eab6c3e8ee9cad",
+    "development_sha256": "8ad38fc4e076a2784248839ea1839074790a8cb62f91b9b22d959dda32cc73bf",
+    "predictions_sha256": "3374e2d92b32b6e49b813725f929bc00661f0cb874e71bff571a91ab3d72110c",
+    "optimization_time_seconds": 2.7559520000068005,
+    "threshold_optimized": true,
+    "base_model_retrained": false,
+    "test_used_for_threshold_optimization": false,
+    "final_dataset_used": false,
+    "multi_intent_execution_implemented": false,
+    "independent_final_test": false,
+    "integration_ready": false
+}

@@ -1,0 +1,126 @@
+{
+    "model_version": "intent-v2.2",
+    "evaluation_type": "development_evaluation",
+    "independent_final_test": false,
+    "model_hashes": {
+        "v2.0": "da287ae3cf0258222d570db7522174320e4cc0d6d41356bf375ce28c4b4ba00c",
+        "v2.1": "8d55c423ed2e38781857a8a0b97ab06c53785005c487cc5fa693ed96a62c836e",
+        "v2.2": "7c009d6f9b4a30a35d379debcc13fd20d9cef5f009f0908c2d9d9f8181b09946"
+    },
+    "dataset_hashes": {
+        "test": "d2fa1225ddcd5070072f53c84705c7556853d27dc42da43f3c3bc7fe59237807",
+        "benchmark": "9e48dbbe7eb7aff54f957141352ac03fbe5a0661d95797f2f9d408fe9bb97068"
+    },
+    "results": {
+        "test": {
+            "v2.1": {
+                "accuracy": 0.9133333333333333,
+                "precision_macro": 0.929887293900611,
+                "recall_macro": 0.9133333333333333,
+                "f1_macro": 0.9115102253883863,
+                "samples": 900,
+                "correct": 822,
+                "incorrect": 78,
+                "inference_seconds": 0.06798300000082236,
+                "average_latency_ms": 0.0755366666675804,
+                "zero_recall_intents": [],
+                "progress_analysis_recall": 0.6666666666666666,
+                "accent_free_samples": 0,
+                "accent_free_correct": 0,
+                "accent_free_accuracy": null
+            },
+            "v2.2": {
+                "accuracy": 0.9,
+                "precision_macro": 0.9208333333333332,
+                "recall_macro": 0.9,
+                "f1_macro": 0.8976190476190476,
+                "samples": 900,
+                "correct": 810,
+                "incorrect": 90,
+                "inference_seconds": 0.11619970000174362,
+                "average_latency_ms": 0.12911077777971514,
+                "zero_recall_intents": [],
+                "progress_analysis_recall": 0.6666666666666666,
+                "accent_free_samples": 0,
+                "accent_free_correct": 0,
+                "accent_free_accuracy": null
+            }
+        },
+        "benchmark": {
+            "v2.0": {
+                "accuracy": 0.725,
+                "precision_macro": 0.7384299034299036,
+                "recall_macro": 0.725,
+                "f1_macro": 0.7222723152918333,
+                "samples": 200,
+                "correct": 145,
+                "incorrect": 55,
+                "inference_seconds": 0.015546499998890795,
+                "average_latency_ms": 0.07773249999445397,
+                "zero_recall_intents": [],
+                "progress_analysis_recall": 0.6,
+                "accent_free_samples": 21,
+                "accent_free_correct": 12,
+                "accent_free_accuracy": 0.5714285714285714
+            },
+            "v2.1": {
+                "accuracy": 0.83,
+                "precision_macro": 0.8506539294039295,
+                "recall_macro": 0.8299999999999998,
+                "f1_macro": 0.8306735300041936,
+                "samples": 200,
+                "correct": 166,
+                "incorrect": 34,
+                "inference_seconds": 0.015268899995135143,
+                "average_latency_ms": 0.07634449997567572,
+                "zero_recall_intents": [],
+                "progress_analysis_recall": 0.5,
+                "accent_free_samples": 21,
+                "accent_free_correct": 14,
+                "accent_free_accuracy": 0.6666666666666666
+            },
+            "v2.2": {
+                "accuracy": 0.86,
+                "precision_macro": 0.8729807692307692,
+                "recall_macro": 0.86,
+                "f1_macro": 0.8589375612945407,
+                "samples": 200,
+                "correct": 172,
+                "incorrect": 28,
+                "inference_seconds": 0.032620600002701394,
+                "average_latency_ms": 0.16310300001350697,
+                "zero_recall_intents": [],
+                "progress_analysis_recall": 0.5,
+                "accent_free_samples": 21,
+                "accent_free_correct": 19,
+                "accent_free_accuracy": 0.9047619047619048
+            }
+        }
+    },
+    "paired_comparisons": {
+        "test": {
+            "both_correct": 810,
+            "both_wrong": 78,
+            "improved_by_v22": 0,
+            "regressed_by_v22": 12
+        },
+        "benchmark": {
+            "both_correct": 166,
+            "both_wrong": 28,
+            "improved_by_v22": 6,
+            "regressed_by_v22": 0
+        }
+    },
+    "acceptance_checks": {
+        "test_accuracy_at_least_90": true,
+        "test_f1_at_least_85": true,
+        "benchmark_accuracy_at_least_85": true,
+        "benchmark_f1_at_least_85": true,
+        "benchmark_better_than_v21": true,
+        "accent_free_accuracy_at_least_85": true,
+        "progress_analysis_recall_at_least_80": false,
+        "no_zero_recall": true
+    },
+    "development_criteria_pass": false,
+    "integration_ready": false
+}

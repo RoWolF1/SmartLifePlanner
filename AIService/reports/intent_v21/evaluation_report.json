@@ -1,0 +1,56 @@
+{
+    "model_version": "intent-v2.1",
+    "test_samples": 900,
+    "test_families": 60,
+    "total_intents": 20,
+    "selected_model": "LinearSVM",
+    "selection_metric": "validation_f1_macro",
+    "data_source": "synthetic_template",
+    "text_overlap": 0,
+    "family_overlap": 0,
+    "results": {
+        "LogisticRegression": {
+            "accuracy": 0.8666666666666667,
+            "precision_macro": 0.8975986842105262,
+            "recall_macro": 0.8666666666666666,
+            "f1_macro": 0.8665482762019765,
+            "correct": 780,
+            "incorrect": 120,
+            "inference_seconds": 0.06816080000135116,
+            "average_latency_ms": 0.07573422222372352
+        },
+        "LinearSVM": {
+            "accuracy": 0.9133333333333333,
+            "precision_macro": 0.929887293900611,
+            "recall_macro": 0.9133333333333333,
+            "f1_macro": 0.9115102253883863,
+            "correct": 822,
+            "incorrect": 78,
+            "inference_seconds": 0.05744790000608191,
+            "average_latency_ms": 0.06383100000675768
+        },
+        "MultinomialNB": {
+            "accuracy": 0.8122222222222222,
+            "precision_macro": 0.8420063428679108,
+            "recall_macro": 0.8122222222222222,
+            "f1_macro": 0.8088413087625737,
+            "correct": 731,
+            "incorrect": 169,
+            "inference_seconds": 0.055477899994002655,
+            "average_latency_ms": 0.061642111104447395
+        }
+    },
+    "selected_model_metrics": {
+        "accuracy": 0.9133333333333333,
+        "precision_macro": 0.929887293900611,
+        "recall_macro": 0.9133333333333333,
+        "f1_macro": 0.9115102253883863,
+        "correct": 822,
+        "incorrect": 78,
+        "inference_seconds": 0.05744790000608191,
+        "average_latency_ms": 0.06383100000675768
+    },
+    "zero_recall_intents": [],
+    "fully_correct_families": 54,
+    "fully_incorrect_families": 4
+}

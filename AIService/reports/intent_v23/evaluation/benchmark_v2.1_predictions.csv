@@ -1,0 +1,201 @@
+﻿benchmark_id,text,intent,source,review_status,predicted_intent,correct
+bmr_query_07,tính mức tiêu hao khi cơ thể nghỉ hoàn toàn,bmr_query,ai_authored_benchmark,pending,bmr_query,True
+daily_planning_08,phân chia công việc và nghỉ ngơi theo từng giờ,daily_planning,ai_authored_benchmark,pending,daily_planning,True
+water_consumed_02,cộng những lần uống nước trong nhật ký hôm nay,water_consumed,ai_authored_benchmark,pending,water_consumed,True
+general_question_04,tai sao can ngu du giac,general_question,ai_authored_benchmark,pending,general_question,True
+water_remaining_02,từ giờ phải nạp thêm mấy ml để đủ mục tiêu nước?,water_remaining,ai_authored_benchmark,pending,water_remaining,True
+sleep_duration_02,từ lúc vào giấc tới khi tỉnh là bao nhiêu phút?,sleep_duration,ai_authored_benchmark,pending,sleep_duration,True
+calorie_consumed_04,tong calo da an hom nay,calorie_consumed,ai_authored_benchmark,pending,calorie_consumed,True
+calorie_remaining_03,còn dư năng lượng để ăn vặt không?,calorie_remaining,ai_authored_benchmark,pending,calorie_remaining,True
+bmr_query_05,check năng lượng nền của cơ thể,bmr_query,ai_authored_benchmark,pending,bmr_query,True
+meal_recommendation_05,chọn giúp một suất ăn nhẹ,meal_recommendation,ai_authored_benchmark,pending,meal_recommendation,True
+sleep_bedtime_07,cho xem mốc khởi đầu giấc ngủ đêm trước,sleep_bedtime,ai_authored_benchmark,pending,sleep_bedtime,True
+progress_analysis_01,dựa trên nhật ký hai tuần hãy nhận xét mình tiến triển ra sao,progress_analysis,ai_authored_benchmark,pending,progress_analysis,True
+sleep_duration_09,cho xem số giờ thực tế đã ngủ,sleep_duration,ai_authored_benchmark,pending,sleep_duration,True
+tdee_query_07,mức tiêu hao gồm cả chuyển hóa nền và hoạt động là mấy?,tdee_query,ai_authored_benchmark,pending,tdee_query,True
+sleep_score_09,điểm số đánh giá lần ngủ trước?,sleep_score,ai_authored_benchmark,pending,sleep_score,True
+activity_tracking_08,nhật ký hôm nay có bao nhiêu phút vận động?,activity_tracking,ai_authored_benchmark,pending,activity_tracking,True
+meal_recommendation_06,trong danh sách thực đơn có món nào hợp người tập gym?,meal_recommendation,ai_authored_benchmark,pending,meal_recommendation,True
+sleep_bedtime_01,đêm vừa rồi mình bắt đầu chợp mắt khi nào?,sleep_bedtime,ai_authored_benchmark,pending,sleep_bedtime,True
+food_logging_01,lưu giúp bữa sáng nay gồm 2 trứng và 80g bánh mì,food_logging,ai_authored_benchmark,pending,food_logging,True
+calorie_remaining_04,từ giờ tới cuối ngày mình được nạp thêm mấy kcal?,calorie_remaining,ai_authored_benchmark,pending,calorie_remaining,True
+sleep_score_10,mức điểm giấc ngủ hiện ghi nhận bao nhiêu?,sleep_score,ai_authored_benchmark,pending,sleep_score,True
+calorie_consumed_06,tổng năng lượng của những bữa đã đánh dấu hoàn thành?,calorie_consumed,ai_authored_benchmark,pending,calorie_consumed,True
+meal_recommendation_03,trưa nay có gì ngon mà hợp chế độ ăn không?,meal_recommendation,ai_authored_benchmark,pending,meal_recommendation,True
+sleep_duration_07,khoảng cách giữa giờ ngủ và giờ dậy là bao lâu?,sleep_duration,ai_authored_benchmark,pending,sleep_duration,True
+daily_planning_07,"mình bận học cả chiều, thiết kế thời gian biểu đi",daily_planning,ai_authored_benchmark,pending,daily_planning,True
+activity_tracking_03,tổng thời gian đã dành cho vận động trong ngày?,activity_tracking,ai_authored_benchmark,pending,activity_tracking,True
+meal_recommendation_08,tìm món ít năng lượng cho bữa phụ,meal_recommendation,ai_authored_benchmark,pending,meal_recommendation,True
+water_remaining_01,cần thêm mấy cốc nước mới chạm chỉ tiêu?,water_remaining,ai_authored_benchmark,pending,water_remaining,True
+calorie_remaining_06,phần kcal chưa dùng hết là bao nhiêu?,calorie_remaining,ai_authored_benchmark,pending,calorie_remaining,True
+general_question_05,uống nước đều đặn có lợi như thế nào?,general_question,ai_authored_benchmark,pending,general_question,True
+food_logging_08,cho 90g thịt nạc vào danh sách món đã ăn,food_logging,ai_authored_benchmark,pending,food_logging,True
+sleep_duration_03,giấc ngủ gần nhất kéo dài bao lâu vậy?,sleep_duration,ai_authored_benchmark,pending,sleep_duration,True
+calorie_consumed_03,hôm nay bụng mình đã nhận bao nhiêu kcal rồi?,calorie_consumed,ai_authored_benchmark,pending,calorie_consumed,True
+food_logging_07,"vừa ăn 3 miếng đậu phụ, lưu hộ",food_logging,ai_authored_benchmark,pending,food_logging,True
+sleep_score_04,diem ngu dem qua la may,sleep_score,ai_authored_benchmark,pending,sleep_duration,False
+bmr_query_10,xem giá trị bmr đang được tính,bmr_query,ai_authored_benchmark,pending,bmr_query,True
+bmr_query_02,cơ thể cần mấy calo để duy trì chức năng sống lúc nghỉ?,bmr_query,ai_authored_benchmark,pending,bmr_query,True
+general_question_06,nên làm gì để bớt căng thẳng khi học?,general_question,ai_authored_benchmark,pending,general_question,True
+food_logging_03,"mình mới ăn xong 120g ức gà, ghi lại nha",food_logging,ai_authored_benchmark,pending,food_logging,True
+progress_analysis_03,tìm những kiểu sinh hoạt lặp lại trong lịch sử của mình,progress_analysis,ai_authored_benchmark,pending,daily_planning,False
+progress_analysis_02,mức vận động tuần này tốt hơn tuần trước không?,progress_analysis,ai_authored_benchmark,pending,weight_prediction,False
+bmr_query_01,nếu nằm nghỉ cả ngày thì mức chuyển hóa cơ bản là bao nhiêu?,bmr_query,ai_authored_benchmark,pending,bmr_query,True
+calorie_consumed_01,từ lúc thức dậy đến giờ mình nạp tổng mấy cal?,calorie_consumed,ai_authored_benchmark,pending,sleep_waketime,False
+sleep_waketime_05,check giờ wake up trong app,sleep_waketime,ai_authored_benchmark,pending,sleep_waketime,True
+activity_tracking_01,từ sáng mình đã đi bộ được mấy bước tất cả?,activity_tracking,ai_authored_benchmark,pending,activity_tracking,True
+bmi_query_03,bmi cá nhân tính ra được bao nhiêu nhỉ?,bmi_query,ai_authored_benchmark,pending,bmi_query,True
+sleep_duration_06,"mình có ngủ đủ 8 tiếng không, thực tế được mấy tiếng?",sleep_duration,ai_authored_benchmark,pending,sleep_duration,True
+water_consumed_07,lượng nước tích lũy hiện giờ là mấy?,water_consumed,ai_authored_benchmark,pending,water_consumed,True
+tdee_query_04,tdee hien tai la bao nhieu,tdee_query,ai_authored_benchmark,pending,tdee_query,True
+water_remaining_04,con thieu may ml nuoc,water_remaining,ai_authored_benchmark,pending,water_remaining,True
+water_consumed_06,bình nước hôm nay đã được ghi nhận tổng bao nhiêu ml?,water_consumed,ai_authored_benchmark,pending,water_consumed,True
+weight_prediction_06,theo đà hiện tại số cân sẽ biến động thế nào trong tuần tới?,weight_prediction,ai_authored_benchmark,pending,weight_prediction,True
+water_consumed_04,hom nay uong duoc may ml nuoc,water_consumed,ai_authored_benchmark,pending,water_remaining,False
+sleep_waketime_06,lần ngủ đêm trước kết thúc vào thời điểm nào?,sleep_waketime,ai_authored_benchmark,pending,sleep_waketime,True
+meal_recommendation_04,goi y mon an sang mai,meal_recommendation,ai_authored_benchmark,pending,daily_planning,False
+calorie_remaining_01,"giờ ăn thêm 300 kcal thì có vượt mức không, tôi còn bao nhiêu?",calorie_remaining,ai_authored_benchmark,pending,calorie_remaining,True
+activity_tracking_02,các bài tập hôm nay cộng lại đốt mấy kcal?,activity_tracking,ai_authored_benchmark,pending,activity_tracking,True
+general_question_03,tinh bột cung cấp gì cho cơ thể?,general_question,ai_authored_benchmark,pending,bmr_query,False
+calorie_consumed_07,nhật ký thực phẩm hôm nay có tổng bao nhiêu cal?,calorie_consumed,ai_authored_benchmark,pending,calorie_consumed,True
+weight_query_01,lần cuối đứng lên cân mình được ghi mấy ký?,weight_query,ai_authored_benchmark,pending,weight_query,True
+water_consumed_03,đến giờ uống được mấy lít rồi nhỉ?,water_consumed,ai_authored_benchmark,pending,water_consumed,True
+food_logging_09,nhập bữa phụ gồm 1 quả lê,food_logging,ai_authored_benchmark,pending,food_logging,True
+sleep_score_07,cho xem điểm chất lượng đêm vừa rồi,sleep_score,ai_authored_benchmark,pending,sleep_score,True
+progress_analysis_07,từ dữ liệu đã lưu hãy tìm sự thay đổi về sinh hoạt,progress_analysis,ai_authored_benchmark,pending,progress_analysis,True
+sleep_bedtime_06,app lưu thời điểm mình bắt đầu ngủ là khi nào?,sleep_bedtime,ai_authored_benchmark,pending,sleep_bedtime,True
+tdee_query_09,một ngày mình tiêu tốn tổng cộng mấy kcal?,tdee_query,ai_authored_benchmark,pending,calorie_target,False
+water_remaining_06,mình phải uống thêm mấy lít nữa?,water_remaining,ai_authored_benchmark,pending,water_remaining,True
+calorie_consumed_10,số kcal đã ghi vào nhật ký hôm nay là mấy?,calorie_consumed,ai_authored_benchmark,pending,calorie_consumed,True
+calorie_consumed_05,check tổng kcal đầu vào,calorie_consumed,ai_authored_benchmark,pending,calorie_consumed,True
+progress_analysis_08,cho biết xu hướng cải thiện qua các bản ghi gần đây,progress_analysis,ai_authored_benchmark,pending,progress_analysis,True
+sleep_waketime_07,app ghi giờ mình tỉnh giấc là mấy giờ?,sleep_waketime,ai_authored_benchmark,pending,sleep_waketime,True
+progress_analysis_10,tổng hợp biến động ăn ngủ và vận động từ lịch sử,progress_analysis,ai_authored_benchmark,pending,daily_planning,False
+bmr_query_06,chưa tính tập luyện thì chuyển hóa cơ bản là mấy kcal?,bmr_query,ai_authored_benchmark,pending,bmr_query,True
+weight_query_05,check weight hiện tại,weight_query,ai_authored_benchmark,pending,weight_query,True
+activity_tracking_06,những buổi tập đã ghi hôm nay dài tổng cộng mấy phút?,activity_tracking,ai_authored_benchmark,pending,activity_tracking,True
+meal_recommendation_07,"mình muốn ăn cá, đề xuất một món đi",meal_recommendation,ai_authored_benchmark,pending,meal_recommendation,True
+water_consumed_05,check tổng hydration đã ghi,water_consumed,ai_authored_benchmark,pending,calorie_consumed,False
+tdee_query_10,xem giá trị tdee mới nhất trong hồ sơ,tdee_query,ai_authored_benchmark,pending,weight_query,False
+bmi_query_05,check body mass index,bmi_query,ai_authored_benchmark,pending,daily_planning,False
+general_question_07,tác dụng của vitamin c là gì?,general_question,ai_authored_benchmark,pending,general_question,True
+weight_query_06,hồ sơ thể trạng ghi mình mấy ký?,weight_query,ai_authored_benchmark,pending,bmr_query,False
+water_remaining_09,đến tối cần bổ sung thêm lượng nước bao nhiêu?,water_remaining,ai_authored_benchmark,pending,water_remaining,True
+water_consumed_10,tổng các bản ghi bổ sung nước hôm nay?,water_consumed,ai_authored_benchmark,pending,water_consumed,True
+sleep_bedtime_04,toi qua di ngu luc may gio,sleep_bedtime,ai_authored_benchmark,pending,sleep_duration,False
+sleep_waketime_03,sáng vừa rồi mình ra khỏi giường lúc mấy giờ?,sleep_waketime,ai_authored_benchmark,pending,sleep_waketime,True
+food_logging_04,ghi lai bua trua 1 bat pho ga,food_logging,ai_authored_benchmark,pending,food_logging,True
+calorie_consumed_09,cộng giúp năng lượng từ sáng tới giờ,calorie_consumed,ai_authored_benchmark,pending,calorie_consumed,True
+sleep_waketime_01,hôm nay mình mở mắt vào giờ nào?,sleep_waketime,ai_authored_benchmark,pending,sleep_waketime,True
+sleep_duration_04,dem qua ngu duoc may tieng,sleep_duration,ai_authored_benchmark,pending,sleep_duration,True
+progress_analysis_06,nhìn lại nhật ký xem thói quen nào đang đi xuống,progress_analysis,ai_authored_benchmark,pending,progress_analysis,True
+bmr_query_04,bmr cua toi la may,bmr_query,ai_authored_benchmark,pending,bmr_query,True
+weight_query_04,minh dang nang may kg,weight_query,ai_authored_benchmark,pending,weight_query,True
+sleep_waketime_09,cho xem mốc thức giấc đã lưu,sleep_waketime,ai_authored_benchmark,pending,sleep_waketime,True
+water_consumed_01,từ sáng mình đã nạp tổng mấy ml chất lỏng được ghi nhận?,water_consumed,ai_authored_benchmark,pending,water_consumed,True
+sleep_score_06,mình được đánh giá mấy điểm cho giấc ngủ?,sleep_score,ai_authored_benchmark,pending,sleep_score,True
+tdee_query_03,cho mình tổng năng lượng tiêu hao sau khi nhân hệ số vận động,tdee_query,ai_authored_benchmark,pending,tdee_query,True
+calorie_target_08,một ngày được phân bổ tổng cộng bao nhiêu năng lượng?,calorie_target,ai_authored_benchmark,pending,calorie_target,True
+daily_planning_05,sắp xếp giúp lịch từ 6h sáng đến 10h tối,daily_planning,ai_authored_benchmark,pending,daily_planning,True
+water_remaining_03,phần nước chưa đạt còn bao nhiêu?,water_remaining,ai_authored_benchmark,pending,water_remaining,True
+bmi_query_02,lấy cân nặng chia bình phương chiều cao giúp mình,bmi_query,ai_authored_benchmark,pending,bmi_query,True
+progress_analysis_05,đối chiếu các chỉ số sức khỏe theo từng tuần,progress_analysis,ai_authored_benchmark,pending,bmi_query,False
+calorie_remaining_05,con bao nhieu calo de an nua,calorie_remaining,ai_authored_benchmark,pending,calorie_consumed,False
+calorie_target_10,xem hạn mức kcal ban đầu trước khi ăn,calorie_target,ai_authored_benchmark,pending,calorie_consumed,False
+daily_planning_04,lap lich sinh hoat ngay mai,daily_planning,ai_authored_benchmark,pending,daily_planning,True
+weight_prediction_10,nếu sinh hoạt không đổi thì tuần tới số cân khoảng bao nhiêu?,weight_prediction,ai_authored_benchmark,pending,weight_prediction,True
+weight_prediction_09,từ các lần cân trước hãy dự báo lần cân tuần sau,weight_prediction,ai_authored_benchmark,pending,weight_prediction,True
+sleep_bedtime_02,mốc giờ vào giấc gần đây nhất là gì?,sleep_bedtime,ai_authored_benchmark,pending,sleep_bedtime,True
+sleep_duration_05,check tổng sleep time,sleep_duration,ai_authored_benchmark,pending,sleep_score,False
+general_question_09,làm sao hình thành thói quen ăn uống điều độ?,general_question,ai_authored_benchmark,pending,general_question,True
+sleep_bedtime_05,check giờ bắt đầu sleep log,sleep_bedtime,ai_authored_benchmark,pending,sleep_bedtime,True
+progress_analysis_09,mục tiêu tuần trước và tuần này đạt khác nhau thế nào?,progress_analysis,ai_authored_benchmark,pending,weight_prediction,False
+sleep_duration_01,đêm vừa rồi mình chợp mắt được tổng cộng mấy tiếng?,sleep_duration,ai_authored_benchmark,pending,sleep_duration,True
+food_logging_05,đánh dấu đã ăn một phần cơm cá,food_logging,ai_authored_benchmark,pending,food_logging,True
+meal_recommendation_09,hôm nay đổi sang món gì cho đỡ ngán?,meal_recommendation,ai_authored_benchmark,pending,meal_recommendation,True
+activity_tracking_10,hôm nay đã hoàn thành mấy phút tập luyện?,activity_tracking,ai_authored_benchmark,pending,activity_tracking,True
+sleep_bedtime_09,giờ vào giấc đã ghi nhận gần nhất?,sleep_bedtime,ai_authored_benchmark,pending,sleep_bedtime,True
+sleep_waketime_10,thời điểm tỉnh ngủ gần đây nhất?,sleep_waketime,ai_authored_benchmark,pending,sleep_waketime,True
+sleep_bedtime_03,hôm qua mình lên giường lúc mấy giờ nhỉ?,sleep_bedtime,ai_authored_benchmark,pending,sleep_bedtime,True
+sleep_duration_08,lần ngủ mới nhất có tổng cộng mấy phút?,sleep_duration,ai_authored_benchmark,pending,sleep_duration,True
+calorie_target_02,mỗi ngày cần đạt chỉ tiêu năng lượng nào?,calorie_target,ai_authored_benchmark,pending,calorie_target,True
+weight_query_02,số cân đang lưu trong app là gì?,weight_query,ai_authored_benchmark,pending,weight_query,True
+tdee_query_08,tính lượng năng lượng duy trì theo mức vận động hiện tại,tdee_query,ai_authored_benchmark,pending,tdee_query,True
+calorie_remaining_10,lấy mức cho phép trừ lượng đã nạp giúp mình,calorie_remaining,ai_authored_benchmark,pending,calorie_consumed,False
+weight_query_03,hiện mình có trọng lượng bao nhiêu?,weight_query,ai_authored_benchmark,pending,weight_query,True
+activity_tracking_05,check step count hiện giờ,activity_tracking,ai_authored_benchmark,pending,weight_query,False
+water_remaining_10,cho biết phần dung tích nước còn thiếu,water_remaining,ai_authored_benchmark,pending,water_remaining,True
+weight_query_10,cân nặng đang được hệ thống sử dụng là bao nhiêu?,weight_query,ai_authored_benchmark,pending,weight_query,True
+bmr_query_09,mức calo trao đổi chất nền theo hồ sơ là mấy?,bmr_query,ai_authored_benchmark,pending,bmr_query,True
+bmi_query_04,tinh bmi cua minh,bmi_query,ai_authored_benchmark,pending,bmi_query,True
+weight_prediction_01,giữ chế độ hiện tại thì 7 ngày nữa cân sẽ chỉ mấy ký?,weight_prediction,ai_authored_benchmark,pending,water_remaining,False
+weight_prediction_05,mô hình ml dự kiến mình nặng mấy kg tuần sau?,weight_prediction,ai_authored_benchmark,pending,weight_prediction,True
+meal_recommendation_02,còn 350 kcal thì nên chọn món nào?,meal_recommendation,ai_authored_benchmark,pending,meal_recommendation,True
+weight_prediction_04,du bao can nang 7 ngay toi,weight_prediction,ai_authored_benchmark,pending,sleep_duration,False
+water_remaining_07,lấy chỉ tiêu nước trừ lượng đã ghi giúp mình,water_remaining,ai_authored_benchmark,pending,water_consumed,False
+general_question_10,cơ thể sử dụng chất đạm để làm gì?,general_question,ai_authored_benchmark,pending,general_question,True
+sleep_score_08,hệ thống xếp điểm ngủ gần nhất là mấy?,sleep_score,ai_authored_benchmark,pending,sleep_score,True
+calorie_target_06,theo kế hoạch tăng cân thì phải nạp mấy kcal mỗi ngày?,calorie_target,ai_authored_benchmark,pending,daily_planning,False
+daily_planning_01,"mai có lớp buổi sáng, bố trí lịch sinh hoạt hộ mình",daily_planning,ai_authored_benchmark,pending,daily_planning,True
+sleep_waketime_08,mình đã dậy vào lúc nào sáng nay nhỉ?,sleep_waketime,ai_authored_benchmark,pending,sleep_waketime,True
+tdee_query_05,check tổng energy expenditure,tdee_query,ai_authored_benchmark,pending,tdee_query,True
+bmi_query_09,xem kết quả tính bmi theo hồ sơ mới nhất,bmi_query,ai_authored_benchmark,pending,bmi_query,True
+sleep_score_03,lần ngủ vừa rồi có score bao nhiêu?,sleep_score,ai_authored_benchmark,pending,sleep_score,True
+calorie_consumed_08,tính tới lúc này mình nạp được mấy kcal rồi?,calorie_consumed,ai_authored_benchmark,pending,weight_prediction,False
+meal_recommendation_10,lựa hộ bữa tối trong giới hạn 450 kcal,meal_recommendation,ai_authored_benchmark,pending,meal_recommendation,True
+weight_prediction_03,ước lượng cân nặng tương lai từ nhật ký của mình,weight_prediction,ai_authored_benchmark,pending,weight_prediction,True
+tdee_query_06,cơ thể dùng hết mấy kcal mỗi ngày tính cả sinh hoạt?,tdee_query,ai_authored_benchmark,pending,tdee_query,True
+sleep_waketime_02,mốc kết thúc lần ngủ mới nhất là khi nào?,sleep_waketime,ai_authored_benchmark,pending,sleep_waketime,True
+calorie_target_01,app đặt định mức ăn uống của mình là mấy cal một ngày?,calorie_target,ai_authored_benchmark,pending,calorie_target,True
+weight_prediction_07,bảy ngày nữa có khả năng tăng thêm mấy ký?,weight_prediction,ai_authored_benchmark,pending,water_remaining,False
+food_logging_02,thêm vào nhật ký 250g khoai lang vừa ăn,food_logging,ai_authored_benchmark,pending,food_logging,True
+sleep_bedtime_08,đêm qua mình bắt đầu nghỉ lúc mấy giờ?,sleep_bedtime,ai_authored_benchmark,pending,sleep_bedtime,True
+water_remaining_08,bao nhiêu nước nữa thì hoàn thành kế hoạch hôm nay?,water_remaining,ai_authored_benchmark,pending,water_remaining,True
+calorie_consumed_02,cộng năng lượng của tất cả món đã ăn đi,calorie_consumed,ai_authored_benchmark,pending,calorie_consumed,True
+bmr_query_08,nhu cầu năng lượng để duy trì hô hấp và tuần hoàn lúc nghỉ?,bmr_query,ai_authored_benchmark,pending,tdee_query,False
+weight_query_09,thông tin trọng lượng mới nhất là mấy kilogram?,weight_query,ai_authored_benchmark,pending,weight_query,True
+weight_prediction_02,số cân dự kiến vào tuần kế tiếp là gì?,weight_prediction,ai_authored_benchmark,pending,weight_prediction,True
+calorie_target_05,chỉ tiêu ăn uống cả ngày của mình?,calorie_target,ai_authored_benchmark,pending,calorie_target,True
+weight_prediction_08,cho mình kết quả ước lượng trọng lượng tương lai,weight_prediction,ai_authored_benchmark,pending,weight_prediction,True
+daily_planning_03,tạo timeline cho một ngày làm việc ở nhà,daily_planning,ai_authored_benchmark,pending,calorie_target,False
+general_question_01,chất béo không bão hòa có ích gì?,general_question,ai_authored_benchmark,pending,general_question,True
+weight_query_07,bản ghi cân đo mới nhất có giá trị nào?,weight_query,ai_authored_benchmark,pending,weight_query,True
+daily_planning_02,chia các khung giờ cho học bài ăn uống và tập luyện,daily_planning,ai_authored_benchmark,pending,daily_planning,True
+food_logging_10,bổ sung 150g mì vào nhật ký thực phẩm,food_logging,ai_authored_benchmark,pending,food_logging,True
+activity_tracking_09,cộng số bước từ các lần đi bộ đã lưu,activity_tracking,ai_authored_benchmark,pending,activity_tracking,True
+weight_query_08,cho xem số cân đã nhập lần trước,weight_query,ai_authored_benchmark,pending,weight_query,True
+daily_planning_06,lên lịch ngày mai có cả thời gian nghỉ giữa giờ,daily_planning,ai_authored_benchmark,pending,daily_planning,True
+meal_recommendation_01,"bụng đói rồi, chọn giúp món tối phù hợp",meal_recommendation,ai_authored_benchmark,pending,meal_recommendation,True
+calorie_remaining_02,hạn mức ăn uống hôm nay còn lại mấy cal?,calorie_remaining,ai_authored_benchmark,pending,calorie_remaining,True
+tdee_query_02,mức tiêu hao toàn ngày theo cường độ hoạt động?,tdee_query,ai_authored_benchmark,pending,tdee_query,True
+sleep_score_01,đêm qua app chấm chất lượng ngủ được mấy trên 100?,sleep_score,ai_authored_benchmark,pending,sleep_score,True
+water_remaining_05,check số ml cần bổ sung tiếp,water_remaining,ai_authored_benchmark,pending,water_remaining,True
+bmi_query_07,từ thông tin chiều cao cân nặng hãy tính bmi,bmi_query,ai_authored_benchmark,pending,bmi_query,True
+water_consumed_08,mình đã hoàn thành bao nhiêu lít nước trong ngày?,water_consumed,ai_authored_benchmark,pending,water_remaining,False
+general_question_02,vì sao ăn nhiều chất xơ lại tốt cho tiêu hóa?,general_question,ai_authored_benchmark,pending,general_question,True
+activity_tracking_07,cho xem năng lượng tiêu hao riêng từ tập thể dục,activity_tracking,ai_authored_benchmark,pending,tdee_query,False
+bmi_query_01,chỉ số kg/m2 của mình hiện tại là mấy?,bmi_query,ai_authored_benchmark,pending,weight_query,False
+sleep_waketime_04,sang nay day luc may gio,sleep_waketime,ai_authored_benchmark,pending,sleep_waketime,True
+general_question_08,vì sao ngồi lâu không tốt cho sức khỏe?,general_question,ai_authored_benchmark,pending,general_question,True
+sleep_score_05,check điểm sleep quality,sleep_score,ai_authored_benchmark,pending,sleep_score,True
+sleep_duration_10,đêm trước mình nghỉ được mấy tiếng tất cả?,sleep_duration,ai_authored_benchmark,pending,sleep_duration,True
+bmi_query_10,bmi của mình hiện có giá trị bao nhiêu?,bmi_query,ai_authored_benchmark,pending,bmi_query,True
+bmi_query_06,mình đang có chỉ số bmi ở ngưỡng nào?,bmi_query,ai_authored_benchmark,pending,bmi_query,True
+calorie_target_04,muc tieu calo moi ngay,calorie_target,ai_authored_benchmark,pending,calorie_target,True
+calorie_remaining_08,ăn thêm được tối đa bao nhiêu kcal nhỉ?,calorie_remaining,ai_authored_benchmark,pending,calorie_remaining,True
+calorie_remaining_09,sau bữa trưa ngân sách năng lượng còn mấy calo?,calorie_remaining,ai_authored_benchmark,pending,calorie_remaining,True
+water_consumed_09,cho xem tổng dung tích nước đã uống,water_consumed,ai_authored_benchmark,pending,water_consumed,True
+sleep_score_02,kết quả chấm điểm nghỉ ngơi mới nhất là gì?,sleep_score,ai_authored_benchmark,pending,sleep_score,True
+calorie_target_03,cho mình xem mức kcal được giao theo mục tiêu,calorie_target,ai_authored_benchmark,pending,calorie_target,True
+sleep_bedtime_10,lần ngủ mới đây bắt đầu vào thời điểm nào?,sleep_bedtime,ai_authored_benchmark,pending,sleep_bedtime,True
+progress_analysis_04,phan tich tien do 7 ngay gan day,progress_analysis,ai_authored_benchmark,pending,progress_analysis,True
+calorie_target_07,target kcal đang cài là mấy?,calorie_target,ai_authored_benchmark,pending,weight_query,False
+daily_planning_09,tạo lịch cho ngày cuối tuần lành mạnh,daily_planning,ai_authored_benchmark,pending,daily_planning,True
+food_logging_06,cập nhật thực phẩm đã dùng: 200ml sữa,food_logging,ai_authored_benchmark,pending,food_logging,True
+bmi_query_08,chỉ số thể trọng bmi trong app là mấy?,bmi_query,ai_authored_benchmark,pending,bmi_query,True
+bmr_query_03,cho mình con số basal metabolic rate,bmr_query,ai_authored_benchmark,pending,bmr_query,True
+tdee_query_01,tính cả đi lại và tập luyện thì một ngày đốt mấy cal?,tdee_query,ai_authored_benchmark,pending,calorie_target,False
+daily_planning_10,bố trí giờ ăn ngủ và học bài cho ngày tới,daily_planning,ai_authored_benchmark,pending,daily_planning,True
+calorie_remaining_07,check giúp số cal còn dư,calorie_remaining,ai_authored_benchmark,pending,calorie_remaining,True
+calorie_target_09,để theo đúng kế hoạch thì lượng calo cả ngày cần đạt là mấy?,calorie_target,ai_authored_benchmark,pending,calorie_target,True
+activity_tracking_04,hom nay di duoc may buoc,activity_tracking,ai_authored_benchmark,pending,activity_tracking,True

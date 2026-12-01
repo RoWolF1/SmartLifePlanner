@@ -1,0 +1,10 @@
+﻿benchmark_id,text,intent,source,review_status,prediction_v2.0,correct_v2.0,prediction_v2.1,correct_v2.1
+tdee_query_10,Xem giá trị TDEE mới nhất trong hồ sơ,tdee_query,ai_authored_benchmark,pending,tdee_query,True,weight_query,False
+weight_query_06,Hồ sơ thể trạng ghi mình mấy ký?,weight_query,ai_authored_benchmark,pending,weight_query,True,bmr_query,False
+sleep_bedtime_04,toi qua di ngu luc may gio,sleep_bedtime,ai_authored_benchmark,pending,sleep_bedtime,True,sleep_duration,False
+progress_analysis_05,Đối chiếu các chỉ số sức khỏe theo từng tuần,progress_analysis,ai_authored_benchmark,pending,progress_analysis,True,bmi_query,False
+progress_analysis_09,Mục tiêu tuần trước và tuần này đạt khác nhau thế nào?,progress_analysis,ai_authored_benchmark,pending,progress_analysis,True,weight_prediction,False
+water_remaining_07,Lấy chỉ tiêu nước trừ lượng đã ghi giúp mình,water_remaining,ai_authored_benchmark,pending,water_remaining,True,water_consumed,False
+weight_prediction_07,Bảy ngày nữa có khả năng tăng thêm mấy ký?,weight_prediction,ai_authored_benchmark,pending,weight_prediction,True,water_remaining,False
+bmr_query_08,Nhu cầu năng lượng để duy trì hô hấp và tuần hoàn lúc nghỉ?,bmr_query,ai_authored_benchmark,pending,bmr_query,True,tdee_query,False
+bmi_query_01,Chỉ số kg/m2 của mình hiện tại là mấy?,bmi_query,ai_authored_benchmark,pending,bmi_query,True,weight_query,False

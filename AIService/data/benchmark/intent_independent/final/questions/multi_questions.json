@@ -1,0 +1,402 @@
+[
+  {
+    "sample_id": "FINAL_MULTI_001",
+    "intent": "bmi_query",
+    "secondary_intent": "weight_query",
+    "text": "Tính chỉ số BMI của mình và cho biết lần cân gần nhất là bao nhiêu kg.",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_002",
+    "intent": "bmr_query",
+    "secondary_intent": "calorie_target",
+    "text": "Mức chuyển hóa cơ bản của tôi là bao nhiêu, còn mục tiêu năng lượng mỗi ngày là bao nhiêu?",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_003",
+    "intent": "water_consumed",
+    "secondary_intent": "activity_tracking",
+    "text": "Hôm qua tôi uống được mấy lít nước, tiện thể xem tổng số bước chân hôm qua.",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_004",
+    "intent": "sleep_duration",
+    "secondary_intent": "meal_recommendation",
+    "text": "Đêm qua tôi ngủ được mấy tiếng? Gợi ý thêm một món ăn sáng phù hợp nhé.",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_005",
+    "intent": "food_logging",
+    "secondary_intent": "water_remaining",
+    "text": "Lưu vào nhật ký 120g khoai lang vừa ăn rồi cho biết hôm nay cần uống thêm bao nhiêu nước.",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_006",
+    "intent": "calorie_consumed",
+    "secondary_intent": "sleep_score",
+    "text": "Tổng năng lượng tôi đã ăn hôm nay là bao nhiêu và điểm giấc ngủ gần nhất là mấy?",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_007",
+    "intent": "weight_prediction",
+    "secondary_intent": "daily_planning",
+    "text": "Dự báo cân nặng sau hai tuần rồi sắp xếp lịch sinh hoạt ngày mai.",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_008",
+    "intent": "sleep_bedtime",
+    "secondary_intent": "water_consumed",
+    "text": "Tối qua tôi lên giường ngủ lúc mấy giờ? Kiểm tra thêm tổng nước đã uống hôm nay.",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_009",
+    "intent": "tdee_query",
+    "secondary_intent": "bmi_query",
+    "text": "Cho tôi biết tổng năng lượng tiêu hao mỗi ngày và chỉ số khối cơ thể hiện tại.",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_010",
+    "intent": "progress_analysis",
+    "secondary_intent": "sleep_waketime",
+    "text": "Đánh giá sự thay đổi thói quen tháng này rồi xem sáng nay tôi thức giấc lúc nào.",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_011",
+    "intent": "meal_recommendation",
+    "secondary_intent": "calorie_remaining",
+    "text": "Chọn giúp tôi một món chay cho bữa trưa và báo số kcal còn được ăn hôm nay.",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_012",
+    "intent": "food_logging",
+    "secondary_intent": "weight_query",
+    "text": "Thêm hai quả trứng luộc vào nhật ký ăn uống, sau đó mở số cân mới nhất.",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_013",
+    "intent": "sleep_score",
+    "secondary_intent": "bmr_query",
+    "text": "Xem điểm đánh giá giấc ngủ tối qua và tính mức trao đổi chất lúc nghỉ.",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_014",
+    "intent": "activity_tracking",
+    "secondary_intent": "calorie_target",
+    "text": "Kiểm tra thời gian tập luyện hôm nay rồi xem chỉ tiêu calo trong ngày.",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_015",
+    "intent": "water_remaining",
+    "secondary_intent": "sleep_duration",
+    "text": "Tôi còn thiếu bao nhiêu ml nước và đêm qua ngủ tổng cộng bao lâu?",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_016",
+    "intent": "general_question",
+    "secondary_intent": "tdee_query",
+    "text": "Giải thích chất xơ có tác dụng gì và tính TDEE cá nhân của tôi.",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_017",
+    "intent": "calorie_consumed",
+    "secondary_intent": "weight_prediction",
+    "text": "Thống kê kcal từ thức ăn hôm qua rồi dự báo cân nặng sau bảy ngày.",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_018",
+    "intent": "daily_planning",
+    "secondary_intent": "sleep_bedtime",
+    "text": "Sắp xếp lịch sinh hoạt cuối tuần và kiểm tra giờ bắt đầu ngủ đêm qua.",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_019",
+    "intent": "sleep_waketime",
+    "secondary_intent": "meal_recommendation",
+    "text": "Cho xem giờ tỉnh giấc sáng nay, rồi đề xuất một bữa trưa ít dầu mỡ.",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_020",
+    "intent": "progress_analysis",
+    "secondary_intent": "water_remaining",
+    "text": "Nhận xét xu hướng sinh hoạt trong hai tuần qua và tính lượng nước còn cần bổ sung hôm nay.",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_021",
+    "intent": "bmi_query",
+    "secondary_intent": "sleep_score",
+    "text": "chi so khoi co the cua toi la bao nhieu va diem ngu dem qua la may",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_022",
+    "intent": "water_consumed",
+    "secondary_intent": "weight_query",
+    "text": "hom nay toi da uong may ml nuoc roi cho xem can nang moi nhat",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_023",
+    "intent": "calorie_remaining",
+    "secondary_intent": "activity_tracking",
+    "text": "toi con duoc nap bao nhieu kcal va da tap the duc bao nhieu phut",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_024",
+    "intent": "food_logging",
+    "secondary_intent": "sleep_duration",
+    "text": "luu bua phu gom 200g dua hau va xem dem qua ngu duoc may tieng",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_025",
+    "intent": "bmr_query",
+    "secondary_intent": "sleep_waketime",
+    "text": "tinh nang luong co ban va kiem tra sang nay thuc day luc nao",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_026",
+    "intent": "meal_recommendation",
+    "secondary_intent": "water_remaining",
+    "text": "chon mon an toi giup minh roi tinh luong nuoc con thieu",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_027",
+    "intent": "weight_prediction",
+    "secondary_intent": "tdee_query",
+    "text": "du bao can nang sau mot tuan va tinh tong nang luong tieu hao moi ngay",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_028",
+    "intent": "calorie_target",
+    "secondary_intent": "sleep_bedtime",
+    "text": "muc calo moi ngay cua minh la bao nhieu va toi qua di ngu luc may gio",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_029",
+    "intent": "daily_planning",
+    "secondary_intent": "calorie_consumed",
+    "text": "lap lich sinh hoat cho thu bay va thong ke calo da an hom qua",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_030",
+    "intent": "progress_analysis",
+    "secondary_intent": "general_question",
+    "text": "nhan xet tien do suc khoe thang nay va giai thich vai tro cua chat beo",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_031",
+    "intent": "weight_query",
+    "secondary_intent": "water_remaining",
+    "text": "Cho xem cân nặg mới nhất rồi tính lượng nướcc còn thiếu.",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_032",
+    "intent": "sleep_duration",
+    "secondary_intent": "bmi_query",
+    "text": "Đêm qua ngủ bao nhiu tiếng và chỉ số BMI hiện tại là bao nhiêu?",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_033",
+    "intent": "food_logging",
+    "secondary_intent": "activity_tracking",
+    "text": "Ghi 80g thịt gà vừa ănn và xem số bướcc hôm nay.",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_034",
+    "intent": "calorie_consumed",
+    "secondary_intent": "bmr_query",
+    "text": "Tổng calo đã nạpp hôm nay là bao nhiêu, tính thêm BMR giùm.",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_035",
+    "intent": "meal_recommendation",
+    "secondary_intent": "sleep_score",
+    "text": "Gợi ý món ăn trưaa rồi kiểm tra điểm giấcc ngủ.",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_036",
+    "intent": "bmi_query",
+    "secondary_intent": "tdee_query",
+    "text": "Check BMI và TDEE của mình.",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_037",
+    "intent": "activity_tracking",
+    "secondary_intent": "water_consumed",
+    "text": "Xem TG tập TD hn và tổng ml nước đã uống.",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_038",
+    "intent": "calorie_remaining",
+    "secondary_intent": "weight_query",
+    "text": "Còn bn kcal hn? Check cân nặng mới nhất.",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_039",
+    "intent": "sleep_duration",
+    "secondary_intent": "sleep_waketime",
+    "text": "Xem TG ngủ đêm qua và giờ dậy sáng nay.",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_040",
+    "intent": "food_logging",
+    "secondary_intent": "calorie_target",
+    "text": "Log 150g cá hấp, xem mục tiêu kcal/ngày.",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_041",
+    "intent": "progress_analysis",
+    "secondary_intent": "bmi_query",
+    "text": "Sau một tháng duy trì thói quen mới, tôi muốn đánh giá tiến độ sức khỏe và biết chỉ số khối cơ thể hiện tại.",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_042",
+    "intent": "water_consumed",
+    "secondary_intent": "calorie_consumed",
+    "text": "Do đang theo dõi chế độ sinh hoạt, tôi muốn biết tổng nước đã uống từ sáng và tổng năng lượng đã nạp qua thức ăn hôm nay.",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_043",
+    "intent": "meal_recommendation",
+    "secondary_intent": "daily_planning",
+    "text": "Vì mai có tiết học sớm, hãy đề xuất một món ăn sáng nhanh gọn và lập lịch sinh hoạt cho cả ngày mai.",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_044",
+    "intent": "sleep_bedtime",
+    "secondary_intent": "sleep_duration",
+    "text": "Dù không nhớ rõ tối qua, tôi muốn xem giờ bắt đầu ngủ và tổng số phút đã ngủ được hệ thống ghi lại.",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_045",
+    "intent": "weight_prediction",
+    "secondary_intent": "water_remaining",
+    "text": "Với dữ liệu cân nặng đã lưu, hãy dự báo cân nặng sau một tuần; ngoài ra tính lượng nước tôi còn phải uống hôm nay.",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_046",
+    "intent": "food_logging",
+    "secondary_intent": "calorie_remaining",
+    "text": "Sau buổi học tôi vừa ăn 180g sữa chua, hãy ghi lại món đó và cho biết ngân sách calo còn lại trong ngày.",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_047",
+    "intent": "bmr_query",
+    "secondary_intent": "general_question",
+    "text": "Trước khi thay đổi chế độ ăn, tôi muốn tính mức chuyển hóa cơ bản của mình và hiểu vì sao cơ thể cần chất đạm.",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_048",
+    "intent": "activity_tracking",
+    "secondary_intent": "sleep_score",
+    "text": "Vì đang theo dõi khả năng phục hồi, hãy cho xem tổng thời gian vận động hôm qua và điểm chất lượng giấc ngủ đêm qua.",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_049",
+    "intent": "calorie_target",
+    "secondary_intent": "weight_query",
+    "text": "Để chuẩn bị cho lần kiểm tra sức khỏe, hãy mở mục tiêu năng lượng hằng ngày và số cân gần nhất trong hồ sơ.",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_MULTI_050",
+    "intent": "sleep_waketime",
+    "secondary_intent": "progress_analysis",
+    "text": "Sau khi xem giờ thức dậy sáng nay, hãy phân tích xu hướng sinh hoạt của tôi trong tháng vừa rồi.",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  }
+]

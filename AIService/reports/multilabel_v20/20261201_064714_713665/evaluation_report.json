@@ -1,0 +1,64 @@
+{
+  "version": "multilabel-v2.0-baseline",
+  "single_training": 4200,
+  "synthetic_multi_training": 2280,
+  "scored_samples": 450,
+  "threshold_results": [
+    {
+      "threshold": 0.4,
+      "exact_match": 0.7266666666666667,
+      "single_exact": 0.7175,
+      "multi_exact": 0.8,
+      "macro_f1": 0.8584864343877884,
+      "empty_rate": 0.044444444444444446
+    },
+    {
+      "threshold": 0.5,
+      "exact_match": 0.7466666666666667,
+      "single_exact": 0.745,
+      "multi_exact": 0.76,
+      "macro_f1": 0.8579292050656185,
+      "empty_rate": 0.05333333333333334
+    },
+    {
+      "threshold": 0.6,
+      "exact_match": 0.7555555555555555,
+      "single_exact": 0.7625,
+      "multi_exact": 0.7,
+      "macro_f1": 0.8616035537445651,
+      "empty_rate": 0.08444444444444445
+    },
+    {
+      "threshold": 0.7,
+      "exact_match": 0.7555555555555555,
+      "single_exact": 0.7675,
+      "multi_exact": 0.66,
+      "macro_f1": 0.8560918138720945,
+      "empty_rate": 0.12666666666666668
+    },
+    {
+      "threshold": 0.8,
+      "exact_match": 0.7244444444444444,
+      "single_exact": 0.7425,
+      "multi_exact": 0.58,
+      "macro_f1": 0.8337196951372323,
+      "empty_rate": 0.17333333333333334
+    }
+  ],
+  "selected": {
+    "threshold": 0.6,
+    "exact_match": 0.7555555555555555,
+    "single_exact": 0.7625,
+    "multi_exact": 0.7,
+    "macro_f1": 0.8616035537445651,
+    "empty_rate": 0.08444444444444445
+  },
+  "model_sha256": "3903fcd33216dd1b10c698297148c6140f232f1208ae8f7da6f44e22d5a9012d",
+  "source_hashes": {
+    "data\\processed\\intent_v22\\train.csv": "4eefca8fb1a9a799f31cfa70738f45452bd2a64bae9d8dd12f8aab1beeed4a1c",
+    "data\\benchmark\\intent_independent\\final\\frozen\\final.csv": "22564ac6bd7d13794e43e16dab2031eb41f7406afb3519bf49ea8dd1cf1a4b89"
+  },
+  "evaluation_scope": "v1.3 final reused for threshold selection; not independent",
+  "ood_and_ambiguous_not_scored": true,
+  "integration_ready": false
+}

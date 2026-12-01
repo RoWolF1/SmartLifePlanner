@@ -1,0 +1,363 @@
+{
+    "dataset": "development-v1.0",
+    "dataset_sha256": "8ad38fc4e076a2784248839ea1839074790a8cb62f91b9b22d959dda32cc73bf",
+    "total_samples": 220,
+    "evaluation_type": "provisional_development",
+    "human_review_completed": false,
+    "semantic_leakage_reviewed": false,
+    "calibrated": false,
+    "ood_detection_evaluated": false,
+    "router_evaluated": false,
+    "independent_final_test": false,
+    "integration_ready": false,
+    "results": {
+        "v2.2": {
+            "model_sha256": "7c009d6f9b4a30a35d379debcc13fd20d9cef5f009f0908c2d9d9f8181b09946",
+            "single_intent": {
+                "accuracy": 0.90625,
+                "precision_macro": 0.9203769841269842,
+                "recall_macro": 0.90625,
+                "f1_macro": 0.9064085505997271,
+                "total_samples": 160,
+                "correct": 145,
+                "incorrect": 15,
+                "latency_ms_per_sample": 0.3338859091110697
+            },
+            "language_style": {
+                "abbreviation": {
+                    "samples": 20,
+                    "correct": 18,
+                    "accuracy": 0.9
+                },
+                "accent_free": {
+                    "samples": 40,
+                    "correct": 37,
+                    "accuracy": 0.925
+                },
+                "complex": {
+                    "samples": 20,
+                    "correct": 16,
+                    "accuracy": 0.8
+                },
+                "natural": {
+                    "samples": 60,
+                    "correct": 55,
+                    "accuracy": 0.9166666666666666
+                },
+                "typo": {
+                    "samples": 20,
+                    "correct": 19,
+                    "accuracy": 0.95
+                }
+            },
+            "per_intent": {
+                "activity_tracking": {
+                    "samples": 8,
+                    "correct": 5,
+                    "recall": 0.625
+                },
+                "bmi_query": {
+                    "samples": 8,
+                    "correct": 8,
+                    "recall": 1.0
+                },
+                "bmr_query": {
+                    "samples": 8,
+                    "correct": 8,
+                    "recall": 1.0
+                },
+                "calorie_consumed": {
+                    "samples": 8,
+                    "correct": 7,
+                    "recall": 0.875
+                },
+                "calorie_remaining": {
+                    "samples": 8,
+                    "correct": 8,
+                    "recall": 1.0
+                },
+                "calorie_target": {
+                    "samples": 8,
+                    "correct": 8,
+                    "recall": 1.0
+                },
+                "daily_planning": {
+                    "samples": 8,
+                    "correct": 8,
+                    "recall": 1.0
+                },
+                "food_logging": {
+                    "samples": 8,
+                    "correct": 8,
+                    "recall": 1.0
+                },
+                "general_question": {
+                    "samples": 8,
+                    "correct": 5,
+                    "recall": 0.625
+                },
+                "meal_recommendation": {
+                    "samples": 8,
+                    "correct": 8,
+                    "recall": 1.0
+                },
+                "progress_analysis": {
+                    "samples": 8,
+                    "correct": 6,
+                    "recall": 0.75
+                },
+                "sleep_bedtime": {
+                    "samples": 8,
+                    "correct": 7,
+                    "recall": 0.875
+                },
+                "sleep_duration": {
+                    "samples": 8,
+                    "correct": 7,
+                    "recall": 0.875
+                },
+                "sleep_score": {
+                    "samples": 8,
+                    "correct": 7,
+                    "recall": 0.875
+                },
+                "sleep_waketime": {
+                    "samples": 8,
+                    "correct": 8,
+                    "recall": 1.0
+                },
+                "tdee_query": {
+                    "samples": 8,
+                    "correct": 8,
+                    "recall": 1.0
+                },
+                "water_consumed": {
+                    "samples": 8,
+                    "correct": 8,
+                    "recall": 1.0
+                },
+                "water_remaining": {
+                    "samples": 8,
+                    "correct": 7,
+                    "recall": 0.875
+                },
+                "weight_prediction": {
+                    "samples": 8,
+                    "correct": 8,
+                    "recall": 1.0
+                },
+                "weight_query": {
+                    "samples": 8,
+                    "correct": 6,
+                    "recall": 0.75
+                }
+            },
+            "multi_intent": {
+                "samples": 20,
+                "both_intents_top2": 19,
+                "both_intents_top2_rate": 0.95,
+                "at_least_one_top2_rate": 1.0
+            },
+            "decision_score_summary": {
+                "ambiguous": {
+                    "samples": 20,
+                    "mean_top1_score": -0.14762352084655775,
+                    "mean_margin": 0.3800348555012256,
+                    "median_margin": 0.25461585356280203
+                },
+                "multi": {
+                    "samples": 20,
+                    "mean_top1_score": 0.6027960179839458,
+                    "mean_margin": 0.5438660723626344,
+                    "median_margin": 0.43166309822439497
+                },
+                "ood": {
+                    "samples": 20,
+                    "mean_top1_score": -0.30259005712657794,
+                    "mean_margin": 0.23691944226655753,
+                    "median_margin": 0.12717519451555637
+                },
+                "single": {
+                    "samples": 160,
+                    "mean_top1_score": 0.4662463851080488,
+                    "mean_margin": 1.0636220090267845,
+                    "median_margin": 1.0885412992413532
+                }
+            }
+        },
+        "v2.3": {
+            "model_sha256": "41bdf3485a86c48df7cb4a253033718b325697edaf0c4cc6176f3a9c01e3c1c9",
+            "single_intent": {
+                "accuracy": 0.88125,
+                "precision_macro": 0.8984469696969697,
+                "recall_macro": 0.88125,
+                "f1_macro": 0.8760743251416626,
+                "total_samples": 160,
+                "correct": 141,
+                "incorrect": 19,
+                "latency_ms_per_sample": 0.16929045457138936
+            },
+            "language_style": {
+                "abbreviation": {
+                    "samples": 20,
+                    "correct": 19,
+                    "accuracy": 0.95
+                },
+                "accent_free": {
+                    "samples": 40,
+                    "correct": 30,
+                    "accuracy": 0.75
+                },
+                "complex": {
+                    "samples": 20,
+                    "correct": 18,
+                    "accuracy": 0.9
+                },
+                "natural": {
+                    "samples": 60,
+                    "correct": 55,
+                    "accuracy": 0.9166666666666666
+                },
+                "typo": {
+                    "samples": 20,
+                    "correct": 19,
+                    "accuracy": 0.95
+                }
+            },
+            "per_intent": {
+                "activity_tracking": {
+                    "samples": 8,
+                    "correct": 4,
+                    "recall": 0.5
+                },
+                "bmi_query": {
+                    "samples": 8,
+                    "correct": 8,
+                    "recall": 1.0
+                },
+                "bmr_query": {
+                    "samples": 8,
+                    "correct": 7,
+                    "recall": 0.875
+                },
+                "calorie_consumed": {
+                    "samples": 8,
+                    "correct": 5,
+                    "recall": 0.625
+                },
+                "calorie_remaining": {
+                    "samples": 8,
+                    "correct": 7,
+                    "recall": 0.875
+                },
+                "calorie_target": {
+                    "samples": 8,
+                    "correct": 8,
+                    "recall": 1.0
+                },
+                "daily_planning": {
+                    "samples": 8,
+                    "correct": 8,
+                    "recall": 1.0
+                },
+                "food_logging": {
+                    "samples": 8,
+                    "correct": 8,
+                    "recall": 1.0
+                },
+                "general_question": {
+                    "samples": 8,
+                    "correct": 8,
+                    "recall": 1.0
+                },
+                "meal_recommendation": {
+                    "samples": 8,
+                    "correct": 7,
+                    "recall": 0.875
+                },
+                "progress_analysis": {
+                    "samples": 8,
+                    "correct": 8,
+                    "recall": 1.0
+                },
+                "sleep_bedtime": {
+                    "samples": 8,
+                    "correct": 5,
+                    "recall": 0.625
+                },
+                "sleep_duration": {
+                    "samples": 8,
+                    "correct": 6,
+                    "recall": 0.75
+                },
+                "sleep_score": {
+                    "samples": 8,
+                    "correct": 7,
+                    "recall": 0.875
+                },
+                "sleep_waketime": {
+                    "samples": 8,
+                    "correct": 8,
+                    "recall": 1.0
+                },
+                "tdee_query": {
+                    "samples": 8,
+                    "correct": 8,
+                    "recall": 1.0
+                },
+                "water_consumed": {
+                    "samples": 8,
+                    "correct": 8,
+                    "recall": 1.0
+                },
+                "water_remaining": {
+                    "samples": 8,
+                    "correct": 8,
+                    "recall": 1.0
+                },
+                "weight_prediction": {
+                    "samples": 8,
+                    "correct": 8,
+                    "recall": 1.0
+                },
+                "weight_query": {
+                    "samples": 8,
+                    "correct": 5,
+                    "recall": 0.625
+                }
+            },
+            "multi_intent": {
+                "samples": 20,
+                "both_intents_top2": 20,
+                "both_intents_top2_rate": 1.0,
+                "at_least_one_top2_rate": 1.0
+            },
+            "decision_score_summary": {
+                "ambiguous": {
+                    "samples": 20,
+                    "mean_top1_score": -0.14090498951901445,
+                    "mean_margin": 0.39236538150000133,
+                    "median_margin": 0.28926912984614894
+                },
+                "multi": {
+                    "samples": 20,
+                    "mean_top1_score": 0.5012481058059884,
+                    "mean_margin": 0.44891171909184563,
+                    "median_margin": 0.37738685061427674
+                },
+                "ood": {
+                    "samples": 20,
+                    "mean_top1_score": -0.20864686761850854,
+                    "mean_margin": 0.35640387214026514,
+                    "median_margin": 0.260428119776531
+                },
+                "single": {
+                    "samples": 160,
+                    "mean_top1_score": 0.5150975277243095,
+                    "mean_margin": 1.1161493966289586,
+                    "median_margin": 1.2018835229095117
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,204 @@
+{
+    "model_version": "intent-v2.0",
+    "data_source": "synthetic_template",
+    "random_seed": 42,
+    "train_samples": 1400,
+    "validation_samples": 300,
+    "total_classes": 20,
+    "feature_extraction": {
+        "word_ngram_range": [
+            1,
+            2
+        ],
+        "char_ngram_range": [
+            2,
+            5
+        ]
+    },
+    "selection_metric": "validation_f1_macro",
+    "selected_model": "LinearSVM",
+    "results": {
+        "LogisticRegression": {
+            "training_seconds": 0.3371612000046298,
+            "train_metrics": {
+                "accuracy": 1.0,
+                "precision_macro": 1.0,
+                "recall_macro": 1.0,
+                "f1_macro": 1.0
+            },
+            "validation_metrics": {
+                "accuracy": 0.8333333333333334,
+                "precision_macro": 0.7666666666666666,
+                "recall_macro": 0.8,
+                "f1_macro": 0.7633333333333333
+            }
+        },
+        "LinearSVM": {
+            "training_seconds": 0.2627346000081161,
+            "train_metrics": {
+                "accuracy": 1.0,
+                "precision_macro": 1.0,
+                "recall_macro": 1.0,
+                "f1_macro": 1.0
+            },
+            "validation_metrics": {
+                "accuracy": 0.8666666666666667,
+                "precision_macro": 0.8156015037593984,
+                "recall_macro": 0.85,
+                "f1_macro": 0.8132632464255677
+            }
+        },
+        "MultinomialNB": {
+            "training_seconds": 0.10142120000091381,
+            "train_metrics": {
+                "accuracy": 1.0,
+                "precision_macro": 1.0,
+                "recall_macro": 1.0,
+                "f1_macro": 1.0
+            },
+            "validation_metrics": {
+                "accuracy": 0.6433333333333333,
+                "precision_macro": 0.5850508187464709,
+                "recall_macro": 0.6575,
+                "f1_macro": 0.5799633918712865
+            }
+        }
+    },
+    "classification_report": {
+        "activity_tracking": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 10.0
+        },
+        "bmi_query": {
+            "precision": 0.9523809523809523,
+            "recall": 1.0,
+            "f1-score": 0.975609756097561,
+            "support": 20.0
+        },
+        "bmr_query": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 10.0
+        },
+        "calorie_consumed": {
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1-score": 0.8,
+            "support": 20.0
+        },
+        "calorie_remaining": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 10.0
+        },
+        "calorie_target": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1-score": 0.6666666666666666,
+            "support": 20.0
+        },
+        "daily_planning": {
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1-score": 0.6666666666666666,
+            "support": 10.0
+        },
+        "food_logging": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 20.0
+        },
+        "general_question": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 10.0
+        },
+        "meal_recommendation": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 20.0
+        },
+        "progress_analysis": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 10.0
+        },
+        "sleep_bedtime": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 20.0
+        },
+        "sleep_duration": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 10.0
+        },
+        "sleep_score": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 20.0
+        },
+        "sleep_waketime": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 10.0
+        },
+        "tdee_query": {
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1-score": 0.8,
+            "support": 20.0
+        },
+        "water_consumed": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 10.0
+        },
+        "water_remaining": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 20.0
+        },
+        "weight_prediction": {
+            "precision": 0.5263157894736842,
+            "recall": 1.0,
+            "f1-score": 0.6896551724137931,
+            "support": 10.0
+        },
+        "weight_query": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1-score": 0.6666666666666666,
+            "support": 20.0
+        },
+        "accuracy": 0.8666666666666667,
+        "macro avg": {
+            "precision": 0.8156015037593984,
+            "recall": 0.85,
+            "f1-score": 0.8132632464255677,
+            "support": 300.0
+        },
+        "weighted avg": {
+            "precision": 0.8532581453634086,
+            "recall": 0.8666666666666667,
+            "f1-score": 0.8391402672647417,
+            "support": 300.0
+        }
+    },
+    "model_size_bytes": 598888,
+    "test_set_used": false
+}

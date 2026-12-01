@@ -1,0 +1,31 @@
+﻿benchmark_id,text,intent,source,review_status,prediction_v2.0,correct_v2.0,prediction_v2.1,correct_v2.1
+bmr_query_07,Tính mức tiêu hao khi cơ thể nghỉ hoàn toàn,bmr_query,ai_authored_benchmark,pending,tdee_query,False,bmr_query,True
+sleep_duration_02,Từ lúc vào giấc tới khi tỉnh là bao nhiêu phút?,sleep_duration,ai_authored_benchmark,pending,sleep_waketime,False,sleep_duration,True
+calorie_consumed_06,Tổng năng lượng của những bữa đã đánh dấu hoàn thành?,calorie_consumed,ai_authored_benchmark,pending,bmr_query,False,calorie_consumed,True
+general_question_05,Uống nước đều đặn có lợi như thế nào?,general_question,ai_authored_benchmark,pending,progress_analysis,False,general_question,True
+sleep_waketime_05,Check giờ wake up trong app,sleep_waketime,ai_authored_benchmark,pending,sleep_bedtime,False,sleep_waketime,True
+weight_prediction_06,Theo đà hiện tại số cân sẽ biến động thế nào trong tuần tới?,weight_prediction,ai_authored_benchmark,pending,progress_analysis,False,weight_prediction,True
+activity_tracking_02,Các bài tập hôm nay cộng lại đốt mấy kcal?,activity_tracking,ai_authored_benchmark,pending,calorie_remaining,False,activity_tracking,True
+weight_query_01,Lần cuối đứng lên cân mình được ghi mấy ký?,weight_query,ai_authored_benchmark,pending,sleep_waketime,False,weight_query,True
+water_consumed_03,Đến giờ uống được mấy lít rồi nhỉ?,water_consumed,ai_authored_benchmark,pending,sleep_waketime,False,water_consumed,True
+progress_analysis_08,Cho biết xu hướng cải thiện qua các bản ghi gần đây,progress_analysis,ai_authored_benchmark,pending,weight_prediction,False,progress_analysis,True
+water_consumed_10,Tổng các bản ghi bổ sung nước hôm nay?,water_consumed,ai_authored_benchmark,pending,water_remaining,False,water_consumed,True
+food_logging_04,ghi lai bua trua 1 bat pho ga,food_logging,ai_authored_benchmark,pending,weight_prediction,False,food_logging,True
+sleep_waketime_01,Hôm nay mình mở mắt vào giờ nào?,sleep_waketime,ai_authored_benchmark,pending,sleep_bedtime,False,sleep_waketime,True
+sleep_duration_04,dem qua ngu duoc may tieng,sleep_duration,ai_authored_benchmark,pending,sleep_bedtime,False,sleep_duration,True
+water_consumed_01,Từ sáng mình đã nạp tổng mấy ml chất lỏng được ghi nhận?,water_consumed,ai_authored_benchmark,pending,calorie_consumed,False,water_consumed,True
+bmi_query_02,Lấy cân nặng chia bình phương chiều cao giúp mình,bmi_query,ai_authored_benchmark,pending,weight_query,False,bmi_query,True
+weight_prediction_10,Nếu sinh hoạt không đổi thì tuần tới số cân khoảng bao nhiêu?,weight_prediction,ai_authored_benchmark,pending,progress_analysis,False,weight_prediction,True
+sleep_bedtime_02,Mốc giờ vào giấc gần đây nhất là gì?,sleep_bedtime,ai_authored_benchmark,pending,sleep_waketime,False,sleep_bedtime,True
+general_question_09,Làm sao hình thành thói quen ăn uống điều độ?,general_question,ai_authored_benchmark,pending,progress_analysis,False,general_question,True
+sleep_duration_01,Đêm vừa rồi mình chợp mắt được tổng cộng mấy tiếng?,sleep_duration,ai_authored_benchmark,pending,activity_tracking,False,sleep_duration,True
+sleep_bedtime_09,Giờ vào giấc đã ghi nhận gần nhất?,sleep_bedtime,ai_authored_benchmark,pending,sleep_waketime,False,sleep_bedtime,True
+weight_query_03,Hiện mình có trọng lượng bao nhiêu?,weight_query,ai_authored_benchmark,pending,calorie_remaining,False,weight_query,True
+tdee_query_05,Check tổng energy expenditure,tdee_query,ai_authored_benchmark,pending,activity_tracking,False,tdee_query,True
+tdee_query_06,Cơ thể dùng hết mấy kcal mỗi ngày tính cả sinh hoạt?,tdee_query,ai_authored_benchmark,pending,calorie_target,False,tdee_query,True
+weight_query_08,Cho xem số cân đã nhập lần trước,weight_query,ai_authored_benchmark,pending,sleep_duration,False,weight_query,True
+bmi_query_07,Từ thông tin chiều cao cân nặng hãy tính BMI,bmi_query,ai_authored_benchmark,pending,weight_query,False,bmi_query,True
+sleep_duration_10,Đêm trước mình nghỉ được mấy tiếng tất cả?,sleep_duration,ai_authored_benchmark,pending,calorie_remaining,False,sleep_duration,True
+food_logging_06,Cập nhật thực phẩm đã dùng: 200ml sữa,food_logging,ai_authored_benchmark,pending,calorie_consumed,False,food_logging,True
+bmr_query_03,Cho mình con số basal metabolic rate,bmr_query,ai_authored_benchmark,pending,bmi_query,False,bmr_query,True
+activity_tracking_04,hom nay di duoc may buoc,activity_tracking,ai_authored_benchmark,pending,food_logging,False,activity_tracking,True

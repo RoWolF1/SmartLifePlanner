@@ -1,0 +1,109 @@
+﻿text,intent,family_id,source,predicted_intent,correct
+"ai ơi, đánh giá sự thay đổi lối sống",progress_analysis,progress_analysis_05,synthetic_template,general_question,False
+"bạn ơi, tôi lên giường lúc nào",sleep_bedtime,sleep_bedtime_02,synthetic_template,sleep_waketime,False
+bmr mỗi ngày của tôi,bmr_query,bmr_query_08,synthetic_template,calorie_target,False
+mình muốn biết: giấc ngủ đêm qua dài bao nhiêu,sleep_duration,sleep_duration_08,synthetic_template,sleep_bedtime,False
+nhờ bạn hỗ trợ: tuần tới tôi sẽ nặng bao nhiêu,weight_prediction,weight_prediction_01,synthetic_template,weight_query,False
+phân tích xu hướng vận động gần đây,progress_analysis,progress_analysis_03,synthetic_template,activity_tracking,False
+tôi có thể thay đổi bao nhiêu kg trong tuần tới với,weight_prediction,weight_prediction_07,synthetic_template,calorie_remaining,False
+cho mình hỏi: phân tích xu hướng vận động gần đây,progress_analysis,progress_analysis_03,synthetic_template,activity_tracking,False
+nhờ bạn hỗ trợ: phân tích xu hướng vận động gần đây,progress_analysis,progress_analysis_03,synthetic_template,activity_tracking,False
+cho mình hỏi: đánh giá bmi dựa trên cân nặng và chiều cao,bmi_query,bmi_query_09,synthetic_template,weight_query,False
+mình muốn biết: tôi có thể thay đổi bao nhiêu kg trong tuần tới,weight_prediction,weight_prediction_07,synthetic_template,calorie_remaining,False
+"ai ơi, tuần tới tôi sẽ nặng bao nhiêu",weight_prediction,weight_prediction_01,synthetic_template,weight_query,False
+cho mình hỏi: giấc ngủ đêm qua dài bao nhiêu,sleep_duration,sleep_duration_08,synthetic_template,sleep_bedtime,False
+nhờ bạn hỗ trợ: đánh giá bmi dựa trên cân nặng và chiều cao,bmi_query,bmi_query_09,synthetic_template,weight_query,False
+giấc ngủ đêm qua dài bao nhiêu?,sleep_duration,sleep_duration_08,synthetic_template,sleep_bedtime,False
+nhờ bạn hỗ trợ: tôi lên giường lúc nào,sleep_bedtime,sleep_bedtime_02,synthetic_template,sleep_waketime,False
+"giúp mình nhé, đánh giá bmi dựa trên cân nặng và chiều cao",bmi_query,bmi_query_09,synthetic_template,weight_query,False
+tôi đã bổ sung bao nhiêu nước,water_consumed,water_consumed_08,synthetic_template,water_remaining,False
+"bạn ơi, giấc ngủ đêm qua dài bao nhiêu",sleep_duration,sleep_duration_08,synthetic_template,sleep_bedtime,False
+tôi nên cải thiện thói quen sinh hoạt thế nào?,general_question,general_question_02,synthetic_template,progress_analysis,False
+nhờ bạn hỗ trợ: giấc ngủ đêm qua dài bao nhiêu,sleep_duration,sleep_duration_08,synthetic_template,sleep_bedtime,False
+tôi nên cải thiện thói quen sinh hoạt thế nào nhé,general_question,general_question_02,synthetic_template,progress_analysis,False
+tuần tới tôi sẽ nặng bao nhiêu nhé,weight_prediction,weight_prediction_01,synthetic_template,weight_query,False
+"ai ơi, chỉ tiêu kcal hằng ngày",calorie_target,calorie_target_06,synthetic_template,tdee_query,False
+cho mình hỏi: chỉ tiêu kcal hằng ngày,calorie_target,calorie_target_06,synthetic_template,tdee_query,False
+cho mình hỏi: tôi có thể thay đổi bao nhiêu kg trong tuần tới,weight_prediction,weight_prediction_07,synthetic_template,calorie_remaining,False
+"bạn ơi, phân tích xu hướng vận động gần đây",progress_analysis,progress_analysis_03,synthetic_template,activity_tracking,False
+"bạn ơi, đánh giá sự thay đổi lối sống",progress_analysis,progress_analysis_05,synthetic_template,general_question,False
+tôi lên giường lúc nào nhé,sleep_bedtime,sleep_bedtime_02,synthetic_template,sleep_waketime,False
+nhờ bạn hỗ trợ: tôi có thể thay đổi bao nhiêu kg trong tuần tới,weight_prediction,weight_prediction_07,synthetic_template,calorie_remaining,False
+chỉ tiêu kcal hằng ngày?,calorie_target,calorie_target_06,synthetic_template,tdee_query,False
+"ai ơi, tôi đã bổ sung bao nhiêu nước",water_consumed,water_consumed_08,synthetic_template,water_remaining,False
+"giúp mình nhé, tôi lên giường lúc nào",sleep_bedtime,sleep_bedtime_02,synthetic_template,sleep_waketime,False
+phân tích xu hướng vận động gần đây với,progress_analysis,progress_analysis_03,synthetic_template,activity_tracking,False
+"giúp mình nhé, tôi nên cải thiện thói quen sinh hoạt thế nào",general_question,general_question_02,synthetic_template,progress_analysis,False
+giấc ngủ đêm qua dài bao nhiêu,sleep_duration,sleep_duration_08,synthetic_template,sleep_bedtime,False
+"ai ơi, tôi có thể thay đổi bao nhiêu kg trong tuần tới",weight_prediction,weight_prediction_07,synthetic_template,calorie_remaining,False
+nhờ bạn hỗ trợ: tôi nên cải thiện thói quen sinh hoạt thế nào,general_question,general_question_02,synthetic_template,progress_analysis,False
+đánh giá sự thay đổi lối sống?,progress_analysis,progress_analysis_05,synthetic_template,general_question,False
+tuần tới tôi sẽ nặng bao nhiêu?,weight_prediction,weight_prediction_01,synthetic_template,weight_query,False
+"giúp mình nhé, tuần tới tôi sẽ nặng bao nhiêu",weight_prediction,weight_prediction_01,synthetic_template,weight_query,False
+"giúp mình nhé, phân tích xu hướng vận động gần đây",progress_analysis,progress_analysis_03,synthetic_template,activity_tracking,False
+tôi lên giường lúc nào,sleep_bedtime,sleep_bedtime_02,synthetic_template,sleep_waketime,False
+cho mình hỏi: tôi lên giường lúc nào,sleep_bedtime,sleep_bedtime_02,synthetic_template,sleep_waketime,False
+tôi lên giường lúc nào?,sleep_bedtime,sleep_bedtime_02,synthetic_template,sleep_waketime,False
+"ai ơi, tôi nên cải thiện thói quen sinh hoạt thế nào",general_question,general_question_02,synthetic_template,progress_analysis,False
+"bạn ơi, đánh giá bmi dựa trên cân nặng và chiều cao",bmi_query,bmi_query_09,synthetic_template,weight_query,False
+nhờ bạn hỗ trợ: chỉ tiêu kcal hằng ngày,calorie_target,calorie_target_06,synthetic_template,tdee_query,False
+tuần tới tôi sẽ nặng bao nhiêu,weight_prediction,weight_prediction_01,synthetic_template,weight_query,False
+"ai ơi, giấc ngủ đêm qua dài bao nhiêu",sleep_duration,sleep_duration_08,synthetic_template,sleep_bedtime,False
+chỉ tiêu kcal hằng ngày,calorie_target,calorie_target_06,synthetic_template,tdee_query,False
+phân tích xu hướng vận động gần đây?,progress_analysis,progress_analysis_03,synthetic_template,activity_tracking,False
+"giúp mình nhé, bmr mỗi ngày của tôi",bmr_query,bmr_query_08,synthetic_template,calorie_target,False
+đánh giá bmi dựa trên cân nặng và chiều cao với,bmi_query,bmi_query_09,synthetic_template,weight_query,False
+"bạn ơi, tôi có thể thay đổi bao nhiêu kg trong tuần tới",weight_prediction,weight_prediction_07,synthetic_template,calorie_remaining,False
+mình muốn biết: tôi lên giường lúc nào,sleep_bedtime,sleep_bedtime_02,synthetic_template,sleep_waketime,False
+"giúp mình nhé, tôi đã bổ sung bao nhiêu nước",water_consumed,water_consumed_08,synthetic_template,water_remaining,False
+bmr mỗi ngày của tôi nhé,bmr_query,bmr_query_08,synthetic_template,calorie_target,False
+"bạn ơi, chỉ tiêu kcal hằng ngày",calorie_target,calorie_target_06,synthetic_template,tdee_query,False
+nhờ bạn hỗ trợ: tôi đã bổ sung bao nhiêu nước,water_consumed,water_consumed_08,synthetic_template,water_remaining,False
+đánh giá bmi dựa trên cân nặng và chiều cao,bmi_query,bmi_query_09,synthetic_template,weight_query,False
+tôi có thể thay đổi bao nhiêu kg trong tuần tới nhé,weight_prediction,weight_prediction_07,synthetic_template,calorie_remaining,False
+tôi đã bổ sung bao nhiêu nước nhé,water_consumed,water_consumed_08,synthetic_template,water_remaining,False
+"ai ơi, tôi lên giường lúc nào",sleep_bedtime,sleep_bedtime_02,synthetic_template,sleep_waketime,False
+"bạn ơi, bmr mỗi ngày của tôi",bmr_query,bmr_query_08,synthetic_template,calorie_target,False
+đánh giá sự thay đổi lối sống,progress_analysis,progress_analysis_05,synthetic_template,general_question,False
+tôi đã bổ sung bao nhiêu nước?,water_consumed,water_consumed_08,synthetic_template,water_remaining,False
+mình muốn biết: đánh giá bmi dựa trên cân nặng và chiều cao,bmi_query,bmi_query_09,synthetic_template,weight_query,False
+"ai ơi, bmr mỗi ngày của tôi",bmr_query,bmr_query_08,synthetic_template,calorie_target,False
+cho mình hỏi: đánh giá sự thay đổi lối sống,progress_analysis,progress_analysis_05,synthetic_template,general_question,False
+cho mình hỏi: tuần tới tôi sẽ nặng bao nhiêu,weight_prediction,weight_prediction_01,synthetic_template,weight_query,False
+tôi nên cải thiện thói quen sinh hoạt thế nào,general_question,general_question_02,synthetic_template,progress_analysis,False
+cho mình hỏi: tôi nên cải thiện thói quen sinh hoạt thế nào,general_question,general_question_02,synthetic_template,progress_analysis,False
+mình muốn biết: tuần tới tôi sẽ nặng bao nhiêu,weight_prediction,weight_prediction_01,synthetic_template,weight_query,False
+phân tích xu hướng vận động gần đây nhé,progress_analysis,progress_analysis_03,synthetic_template,activity_tracking,False
+bmr mỗi ngày của tôi với,bmr_query,bmr_query_08,synthetic_template,calorie_target,False
+mình muốn biết: tôi nên cải thiện thói quen sinh hoạt thế nào,general_question,general_question_02,synthetic_template,progress_analysis,False
+"bạn ơi, tuần tới tôi sẽ nặng bao nhiêu",weight_prediction,weight_prediction_01,synthetic_template,weight_query,False
+đánh giá bmi dựa trên cân nặng và chiều cao nhé,bmi_query,bmi_query_09,synthetic_template,weight_query,False
+"giúp mình nhé, chỉ tiêu kcal hằng ngày",calorie_target,calorie_target_06,synthetic_template,tdee_query,False
+cho mình hỏi: tôi đã bổ sung bao nhiêu nước,water_consumed,water_consumed_08,synthetic_template,water_remaining,False
+giấc ngủ đêm qua dài bao nhiêu nhé,sleep_duration,sleep_duration_08,synthetic_template,sleep_bedtime,False
+cho mình hỏi: bmr mỗi ngày của tôi,bmr_query,bmr_query_08,synthetic_template,calorie_target,False
+tôi có thể thay đổi bao nhiêu kg trong tuần tới,weight_prediction,weight_prediction_07,synthetic_template,calorie_remaining,False
+đánh giá sự thay đổi lối sống nhé,progress_analysis,progress_analysis_05,synthetic_template,general_question,False
+mình muốn biết: bmr mỗi ngày của tôi,bmr_query,bmr_query_08,synthetic_template,calorie_target,False
+tôi nên cải thiện thói quen sinh hoạt thế nào với,general_question,general_question_02,synthetic_template,progress_analysis,False
+nhờ bạn hỗ trợ: bmr mỗi ngày của tôi,bmr_query,bmr_query_08,synthetic_template,calorie_target,False
+mình muốn biết: chỉ tiêu kcal hằng ngày,calorie_target,calorie_target_06,synthetic_template,tdee_query,False
+bmr mỗi ngày của tôi?,bmr_query,bmr_query_08,synthetic_template,calorie_target,False
+"bạn ơi, tôi đã bổ sung bao nhiêu nước",water_consumed,water_consumed_08,synthetic_template,water_remaining,False
+chỉ tiêu kcal hằng ngày với,calorie_target,calorie_target_06,synthetic_template,tdee_query,False
+"giúp mình nhé, đánh giá sự thay đổi lối sống",progress_analysis,progress_analysis_05,synthetic_template,general_question,False
+tuần tới tôi sẽ nặng bao nhiêu với,weight_prediction,weight_prediction_01,synthetic_template,weight_query,False
+tôi đã bổ sung bao nhiêu nước với,water_consumed,water_consumed_08,synthetic_template,water_remaining,False
+tôi lên giường lúc nào với,sleep_bedtime,sleep_bedtime_02,synthetic_template,sleep_waketime,False
+"giúp mình nhé, giấc ngủ đêm qua dài bao nhiêu",sleep_duration,sleep_duration_08,synthetic_template,sleep_bedtime,False
+"ai ơi, phân tích xu hướng vận động gần đây",progress_analysis,progress_analysis_03,synthetic_template,activity_tracking,False
+"ai ơi, đánh giá bmi dựa trên cân nặng và chiều cao",bmi_query,bmi_query_09,synthetic_template,weight_query,False
+đánh giá sự thay đổi lối sống với,progress_analysis,progress_analysis_05,synthetic_template,general_question,False
+"giúp mình nhé, tôi có thể thay đổi bao nhiêu kg trong tuần tới",weight_prediction,weight_prediction_07,synthetic_template,calorie_remaining,False
+mình muốn biết: tôi đã bổ sung bao nhiêu nước,water_consumed,water_consumed_08,synthetic_template,water_remaining,False
+"bạn ơi, tôi nên cải thiện thói quen sinh hoạt thế nào",general_question,general_question_02,synthetic_template,progress_analysis,False
+mình muốn biết: phân tích xu hướng vận động gần đây,progress_analysis,progress_analysis_03,synthetic_template,activity_tracking,False
+chỉ tiêu kcal hằng ngày nhé,calorie_target,calorie_target_06,synthetic_template,tdee_query,False
+đánh giá bmi dựa trên cân nặng và chiều cao?,bmi_query,bmi_query_09,synthetic_template,weight_query,False
+giấc ngủ đêm qua dài bao nhiêu với,sleep_duration,sleep_duration_08,synthetic_template,sleep_bedtime,False
+tôi có thể thay đổi bao nhiêu kg trong tuần tới?,weight_prediction,weight_prediction_07,synthetic_template,calorie_remaining,False

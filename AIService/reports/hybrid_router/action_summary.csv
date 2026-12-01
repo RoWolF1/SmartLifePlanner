@@ -1,0 +1,5 @@
+sample_type,route,multi_route,clarify,reject_ood
+single,64,2,94,0
+multi,0,12,8,0
+ambiguous,0,0,20,0
+ood,0,0,0,20

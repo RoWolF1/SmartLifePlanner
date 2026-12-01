@@ -1,0 +1,18 @@
+{
+    "router_version": "hybrid-intent-v1.0-dev",
+    "base_model": "intent-v2.2",
+    "calibrated_model": "intent-v2.2-calibrated-v1.0",
+    "prediction_strategy": "base_svm",
+    "confidence_strategy": "calibrated_probability_of_base_prediction",
+    "thresholds": {
+        "route_confidence": 0.9,
+        "probability_margin": 0.0,
+        "raw_margin": 0.0,
+        "route_raw_score": -0.4,
+        "reject_raw_score": -0.7,
+        "reject_confidence": 0.2
+    },
+    "selection_status": "development_targets_not_met",
+    "development_criteria_pass": false,
+    "integration_ready": false
+}

@@ -1,0 +1,9 @@
+﻿benchmark_id,text,intent,source,review_status,v2.0,v2.1,v2.2,v2.3
+sleep_duration_09,cho xem số giờ thực tế đã ngủ,sleep_duration,ai_authored_benchmark,pending,sleep_duration,sleep_duration,sleep_duration,water_consumed
+calorie_consumed_06,tổng năng lượng của những bữa đã đánh dấu hoàn thành?,calorie_consumed,ai_authored_benchmark,pending,bmr_query,calorie_consumed,calorie_consumed,progress_analysis
+meal_recommendation_03,trưa nay có gì ngon mà hợp chế độ ăn không?,meal_recommendation,ai_authored_benchmark,pending,meal_recommendation,meal_recommendation,meal_recommendation,progress_analysis
+activity_tracking_03,tổng thời gian đã dành cho vận động trong ngày?,activity_tracking,ai_authored_benchmark,pending,activity_tracking,activity_tracking,activity_tracking,daily_planning
+bmr_query_10,xem giá trị bmr đang được tính,bmr_query,ai_authored_benchmark,pending,bmr_query,bmr_query,bmr_query,calorie_target
+calorie_consumed_07,nhật ký thực phẩm hôm nay có tổng bao nhiêu cal?,calorie_consumed,ai_authored_benchmark,pending,calorie_consumed,calorie_consumed,calorie_consumed,water_consumed
+weight_query_01,lần cuối đứng lên cân mình được ghi mấy ký?,weight_query,ai_authored_benchmark,pending,sleep_waketime,weight_query,weight_query,water_consumed
+meal_recommendation_10,lựa hộ bữa tối trong giới hạn 450 kcal,meal_recommendation,ai_authored_benchmark,pending,meal_recommendation,meal_recommendation,meal_recommendation,calorie_target

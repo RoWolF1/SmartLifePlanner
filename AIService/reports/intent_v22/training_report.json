@@ -1,0 +1,94 @@
+{
+    "model_version": "intent-v2.2",
+    "model_type": "LinearSVM",
+    "dataset_source": "intent-v2.1",
+    "random_seed": 42,
+    "train_samples": 4200,
+    "validation_samples": 900,
+    "train_families": 280,
+    "validation_families": 60,
+    "total_intents": 20,
+    "feature_fusion": [
+        "word_tfidf",
+        "char_tfidf",
+        "accent_free_tfidf"
+    ],
+    "cross_validation": {
+        "method": "StratifiedGroupKFold",
+        "n_splits": 5,
+        "group_column": "family_id",
+        "folds": [
+            {
+                "fold": 1,
+                "train_samples": 3345,
+                "validation_samples": 855,
+                "train_families": 223,
+                "validation_families": 57,
+                "family_overlap": 0
+            },
+            {
+                "fold": 2,
+                "train_samples": 3360,
+                "validation_samples": 840,
+                "train_families": 224,
+                "validation_families": 56,
+                "family_overlap": 0
+            },
+            {
+                "fold": 3,
+                "train_samples": 3360,
+                "validation_samples": 840,
+                "train_families": 224,
+                "validation_families": 56,
+                "family_overlap": 0
+            },
+            {
+                "fold": 4,
+                "train_samples": 3360,
+                "validation_samples": 840,
+                "train_families": 224,
+                "validation_families": 56,
+                "family_overlap": 0
+            },
+            {
+                "fold": 5,
+                "train_samples": 3375,
+                "validation_samples": 825,
+                "train_families": 225,
+                "validation_families": 55,
+                "family_overlap": 0
+            }
+        ]
+    },
+    "grid_search": {
+        "configurations": 16,
+        "total_cv_fits": 80,
+        "best_params": {
+            "classifier__C": 10.0,
+            "features__transformer_weights": {
+                "word_tfidf": 1.0,
+                "char_tfidf": 1.0,
+                "accent_free_tfidf": 1.0
+            }
+        },
+        "best_cv_f1_macro": 0.8050254597880346,
+        "best_cv_std": 0.04504045030708368
+    },
+    "training_seconds": 66.12874860000738,
+    "train_metrics": {
+        "accuracy": 1.0,
+        "precision_macro": 1.0,
+        "recall_macro": 1.0,
+        "f1_macro": 1.0
+    },
+    "validation_metrics": {
+        "accuracy": 0.8444444444444444,
+        "precision_macro": 0.8711255411255412,
+        "recall_macro": 0.8444444444444443,
+        "f1_macro": 0.8376030148901666
+    },
+    "test_used_for_training": false,
+    "benchmark_used_for_training": false,
+    "benchmark_errors_informed_design": true,
+    "model_sha256": "7c009d6f9b4a30a35d379debcc13fd20d9cef5f009f0908c2d9d9f8181b09946"
+}

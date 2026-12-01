@@ -1,0 +1,105 @@
+{
+    "model_version": "intent-v2.3",
+    "created_at": "2026-11-29T23:30:58.724736",
+    "algorithm": "LinearSVC",
+    "sklearn_version": "1.9.1",
+    "random_state": 42,
+    "training_strategy": {
+        "configuration_source": "intent-v2.2",
+        "clone_unfitted": true,
+        "grid_search": false,
+        "additional_samples": 500,
+        "model_parameters": "Pipeline(steps=[('features',\n                 FeatureUnion(transformer_list=[('word_tfidf',\n                                                 TfidfVectorizer(ngram_range=(1,\n                                                                              2),\n                                                                 preprocessor=<function normalize_text at 0x0000014C4BA7ACA0>,\n                                                                 sublinear_tf=True)),\n                                                ('char_tfidf',\n                                                 TfidfVectorizer(analyzer='char',\n                                                                 ngram_range=(2,\n                                                                              5),\n                                                                 preprocessor=<function normalize_text at 0x0000014C4BA7ACA0>,\n                                                                 sublinear_tf=True)),\n                                                ('accent_free_tfidf',\n                                                 TfidfVectorizer(analyzer='char',\n                                                                 ngram_range=(2,\n                                                                              5),\n                                                                 preprocessor=<function remove_vietnamese_accents at 0x0000014C4BAAC9A0>,\n                                                                 sublinear_tf=True))],\n                              transformer_weights={'accent_free_tfidf': 1.0,\n                                                   'char_tfidf': 1.0,\n                                                   'word_tfidf': 1.0})),\n                ('classifier',\n                 LinearSVC(C=10.0, class_weight='balanced', max_iter=10000,\n                           random_state=42))])"
+    },
+    "dataset": {
+        "total_samples": 6500,
+        "train_samples": 4700,
+        "validation_samples": 900,
+        "test_samples": 900,
+        "intent_classes": 20,
+        "train_families": 380,
+        "validation_families": 60,
+        "test_families": 60,
+        "source": "synthetic",
+        "labels": [
+            "activity_tracking",
+            "bmi_query",
+            "bmr_query",
+            "calorie_consumed",
+            "calorie_remaining",
+            "calorie_target",
+            "daily_planning",
+            "food_logging",
+            "general_question",
+            "meal_recommendation",
+            "progress_analysis",
+            "sleep_bedtime",
+            "sleep_duration",
+            "sleep_score",
+            "sleep_waketime",
+            "tdee_query",
+            "water_consumed",
+            "water_remaining",
+            "weight_prediction",
+            "weight_query"
+        ]
+    },
+    "dataset_hashes": {
+        "train": "13e8ee8f16e0894da784477cf0fdf3a9bc818b3d2bb17cb760d88b1995531916",
+        "validation": "3900a4f523e2233b3ddc7be98433479af4a6e51d29a9083995bc151ed3a3006e",
+        "test": "d2fa1225ddcd5070072f53c84705c7556853d27dc42da43f3c3bc7fe59237807"
+    },
+    "checks": {
+        "text_leakage": false,
+        "family_leakage": false,
+        "accent_free_leakage": false,
+        "validation_unchanged": true,
+        "test_unchanged": true,
+        "original_train_preserved": true,
+        "model_reload_verified": true
+    },
+    "metrics": {
+        "train_v23": {
+            "accuracy": 1.0,
+            "precision_macro": 1.0,
+            "recall_macro": 1.0,
+            "f1_macro": 1.0,
+            "correct": 4700,
+            "total": 4700
+        },
+        "validation_v22": {
+            "accuracy": 0.8444444444444444,
+            "precision_macro": 0.8711255411255412,
+            "recall_macro": 0.8444444444444443,
+            "f1_macro": 0.8376030148901666,
+            "correct": 760,
+            "total": 900
+        },
+        "validation_v23": {
+            "accuracy": 0.8333333333333334,
+            "precision_macro": 0.8512394915866419,
+            "recall_macro": 0.8333333333333333,
+            "f1_macro": 0.8302512493878431,
+            "correct": 750,
+            "total": 900
+        }
+    },
+    "improvement_percentage_points": {
+        "accuracy": -1.1111111111111072,
+        "precision_macro": -1.9886049538899275,
+        "recall_macro": -1.1111111111111072,
+        "f1_macro": -0.7351765502323526
+    },
+    "progress_analysis": {
+        "recall_v22": 0.8888888888888888,
+        "recall_v23": 0.8222222222222222
+    },
+    "training_time_seconds": 3.231794599996647,
+    "batch_latency_ms_per_sample": 0.12988500001180606,
+    "model_size_bytes": 4770473,
+    "model_sha256": "41bdf3485a86c48df7cb4a253033718b325697edaf0c4cc6176f3a9c01e3c1c9",
+    "test_evaluated": false,
+    "benchmark_evaluated": false,
+    "independent_evaluation_completed": false,
+    "integration_ready": false
+}

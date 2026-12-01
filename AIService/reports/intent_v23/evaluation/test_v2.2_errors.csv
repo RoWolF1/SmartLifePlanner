@@ -1,0 +1,91 @@
+﻿text,intent,family_id,source,predicted_intent,correct
+"bạn ơi, tổng thời gian tập luyện hôm nay",activity_tracking,activity_tracking_08,synthetic_template_v21,daily_planning,False
+mình muốn biết: tổng thời gian tập luyện hôm nay,activity_tracking,activity_tracking_08,synthetic_template_v21,daily_planning,False
+mình muốn biết: kế hoạch ăn uống đặt bao nhiêu kcal,calorie_target,calorie_target_10,synthetic_template_v21,calorie_remaining,False
+vui lòng cho biết: carbohydrate có chức năng gì,general_question,general_question_16,synthetic_template_v21,bmr_query,False
+"trợ lý ơi, tổng thời gian tập luyện hôm nay",activity_tracking,activity_tracking_08,synthetic_template_v21,daily_planning,False
+mình muốn biết: giấc ngủ gần đây kéo dài mấy giờ,sleep_duration,sleep_duration_11,synthetic_template_v21,sleep_waketime,False
+"bạn ơi, tôi đã tiến bộ như thế nào",progress_analysis,progress_analysis_07,synthetic_template_v21,general_question,False
+vui lòng cho biết: giấc ngủ gần đây kéo dài mấy giờ,sleep_duration,sleep_duration_11,synthetic_template_v21,sleep_waketime,False
+"ai ơi, kế hoạch ăn uống đặt bao nhiêu kcal",calorie_target,calorie_target_10,synthetic_template_v21,calorie_remaining,False
+tổng thời gian tập luyện hôm nay,activity_tracking,activity_tracking_08,synthetic_template_v21,daily_planning,False
+mình muốn biết: carbohydrate có chức năng gì,general_question,general_question_16,synthetic_template_v21,bmr_query,False
+vui lòng cho biết: tôi đã ăn 50g bánh mì,food_logging,food_logging_08,synthetic_template_v21,calorie_consumed,False
+"ai ơi, tôi đã tiến bộ như thế nào",progress_analysis,progress_analysis_07,synthetic_template_v21,general_question,False
+tôi đã tiến bộ như thế nào được không,progress_analysis,progress_analysis_07,synthetic_template_v21,general_question,False
+"ai ơi, carbohydrate có chức năng gì",general_question,general_question_16,synthetic_template_v21,bmr_query,False
+cho mình hỏi: tổng thời gian tập luyện hôm nay,activity_tracking,activity_tracking_08,synthetic_template_v21,daily_planning,False
+tôi đã ăn 50g bánh mì với,food_logging,food_logging_08,synthetic_template_v21,calorie_consumed,False
+mình cần biết: carbohydrate có chức năng gì,general_question,general_question_16,synthetic_template_v21,bmr_query,False
+hỗ trợ mình: carbohydrate có chức năng gì,general_question,general_question_16,synthetic_template_v21,bmr_query,False
+hỗ trợ mình: kế hoạch ăn uống đặt bao nhiêu kcal,calorie_target,calorie_target_10,synthetic_template_v21,calorie_remaining,False
+"bạn ơi, tôi đã ăn 50g bánh mì",food_logging,food_logging_08,synthetic_template_v21,calorie_consumed,False
+mình cần biết: kế hoạch ăn uống đặt bao nhiêu kcal,calorie_target,calorie_target_10,synthetic_template_v21,calorie_remaining,False
+tôi đã tiến bộ như thế nào với,progress_analysis,progress_analysis_07,synthetic_template_v21,general_question,False
+mình muốn biết: tôi đã tiến bộ như thế nào,progress_analysis,progress_analysis_07,synthetic_template_v21,general_question,False
+"bạn ơi, carbohydrate có chức năng gì",general_question,general_question_16,synthetic_template_v21,bmr_query,False
+"trợ lý ơi, kế hoạch ăn uống đặt bao nhiêu kcal",calorie_target,calorie_target_10,synthetic_template_v21,calorie_remaining,False
+tôi đã ăn 50g bánh mì nhé,food_logging,food_logging_08,synthetic_template_v21,calorie_consumed,False
+"giúp mình nhé, giấc ngủ gần đây kéo dài mấy giờ",sleep_duration,sleep_duration_11,synthetic_template_v21,sleep_waketime,False
+"giúp mình nhé, kế hoạch ăn uống đặt bao nhiêu kcal",calorie_target,calorie_target_10,synthetic_template_v21,calorie_remaining,False
+tôi đã ăn 50g bánh mì,food_logging,food_logging_08,synthetic_template_v21,calorie_consumed,False
+hỗ trợ mình: tổng thời gian tập luyện hôm nay,activity_tracking,activity_tracking_08,synthetic_template_v21,daily_planning,False
+carbohydrate có chức năng gì với,general_question,general_question_16,synthetic_template_v21,bmr_query,False
+carbohydrate có chức năng gì,general_question,general_question_16,synthetic_template_v21,bmr_query,False
+kế hoạch ăn uống đặt bao nhiêu kcal được không,calorie_target,calorie_target_10,synthetic_template_v21,calorie_remaining,False
+"giúp mình nhé, tôi đã tiến bộ như thế nào",progress_analysis,progress_analysis_07,synthetic_template_v21,general_question,False
+mình muốn biết: tôi đã ăn 50g bánh mì,food_logging,food_logging_08,synthetic_template_v21,calorie_consumed,False
+"bạn ơi, giấc ngủ gần đây kéo dài mấy giờ",sleep_duration,sleep_duration_11,synthetic_template_v21,sleep_waketime,False
+giấc ngủ gần đây kéo dài mấy giờ nhé,sleep_duration,sleep_duration_11,synthetic_template_v21,sleep_waketime,False
+cho mình hỏi: tôi đã tiến bộ như thế nào,progress_analysis,progress_analysis_07,synthetic_template_v21,general_question,False
+mình cần biết: tôi đã tiến bộ như thế nào,progress_analysis,progress_analysis_07,synthetic_template_v21,general_question,False
+carbohydrate có chức năng gì được không,general_question,general_question_16,synthetic_template_v21,bmr_query,False
+cho mình hỏi: tôi đã ăn 50g bánh mì,food_logging,food_logging_08,synthetic_template_v21,calorie_consumed,False
+tổng thời gian tập luyện hôm nay được không,activity_tracking,activity_tracking_08,synthetic_template_v21,daily_planning,False
+mình cần biết: tổng thời gian tập luyện hôm nay,activity_tracking,activity_tracking_08,synthetic_template_v21,daily_planning,False
+hỗ trợ mình: giấc ngủ gần đây kéo dài mấy giờ,sleep_duration,sleep_duration_11,synthetic_template_v21,sleep_waketime,False
+cho mình hỏi: kế hoạch ăn uống đặt bao nhiêu kcal,calorie_target,calorie_target_10,synthetic_template_v21,calorie_remaining,False
+tổng thời gian tập luyện hôm nay nhé,activity_tracking,activity_tracking_08,synthetic_template_v21,daily_planning,False
+kế hoạch ăn uống đặt bao nhiêu kcal nhé,calorie_target,calorie_target_10,synthetic_template_v21,calorie_remaining,False
+nhờ bạn hỗ trợ: tôi đã ăn 50g bánh mì,food_logging,food_logging_08,synthetic_template_v21,calorie_consumed,False
+hỗ trợ mình: tôi đã ăn 50g bánh mì,food_logging,food_logging_08,synthetic_template_v21,calorie_consumed,False
+"trợ lý ơi, tôi đã ăn 50g bánh mì",food_logging,food_logging_08,synthetic_template_v21,calorie_consumed,False
+vui lòng cho biết: tôi đã tiến bộ như thế nào,progress_analysis,progress_analysis_07,synthetic_template_v21,general_question,False
+vui lòng cho biết: kế hoạch ăn uống đặt bao nhiêu kcal,calorie_target,calorie_target_10,synthetic_template_v21,calorie_remaining,False
+cho mình hỏi: giấc ngủ gần đây kéo dài mấy giờ,sleep_duration,sleep_duration_11,synthetic_template_v21,sleep_waketime,False
+kế hoạch ăn uống đặt bao nhiêu kcal?,calorie_target,calorie_target_10,synthetic_template_v21,calorie_remaining,False
+"giúp mình nhé, tổng thời gian tập luyện hôm nay",activity_tracking,activity_tracking_08,synthetic_template_v21,daily_planning,False
+"bạn ơi, kế hoạch ăn uống đặt bao nhiêu kcal",calorie_target,calorie_target_10,synthetic_template_v21,calorie_remaining,False
+"ai ơi, tổng thời gian tập luyện hôm nay",activity_tracking,activity_tracking_08,synthetic_template_v21,daily_planning,False
+"ai ơi, giấc ngủ gần đây kéo dài mấy giờ",sleep_duration,sleep_duration_11,synthetic_template_v21,sleep_waketime,False
+tôi đã tiến bộ như thế nào?,progress_analysis,progress_analysis_07,synthetic_template_v21,general_question,False
+mình cần biết: tôi đã ăn 50g bánh mì,food_logging,food_logging_08,synthetic_template_v21,calorie_consumed,False
+carbohydrate có chức năng gì nhé,general_question,general_question_16,synthetic_template_v21,bmr_query,False
+"trợ lý ơi, carbohydrate có chức năng gì",general_question,general_question_16,synthetic_template_v21,bmr_query,False
+tôi đã ăn 50g bánh mì được không,food_logging,food_logging_08,synthetic_template_v21,calorie_consumed,False
+kế hoạch ăn uống đặt bao nhiêu kcal,calorie_target,calorie_target_10,synthetic_template_v21,calorie_remaining,False
+tôi đã tiến bộ như thế nào,progress_analysis,progress_analysis_07,synthetic_template_v21,general_question,False
+giấc ngủ gần đây kéo dài mấy giờ?,sleep_duration,sleep_duration_11,synthetic_template_v21,sleep_waketime,False
+tổng thời gian tập luyện hôm nay với,activity_tracking,activity_tracking_08,synthetic_template_v21,daily_planning,False
+mình cần biết: giấc ngủ gần đây kéo dài mấy giờ,sleep_duration,sleep_duration_11,synthetic_template_v21,sleep_waketime,False
+carbohydrate có chức năng gì?,general_question,general_question_16,synthetic_template_v21,bmr_query,False
+nhờ bạn hỗ trợ: giấc ngủ gần đây kéo dài mấy giờ,sleep_duration,sleep_duration_11,synthetic_template_v21,sleep_waketime,False
+vui lòng cho biết: tổng thời gian tập luyện hôm nay,activity_tracking,activity_tracking_08,synthetic_template_v21,daily_planning,False
+nhờ bạn hỗ trợ: kế hoạch ăn uống đặt bao nhiêu kcal,calorie_target,calorie_target_10,synthetic_template_v21,calorie_remaining,False
+nhờ bạn hỗ trợ: carbohydrate có chức năng gì,general_question,general_question_16,synthetic_template_v21,bmr_query,False
+hỗ trợ mình: tôi đã tiến bộ như thế nào,progress_analysis,progress_analysis_07,synthetic_template_v21,general_question,False
+tôi đã tiến bộ như thế nào nhé,progress_analysis,progress_analysis_07,synthetic_template_v21,general_question,False
+kế hoạch ăn uống đặt bao nhiêu kcal với,calorie_target,calorie_target_10,synthetic_template_v21,calorie_remaining,False
+giấc ngủ gần đây kéo dài mấy giờ,sleep_duration,sleep_duration_11,synthetic_template_v21,sleep_waketime,False
+giấc ngủ gần đây kéo dài mấy giờ được không,sleep_duration,sleep_duration_11,synthetic_template_v21,sleep_waketime,False
+nhờ bạn hỗ trợ: tổng thời gian tập luyện hôm nay,activity_tracking,activity_tracking_08,synthetic_template_v21,daily_planning,False
+"trợ lý ơi, giấc ngủ gần đây kéo dài mấy giờ",sleep_duration,sleep_duration_11,synthetic_template_v21,sleep_waketime,False
+tôi đã ăn 50g bánh mì?,food_logging,food_logging_08,synthetic_template_v21,calorie_consumed,False
+cho mình hỏi: carbohydrate có chức năng gì,general_question,general_question_16,synthetic_template_v21,bmr_query,False
+nhờ bạn hỗ trợ: tôi đã tiến bộ như thế nào,progress_analysis,progress_analysis_07,synthetic_template_v21,general_question,False
+giấc ngủ gần đây kéo dài mấy giờ với,sleep_duration,sleep_duration_11,synthetic_template_v21,sleep_waketime,False
+tổng thời gian tập luyện hôm nay?,activity_tracking,activity_tracking_08,synthetic_template_v21,daily_planning,False
+"trợ lý ơi, tôi đã tiến bộ như thế nào",progress_analysis,progress_analysis_07,synthetic_template_v21,general_question,False
+"giúp mình nhé, tôi đã ăn 50g bánh mì",food_logging,food_logging_08,synthetic_template_v21,calorie_consumed,False
+"giúp mình nhé, carbohydrate có chức năng gì",general_question,general_question_16,synthetic_template_v21,bmr_query,False
+"ai ơi, tôi đã ăn 50g bánh mì",food_logging,food_logging_08,synthetic_template_v21,calorie_consumed,False

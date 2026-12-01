@@ -1,0 +1,125 @@
+{
+    "dataset_version": "intent-v2.3",
+    "base_dataset": "intent-v2.2",
+    "random_seed": 42,
+    "total_samples": 6500,
+    "total_intents": 20,
+    "total_families": 500,
+    "new_samples": 500,
+    "new_families": 100,
+    "split_method": "preserve_v22_splits_append_new_train_families",
+    "new_samples_train_only": true,
+    "validation_unchanged": true,
+    "test_unchanged": true,
+    "train_balanced": false,
+    "validation_balanced": true,
+    "test_balanced": true,
+    "semantic_review": "pending",
+    "independent_final_test": false,
+    "leakage_checks": {
+        "train_vs_validation": {
+            "text_overlap": 0,
+            "family_overlap": 0,
+            "accent_free_overlap": 0
+        },
+        "train_vs_test": {
+            "text_overlap": 0,
+            "family_overlap": 0,
+            "accent_free_overlap": 0
+        },
+        "validation_vs_test": {
+            "text_overlap": 0,
+            "family_overlap": 0,
+            "accent_free_overlap": 0
+        }
+    },
+    "splits": {
+        "train": {
+            "samples": 4700,
+            "families": 380,
+            "intents": 20,
+            "class_distribution": {
+                "activity_tracking": 210,
+                "bmi_query": 210,
+                "bmr_query": 210,
+                "calorie_consumed": 210,
+                "calorie_remaining": 235,
+                "calorie_target": 260,
+                "daily_planning": 285,
+                "food_logging": 210,
+                "general_question": 260,
+                "meal_recommendation": 210,
+                "progress_analysis": 360,
+                "sleep_bedtime": 210,
+                "sleep_duration": 210,
+                "sleep_score": 210,
+                "sleep_waketime": 210,
+                "tdee_query": 210,
+                "water_consumed": 260,
+                "water_remaining": 235,
+                "weight_prediction": 285,
+                "weight_query": 210
+            }
+        },
+        "validation": {
+            "samples": 900,
+            "families": 60,
+            "intents": 20,
+            "class_distribution": {
+                "activity_tracking": 45,
+                "bmi_query": 45,
+                "bmr_query": 45,
+                "calorie_consumed": 45,
+                "calorie_remaining": 45,
+                "calorie_target": 45,
+                "daily_planning": 45,
+                "food_logging": 45,
+                "general_question": 45,
+                "meal_recommendation": 45,
+                "progress_analysis": 45,
+                "sleep_bedtime": 45,
+                "sleep_duration": 45,
+                "sleep_score": 45,
+                "sleep_waketime": 45,
+                "tdee_query": 45,
+                "water_consumed": 45,
+                "water_remaining": 45,
+                "weight_prediction": 45,
+                "weight_query": 45
+            }
+        },
+        "test": {
+            "samples": 900,
+            "families": 60,
+            "intents": 20,
+            "class_distribution": {
+                "activity_tracking": 45,
+                "bmi_query": 45,
+                "bmr_query": 45,
+                "calorie_consumed": 45,
+                "calorie_remaining": 45,
+                "calorie_target": 45,
+                "daily_planning": 45,
+                "food_logging": 45,
+                "general_question": 45,
+                "meal_recommendation": 45,
+                "progress_analysis": 45,
+                "sleep_bedtime": 45,
+                "sleep_duration": 45,
+                "sleep_score": 45,
+                "sleep_waketime": 45,
+                "tdee_query": 45,
+                "water_consumed": 45,
+                "water_remaining": 45,
+                "weight_prediction": 45,
+                "weight_query": 45
+            }
+        }
+    },
+    "sha256": {
+        "train": "13e8ee8f16e0894da784477cf0fdf3a9bc818b3d2bb17cb760d88b1995531916",
+        "validation": "3900a4f523e2233b3ddc7be98433479af4a6e51d29a9083995bc151ed3a3006e",
+        "test": "d2fa1225ddcd5070072f53c84705c7556853d27dc42da43f3c3bc7fe59237807"
+    },
+    "raw_dataset_sha256": "3a125d278ac4f337841b0b3010f2ba048b77494fd6c4689251b474ff5f915ea8"
+}

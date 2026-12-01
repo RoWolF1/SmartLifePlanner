@@ -1,0 +1,133 @@
+{
+    "dataset_version": "development-v1.0",
+    "total_samples": 220,
+    "intent_classes": 20,
+    "distribution": {
+        "single": 160,
+        "ood": 20,
+        "multi": 20,
+        "ambiguous": 20
+    },
+    "intent_distribution": {
+        "activity_tracking": 8,
+        "bmi_query": 8,
+        "bmr_query": 8,
+        "calorie_consumed": 8,
+        "calorie_remaining": 8,
+        "calorie_target": 8,
+        "daily_planning": 8,
+        "food_logging": 8,
+        "general_question": 8,
+        "meal_recommendation": 8,
+        "progress_analysis": 8,
+        "sleep_bedtime": 8,
+        "sleep_duration": 8,
+        "sleep_score": 8,
+        "sleep_waketime": 8,
+        "tdee_query": 8,
+        "water_consumed": 8,
+        "water_remaining": 8,
+        "weight_prediction": 8,
+        "weight_query": 8
+    },
+    "language_distribution": {
+        "natural": 60,
+        "accent_free": 40,
+        "typo": 20,
+        "abbreviation": 20,
+        "complex": 20
+    },
+    "validation_checks": [
+        {
+            "check": "CSV schema",
+            "passed": true,
+            "details": ""
+        },
+        {
+            "check": "Total samples = 220",
+            "passed": true,
+            "details": ""
+        },
+        {
+            "check": "Unique sample IDs",
+            "passed": true,
+            "details": ""
+        },
+        {
+            "check": "Template IDs preserved",
+            "passed": true,
+            "details": ""
+        },
+        {
+            "check": "No empty questions",
+            "passed": true,
+            "details": ""
+        },
+        {
+            "check": "Sample type distribution",
+            "passed": true,
+            "details": ""
+        },
+        {
+            "check": "All 20 intent classes",
+            "passed": true,
+            "details": ""
+        },
+        {
+            "check": "8 samples per intent",
+            "passed": true,
+            "details": ""
+        },
+        {
+            "check": "Language style distribution",
+            "passed": true,
+            "details": ""
+        },
+        {
+            "check": "Individual sample validation",
+            "passed": true,
+            "details": "Errors: 0"
+        },
+        {
+            "check": "Internal canonical duplicates",
+            "passed": true,
+            "details": "Duplicates: 0"
+        },
+        {
+            "check": "Previous dataset text overlap",
+            "passed": true,
+            "details": ""
+        },
+        {
+            "check": "Development dataset unchanged",
+            "passed": true,
+            "details": ""
+        },
+        {
+            "check": "Final dataset unchanged",
+            "passed": true,
+            "details": ""
+        }
+    ],
+    "total_checks": 14,
+    "passed_checks": 14,
+    "technical_validation_passed": true,
+    "sample_errors": 0,
+    "canonical_duplicates": 0,
+    "text_leakage_check_passed": true,
+    "semantic_leakage_reviewed": false,
+    "human_review": {
+        "approved": 0,
+        "pending": 220,
+        "rejected": 0,
+        "completed": false
+    },
+    "development_sha256": "8ad38fc4e076a2784248839ea1839074790a8cb62f91b9b22d959dda32cc73bf",
+    "final_sha256": "c916a6930b18805e0a5f111df3a5718cc807c385c15826471677b7d1eb5a297f",
+    "development_ready_for_provisional_evaluation": true,
+    "development_ready_for_evaluation": false,
+    "independent_final_test": false,
+    "integration_ready": false,
+    "review_file": "E:\\Projects\\SmartLifePlanner\\AIService\\data\\benchmark\\intent_independent\\review\\development_semantic_review.csv",
+    "errors_file": "E:\\Projects\\SmartLifePlanner\\AIService\\reports\\intent_independent\\development_validation_errors.csv"
+}

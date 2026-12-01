@@ -1,0 +1,49 @@
+{
+  "version": "hybrid-v2.1-dev",
+  "scope": "reused development only",
+  "configs_tested": 5120,
+  "config": {
+    "ood_reject": 0.45,
+    "domain_max": 0.4,
+    "single_min": 0.9,
+    "multi_min": 0.5,
+    "margin": 0.05,
+    "gate": "strict"
+  },
+  "metrics": {
+    "route_accuracy": 0.9540816326530612,
+    "single_coverage": 0.45,
+    "multi_protection": 0.92,
+    "ood_protection": 1.0,
+    "ambiguous_protection": 1.0,
+    "ood_reject_rate": 0.9,
+    "multi_exact_match_rate": 0.24,
+    "ambiguous_clarify_rate": 0.9,
+    "single_false_reject_rate": 0.035,
+    "prototype_task_success_rate": 0.5036363636363637,
+    "unsafe_routes": 9,
+    "automatic_routes": 196,
+    "correct_automatic_routes": 187
+  },
+  "checks": {
+    "route_accuracy": true,
+    "single_coverage": false,
+    "multi_protection": true,
+    "ood_protection": true,
+    "ambiguous_protection": true,
+    "ood_reject_rate": true,
+    "multi_exact_match_rate": false,
+    "ambiguous_clarify_rate": true,
+    "single_false_reject_rate": true
+  },
+  "passed_checks": 7,
+  "total_checks": 9,
+  "development_pass": false,
+  "integration_ready": false,
+  "execution_allowed": false,
+  "source_hashes": {
+    "reports\\domain_v20\\20261201_064350_932521\\model.joblib": "879281cb157f3cb536e0052d6d287db1ae185f55488c3bd8e3e057d94975f53b",
+    "reports\\multilabel_v20\\20261201_064714_713665\\model.joblib": "3903fcd33216dd1b10c698297148c6140f232f1208ae8f7da6f44e22d5a9012d",
+    "data\\benchmark\\intent_independent\\final\\frozen\\final.csv": "22564ac6bd7d13794e43e16dab2031eb41f7406afb3519bf49ea8dd1cf1a4b89"
+  }
+}

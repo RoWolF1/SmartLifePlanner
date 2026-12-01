@@ -1,0 +1,61 @@
+{
+    "router_version": "hybrid-intent-v1.1-dev",
+    "dataset": "development",
+    "metrics": {
+        "total_samples": 220,
+        "correct_automatic_routes": 75,
+        "automatic_routes": 78,
+        "unsafe_routes": 3,
+        "route_accuracy": 0.9615384615384616,
+        "single_route_accuracy": 0.984375,
+        "single_coverage": 0.4,
+        "correct_single_coverage": 0.39375,
+        "multi_exact_match_rate": 0.6,
+        "multi_protection": 1.0,
+        "ood_reject_rate": 1.0,
+        "ood_protection": 1.0,
+        "ambiguous_clarify_rate": 1.0,
+        "ambiguous_protection": 1.0,
+        "single_false_reject_rate": 0.0,
+        "clarify_rate": 0.5545454545454546,
+        "prototype_task_success_rate": 0.5227272727272727
+    },
+    "targets": {
+        "route_accuracy": 0.95,
+        "single_coverage": 0.7,
+        "multi_protection": 0.9,
+        "ood_protection": 0.95,
+        "ambiguous_protection": 0.9,
+        "ood_reject_rate": 0.9,
+        "multi_exact_match_rate": 0.7,
+        "ambiguous_clarify_rate": 0.9
+    },
+    "acceptance_checks": {
+        "route_accuracy": true,
+        "single_coverage": false,
+        "multi_protection": true,
+        "ood_protection": true,
+        "ambiguous_protection": true,
+        "ood_reject_rate": true,
+        "multi_exact_match_rate": false,
+        "ambiguous_clarify_rate": true,
+        "single_false_reject_rate": true
+    },
+    "passed_checks": 7,
+    "total_checks": 9,
+    "development_criteria_pass": false,
+    "evaluation_time_seconds": 2.985590099997353,
+    "human_review_completed": false,
+    "base_model_retrained": false,
+    "final_dataset_used": false,
+    "independent_final_test": false,
+    "multi_intent_execution_implemented": false,
+    "integration_ready": false,
+    "limitations": [
+        "Rule-assisted domain detection",
+        "Heuristic clause segmentation",
+        "Development-informed design",
+        "Experimental multi-intent targets",
+        "No database execution"
+    ]
+}

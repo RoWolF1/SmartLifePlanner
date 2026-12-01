@@ -1,0 +1,12 @@
+{
+  "candidate_sha256": "22564ac6bd7d13794e43e16dab2031eb41f7406afb3519bf49ea8dd1cf1a4b89",
+  "technical_validation_passed": true,
+  "batch_approval": true,
+  "reviewer": "project_user",
+  "samples": 550,
+  "external_pairs": 111,
+  "internal_pairs": 12,
+  "independent_manual_annotation": false,
+  "semantic_independence_proven": false,
+  "final_evaluation_run": false
+}

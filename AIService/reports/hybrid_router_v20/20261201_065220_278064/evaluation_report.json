@@ -1,0 +1,63 @@
+{
+  "version": "hybrid-v2.0-dev",
+  "scope": "v1.3 final reused for threshold tuning; NOT independent",
+  "configs_tested": 2875,
+  "config": {
+    "ood_reject": 0.45,
+    "domain_max": 0.4,
+    "single_min": 0.5,
+    "multi_min": 0.5,
+    "margin": 0.0
+  },
+  "metrics": {
+    "route_accuracy": 0.7494252873563219,
+    "single_coverage": 0.7775,
+    "multi_protection": 0.82,
+    "ood_protection": 0.96,
+    "ambiguous_protection": 0.62,
+    "ood_reject_rate": 0.9,
+    "multi_exact_match_rate": 0.74,
+    "ambiguous_clarify_rate": 0.52,
+    "single_false_reject_rate": 0.035,
+    "prototype_task_success_rate": 0.7218181818181818,
+    "unsafe_routes": 109,
+    "automatic_routes": 435,
+    "correct_automatic_routes": 326
+  },
+  "targets": {
+    "route_accuracy": 0.95,
+    "single_coverage": 0.7,
+    "multi_protection": 0.9,
+    "ood_protection": 0.95,
+    "ambiguous_protection": 0.9,
+    "ood_reject_rate": 0.9,
+    "multi_exact_match_rate": 0.7,
+    "ambiguous_clarify_rate": 0.9,
+    "single_false_reject_rate": 0.05
+  },
+  "checks": {
+    "route_accuracy": false,
+    "single_coverage": true,
+    "multi_protection": false,
+    "ood_protection": true,
+    "ambiguous_protection": false,
+    "ood_reject_rate": true,
+    "multi_exact_match_rate": true,
+    "ambiguous_clarify_rate": false,
+    "single_false_reject_rate": true
+  },
+  "passed_checks": 5,
+  "total_checks": 9,
+  "development_pass": false,
+  "integration_ready": false,
+  "execution_allowed": false,
+  "model_paths": [
+    "reports\\domain_v20\\20261201_064350_932521\\model.joblib",
+    "reports\\multilabel_v20\\20261201_064714_713665\\model.joblib"
+  ],
+  "source_hashes": {
+    "reports\\domain_v20\\20261201_064350_932521\\model.joblib": "879281cb157f3cb536e0052d6d287db1ae185f55488c3bd8e3e057d94975f53b",
+    "reports\\multilabel_v20\\20261201_064714_713665\\model.joblib": "3903fcd33216dd1b10c698297148c6140f232f1208ae8f7da6f44e22d5a9012d",
+    "data\\benchmark\\intent_independent\\final\\frozen\\final.csv": "22564ac6bd7d13794e43e16dab2031eb41f7406afb3519bf49ea8dd1cf1a4b89"
+  }
+}

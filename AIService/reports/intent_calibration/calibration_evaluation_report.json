@@ -1,0 +1,114 @@
+{
+    "model_version": "intent-v2.2-calibrated-v1.0",
+    "calibration_method": "sigmoid",
+    "baseline_method": "softmax_of_raw_svm_scores",
+    "base_model_sha256": "7c009d6f9b4a30a35d379debcc13fd20d9cef5f009f0908c2d9d9f8181b09946",
+    "calibrated_model_sha256": "40e6d93a1b49302d851ae0d104d387dd7f39991c8373d37d14eab6c3e8ee9cad",
+    "ece_bins": 10,
+    "brier_definition": "mean_sum_squared_error_across_classes",
+    "calibration_quality_evaluated": true,
+    "calibration_fit_dataset_evaluated": false,
+    "final_dataset_used": false,
+    "human_review_completed": false,
+    "threshold_optimized": false,
+    "ood_detection_evaluated": false,
+    "independent_final_test": false,
+    "integration_ready": false,
+    "results": {
+        "test": {
+            "dataset_sha256": "d2fa1225ddcd5070072f53c84705c7556853d27dc42da43f3c3bc7fe59237807",
+            "total_samples": 900,
+            "evaluated_single_samples": 900,
+            "baseline": {
+                "samples": 900,
+                "correct": 810,
+                "accuracy": 0.9,
+                "precision_macro": 0.9208333333333332,
+                "recall_macro": 0.9,
+                "f1_macro": 0.8976190476190476,
+                "log_loss": 1.7713728933274504,
+                "brier_score": 0.7077459426250102,
+                "ece": 0.7105115391561498,
+                "mce": 0.7451594321888174,
+                "mean_confidence": 0.18948846084385007
+            },
+            "calibrated": {
+                "samples": 900,
+                "correct": 778,
+                "accuracy": 0.8644444444444445,
+                "precision_macro": 0.9087073863636362,
+                "recall_macro": 0.8644444444444443,
+                "f1_macro": 0.86176729177237,
+                "log_loss": 0.5366242930075467,
+                "brier_score": 0.22326982929773703,
+                "ece": 0.11270930187294387,
+                "mce": 0.3677970314821837,
+                "mean_confidence": 0.7636058751212466,
+                "latency_ms_per_sample": 0.1324876666573497
+            },
+            "confidence_by_sample_type": {}
+        },
+        "development": {
+            "dataset_sha256": "8ad38fc4e076a2784248839ea1839074790a8cb62f91b9b22d959dda32cc73bf",
+            "total_samples": 220,
+            "evaluated_single_samples": 160,
+            "baseline": {
+                "samples": 160,
+                "correct": 145,
+                "accuracy": 0.90625,
+                "precision_macro": 0.9203769841269842,
+                "recall_macro": 0.90625,
+                "f1_macro": 0.9064085505997271,
+                "log_loss": 1.688255913464144,
+                "brier_score": 0.6690497216319525,
+                "ece": 0.691506318927744,
+                "mce": 0.7285993824340808,
+                "mean_confidence": 0.21474368107225597
+            },
+            "calibrated": {
+                "samples": 160,
+                "correct": 141,
+                "accuracy": 0.88125,
+                "precision_macro": 0.8953318903318903,
+                "recall_macro": 0.88125,
+                "f1_macro": 0.8801958327190527,
+                "log_loss": 0.5186684865636123,
+                "brier_score": 0.20060485534365116,
+                "ece": 0.12877583424150987,
+                "mce": 0.368939144383054,
+                "mean_confidence": 0.7547415187389998,
+                "latency_ms_per_sample": 0.15683909091008405
+            },
+            "confidence_by_sample_type": {
+                "ambiguous": {
+                    "samples": 20,
+                    "mean_confidence": 0.5730984332968145,
+                    "mean_probability_margin": 0.4070945352300159,
+                    "mean_raw_top1_score": -0.14762352084655775,
+                    "mean_raw_score_margin": 0.3800348555012256
+                },
+                "multi": {
+                    "samples": 20,
+                    "mean_confidence": 0.6036137047927427,
+                    "mean_probability_margin": 0.2625505585027415,
+                    "mean_raw_top1_score": 0.6027960179839458,
+                    "mean_raw_score_margin": 0.5438660723626344
+                },
+                "ood": {
+                    "samples": 20,
+                    "mean_confidence": 0.4864492382125121,
+                    "mean_probability_margin": 0.3362725960207745,
+                    "mean_raw_top1_score": -0.30259005712657794,
+                    "mean_raw_score_margin": 0.23691944226655753
+                },
+                "single": {
+                    "samples": 160,
+                    "mean_confidence": 0.7547415187389998,
+                    "mean_probability_margin": 0.6407426034392095,
+                    "mean_raw_top1_score": 0.4662463851080488,
+                    "mean_raw_score_margin": 1.0636220090267845
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,2742 @@
+[
+  {
+    "sample_id": "FINAL_activity_tracking_001",
+    "text": "Đồng hồ của mình ghi nhận bao nhiêu bước trong hôm nay?"
+  },
+  {
+    "sample_id": "FINAL_activity_tracking_002",
+    "text": "Nhật ký hôm nay ghi tổng thời gian cơ thể hoạt động là bao lâu?"
+  },
+  {
+    "sample_id": "FINAL_activity_tracking_003",
+    "text": "Mở thống kê hoạt động thể chất hôm qua cho mình."
+  },
+  {
+    "sample_id": "FINAL_activity_tracking_004",
+    "text": "Tổng thời gian tập luyện trong ngày là bao lâu?"
+  },
+  {
+    "sample_id": "FINAL_activity_tracking_005",
+    "text": "Mình đã đốt cháy bao nhiêu calo nhờ tập thể dục hôm nay?"
+  },
+  {
+    "sample_id": "FINAL_activity_tracking_006",
+    "text": "Cho mình xem nhật ký vận động gần nhất."
+  },
+  {
+    "sample_id": "FINAL_activity_tracking_007",
+    "text": "Hôm qua mình có đạt mục tiêu đi bộ không?"
+  },
+  {
+    "sample_id": "FINAL_activity_tracking_008",
+    "text": "Ứng dụng đã ghi nhận những hoạt động thể chất nào hôm nay?"
+  },
+  {
+    "sample_id": "FINAL_activity_tracking_009",
+    "text": "hom qua toi tap the duc tong cong bao nhieu phut"
+  },
+  {
+    "sample_id": "FINAL_activity_tracking_010",
+    "text": "mo danh sach cac hoat dong the chat da luu tu sang"
+  },
+  {
+    "sample_id": "FINAL_activity_tracking_011",
+    "text": "minh da dat chi tieu di bo trong ngay chua"
+  },
+  {
+    "sample_id": "FINAL_activity_tracking_012",
+    "text": "tong nang luong tieu hao do tap luyen hom nay la bao nhieu"
+  },
+  {
+    "sample_id": "FINAL_activity_tracking_013",
+    "text": "Hôm nay mình vận đọng được bao lâu rồi?"
+  },
+  {
+    "sample_id": "FINAL_activity_tracking_014",
+    "text": "Kiểm tra số bướcc chân hôm qua giúp mình."
+  },
+  {
+    "sample_id": "FINAL_activity_tracking_015",
+    "text": "Cho xem lượng calo đã đốt khi tâp luyên."
+  },
+  {
+    "sample_id": "FINAL_activity_tracking_016",
+    "text": "Check HĐ thể chất hn."
+  },
+  {
+    "sample_id": "FINAL_activity_tracking_017",
+    "text": "Tổng TG tập TD hôm nay?"
+  },
+  {
+    "sample_id": "FINAL_activity_tracking_018",
+    "text": "Vì hôm nay phải ngồi học khá lâu nên mình muốn kiểm tra tổng thời gian đã vận động."
+  },
+  {
+    "sample_id": "FINAL_activity_tracking_019",
+    "text": "Mặc dù không mang điện thoại liên tục, mình vẫn muốn biết hệ thống đã ghi nhận được bao nhiêu bước chân hôm nay."
+  },
+  {
+    "sample_id": "FINAL_activity_tracking_020",
+    "text": "Sau khi kết thúc buổi tập chiều nay, mình muốn xem tổng năng lượng tiêu hao từ các hoạt động thể chất đã được lưu."
+  },
+  {
+    "sample_id": "FINAL_bmi_query_001",
+    "text": "Từ chiều cao và cân nặng trong hồ sơ, chỉ số BMI của tôi ra con số nào?",
+    "intent": "bmi_query",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_bmi_query_002",
+    "text": "Tính lại tỷ lệ khối cơ thể sau khi tôi đổi số đo chiều cao trong hồ sơ.",
+    "intent": "bmi_query",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_bmi_query_003",
+    "text": "Em muốn biết chỉ số khối cơ thể phản ánh thể trọng so với chiều cao của mình là bao nhiêu?",
+    "intent": "bmi_query",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_bmi_query_004",
+    "text": "Mở kết quả đo BMI gần đây.",
+    "intent": "bmi_query",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_bmi_query_005",
+    "text": "Với chiều cao 168 cm và cân nặng 62 kg thì BMI bằng mấy?",
+    "intent": "bmi_query",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_bmi_query_006",
+    "text": "Cho tôi xem chỉ số BMI cá nhân.",
+    "intent": "bmi_query",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_bmi_query_007",
+    "text": "Chỉ số khối cơ thể tính từ số đo của mình là bao nhiêu?",
+    "intent": "bmi_query",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_bmi_query_008",
+    "text": "Dựa trên BMI cá nhân, tôi đang nằm trong khoảng phân loại thể trọng nào?",
+    "intent": "bmi_query",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_bmi_query_009",
+    "text": "chi so khoi co the cua toi la may",
+    "intent": "bmi_query",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_bmi_query_010",
+    "text": "tinh bmi voi 70kg va 175cm",
+    "intent": "bmi_query",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_bmi_query_011",
+    "text": "cho xem bmi ca nhan",
+    "intent": "bmi_query",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_bmi_query_012",
+    "text": "bmi hien gio bao nhieu",
+    "intent": "bmi_query",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_bmi_query_013",
+    "text": "Lấy chiều cao 172 cm và cân nặg 64 kg để tính BMI hộ em.",
+    "intent": "bmi_query",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_bmi_query_014",
+    "text": "Chỉ số BMI hiên tại là mấy?",
+    "intent": "bmi_query",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_bmi_query_015",
+    "text": "Tính BMI theo cân nặg mới.",
+    "intent": "bmi_query",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_bmi_query_016",
+    "text": "BMI ht?",
+    "intent": "bmi_query",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_bmi_query_017",
+    "text": "BMI 65kg/170cm?",
+    "intent": "bmi_query",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_bmi_query_018",
+    "text": "Sau khi cập nhật chiều cao trong hồ sơ, tôi muốn tính lại chỉ số khối cơ thể.",
+    "intent": "bmi_query",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_bmi_query_019",
+    "text": "Dựa trên số đo 58 kg và 1,62 m, hãy xác định BMI của tôi.",
+    "intent": "bmi_query",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_bmi_query_020",
+    "text": "Mặc dù cân nặng vừa thay đổi, tôi chỉ muốn biết BMI mới.",
+    "intent": "bmi_query",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_bmr_query_001",
+    "text": "Nếu chỉ duy trì hoạt động của các cơ quan thì mỗi ngày tôi đốt bao nhiêu kcal?",
+    "intent": "bmr_query",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_bmr_query_002",
+    "text": "Nếu cơ thể ở trạng thái nghỉ hoàn toàn thì mức tiêu hao nền của em là bao nhiêu?",
+    "intent": "bmr_query",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_bmr_query_003",
+    "text": "Tính BMR từ thông tin cá nhân đã lưu.",
+    "intent": "bmr_query",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_bmr_query_004",
+    "text": "Một ngày nằm nghỉ cơ thể tôi tiêu hao cơ bản bao nhiêu?",
+    "intent": "bmr_query",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_bmr_query_005",
+    "text": "Cho xem mức năng lượng duy trì chức năng sống của tôi.",
+    "intent": "bmr_query",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_bmr_query_006",
+    "text": "BMR cá nhân hiện giờ là bao nhiêu?",
+    "intent": "bmr_query",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_bmr_query_007",
+    "text": "Cơ thể tôi cần bao nhiêu kcal để duy trì sự sống lúc nghỉ?",
+    "intent": "bmr_query",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_bmr_query_008",
+    "text": "Nếu không vận động, mức kcal cơ thể em tiêu hao để duy trì chức năng sống là bao nhiêu?",
+    "intent": "bmr_query",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_bmr_query_009",
+    "text": "cho minh con so chuyen hoa nen khi chua tinh bat ky hoat dong the chat nao",
+    "intent": "bmr_query",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_bmr_query_010",
+    "text": "tinh bmr theo ho so moi",
+    "intent": "bmr_query",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_bmr_query_011",
+    "text": "neu nam nghi suot ngay thi muc tieu hao nen cua minh la may kcal",
+    "intent": "bmr_query",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_bmr_query_012",
+    "text": "xem chi so bmr ca nhan",
+    "intent": "bmr_query",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_bmr_query_013",
+    "text": "Tính BMR cho em theo tuổi, chiều cao và cân nặg đã lưu.",
+    "intent": "bmr_query",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_bmr_query_014",
+    "text": "BMR của mình hiên giờ là mấy?",
+    "intent": "bmr_query",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_bmr_query_015",
+    "text": "Năng lượng lúc nghỉ ngơi là bao nhiu?",
+    "intent": "bmr_query",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_bmr_query_016",
+    "text": "BMR ht?",
+    "intent": "bmr_query",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_bmr_query_017",
+    "text": "Kcal nghỉ/ngày?",
+    "intent": "bmr_query",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_bmr_query_018",
+    "text": "Không tính phần đi lại và tập luyện, cơ thể tôi tiêu hao cơ bản bao nhiêu mỗi ngày?",
+    "intent": "bmr_query",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_bmr_query_019",
+    "text": "Sau khi đổi thông tin tuổi, hãy tính lại BMR theo hồ sơ.",
+    "intent": "bmr_query",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_bmr_query_020",
+    "text": "Nếu chỉ xét năng lượng duy trì các chức năng sống, con số của tôi là bao nhiêu?",
+    "intent": "bmr_query",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_consumed_001",
+    "text": "Nhật ký ăn uống hôm nay cộng lại được bao nhiêu kcal?",
+    "intent": "calorie_consumed",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_consumed_002",
+    "text": "Tổng năng lượng từ thức ăn đã ghi nhận là mấy?",
+    "intent": "calorie_consumed",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_consumed_003",
+    "text": "Hôm qua tôi đã nạp tổng cộng bao nhiêu calo?",
+    "intent": "calorie_consumed",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_consumed_004",
+    "text": "Các món đã ăn trong ngày có tổng năng lượng thế nào?",
+    "intent": "calorie_consumed",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_consumed_005",
+    "text": "Cho xem lượng kcal đã tiêu thụ qua ăn uống.",
+    "intent": "calorie_consumed",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_consumed_006",
+    "text": "Tính tổng calo của các bữa đã đánh dấu ăn.",
+    "intent": "calorie_consumed",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_consumed_007",
+    "text": "Tôi đã ăn hết bao nhiêu năng lượng tính đến hiện tại?",
+    "intent": "calorie_consumed",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_consumed_008",
+    "text": "Số calo nạp thực tế hôm nay là bao nhiêu?",
+    "intent": "calorie_consumed",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_consumed_009",
+    "text": "tong kcal tu cac mon da an hom nay",
+    "intent": "calorie_consumed",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_consumed_010",
+    "text": "hom qua toi nap bao nhieu calo",
+    "intent": "calorie_consumed",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_consumed_011",
+    "text": "cong nang luong cac bua da ghi",
+    "intent": "calorie_consumed",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_consumed_012",
+    "text": "cong tat ca nang luong tu thuc pham minh da ghi nhan trong ngay",
+    "intent": "calorie_consumed",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_consumed_013",
+    "text": "Tổng calo đã nạp hôn nay?",
+    "intent": "calorie_consumed",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_consumed_014",
+    "text": "Mình đã ăn bao nhiu kcal?",
+    "intent": "calorie_consumed",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_consumed_015",
+    "text": "Nhật ký món đã ănn cộng thành mấy kcal?",
+    "intent": "calorie_consumed",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_consumed_016",
+    "text": "Kcal nạp hn?",
+    "intent": "calorie_consumed",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_consumed_017",
+    "text": "Tổng cal đã ăn?",
+    "intent": "calorie_consumed",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_consumed_018",
+    "text": "Chỉ tính các món tôi đã xác nhận ăn, hãy cộng tổng năng lượng hôm nay.",
+    "intent": "calorie_consumed",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_consumed_019",
+    "text": "Dù chưa ghi bữa tối, tôi muốn xem tổng kcal đã nạp tính tới lúc này.",
+    "intent": "calorie_consumed",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_consumed_020",
+    "text": "Dựa vào nhật ký thực phẩm ngày hôm qua, cho biết tổng năng lượng đã ăn.",
+    "intent": "calorie_consumed",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_remaining_001",
+    "text": "Ngân sách năng lượng cho phần còn lại của ngày là bao nhiêu?",
+    "intent": "calorie_remaining",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_remaining_002",
+    "text": "Tôi còn dư bao nhiêu kcal trong hạn mức hôm nay?",
+    "intent": "calorie_remaining",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_remaining_003",
+    "text": "Nếu giữ đúng kế hoạch ăn uống hôm nay thì từ giờ đến tối tôi được phép nạp thêm bao nhiêu kcal?",
+    "intent": "calorie_remaining",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_remaining_004",
+    "text": "Hạn mức ăn uống chưa sử dụng hôm nay là mấy?",
+    "intent": "calorie_remaining",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_remaining_005",
+    "text": "Tính phần năng lượng còn lại theo mục tiêu ngày.",
+    "intent": "calorie_remaining",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_remaining_006",
+    "text": "Tôi có thể nạp thêm bao nhiêu kcal mà không vượt chỉ tiêu?",
+    "intent": "calorie_remaining",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_remaining_007",
+    "text": "Cho xem số calo còn trong ngân sách.",
+    "intent": "calorie_remaining",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_remaining_008",
+    "text": "Từ giờ tới cuối ngày, tôi còn bao nhiêu kcal để phân bổ cho các món chưa ăn?",
+    "intent": "calorie_remaining",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_remaining_009",
+    "text": "phan ngan sach an uong chua su dung trong ngay cua minh la may kcal",
+    "intent": "calorie_remaining",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_remaining_010",
+    "text": "han muc calo chua dung la may",
+    "intent": "calorie_remaining",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_remaining_011",
+    "text": "tinh phan nang luong con lai sau bua trua",
+    "intent": "calorie_remaining",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_remaining_012",
+    "text": "minh duoc nap them bao nhieu kcal",
+    "intent": "calorie_remaining",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_remaining_013",
+    "text": "Còn bao nhiu calo trong hạn mức?",
+    "intent": "calorie_remaining",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_remaining_014",
+    "text": "Tính calo còn lạii hôm nay.",
+    "intent": "calorie_remaining",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_remaining_015",
+    "text": "Mình còn dư mấy kacl để ăn?",
+    "intent": "calorie_remaining",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_remaining_016",
+    "text": "Kcal dư hn?",
+    "intent": "calorie_remaining",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_remaining_017",
+    "text": "Cal còn lại bn?",
+    "intent": "calorie_remaining",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_remaining_018",
+    "text": "Vì tối nay có hẹn ăn ngoài, tôi muốn biết ngân sách calo chưa dùng.",
+    "intent": "calorie_remaining",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_remaining_019",
+    "text": "Sau khi trừ các món đã ăn khỏi chỉ tiêu ngày, tôi còn được nạp bao nhiêu?",
+    "intent": "calorie_remaining",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_remaining_020",
+    "text": "Dựa trên mục tiêu và nhật ký hiện có, hãy tính phần kcal còn lại.",
+    "intent": "calorie_remaining",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_target_001",
+    "text": "Với mục tiêu cân nặng đang chọn, ứng dụng phân bổ cho tôi bao nhiêu kcal một ngày?",
+    "intent": "calorie_target",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_target_002",
+    "text": "Mục tiêu ăn bao nhiêu kcal một ngày đang được áp dụng?",
+    "intent": "calorie_target",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_target_003",
+    "text": "Cho xem chỉ tiêu calo theo kế hoạch cá nhân.",
+    "intent": "calorie_target",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_target_004",
+    "text": "Tôi cần nhắm tới bao nhiêu calo mỗi ngày để theo mục tiêu hiện tại?",
+    "intent": "calorie_target",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_target_005",
+    "text": "Mức năng lượng ăn vào được đề xuất cho hồ sơ của tôi là mấy?",
+    "intent": "calorie_target",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_target_006",
+    "text": "Kiểm tra ngân sách calo cả ngày đã thiết lập.",
+    "intent": "calorie_target",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_target_007",
+    "text": "Chỉ tiêu nạp năng lượng của mình hôm nay là bao nhiêu?",
+    "intent": "calorie_target",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_target_008",
+    "text": "Kế hoạch dinh dưỡng quy định bao nhiêu kcal mỗi ngày?",
+    "intent": "calorie_target",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_target_009",
+    "text": "muc tieu kcal moi ngay cua toi",
+    "intent": "calorie_target",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_target_010",
+    "text": "xem chi tieu calo da dat",
+    "intent": "calorie_target",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_target_011",
+    "text": "ke hoach an uong cua minh cho phep tong bao nhieu kcal moi ngay",
+    "intent": "calorie_target",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_target_012",
+    "text": "toi nen nap bao nhieu kcal theo muc tieu",
+    "intent": "calorie_target",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_target_013",
+    "text": "Chỉ tiêu calo hằng ngài là mấy?",
+    "intent": "calorie_target",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_target_014",
+    "text": "Mục tiêuu năng lượng của mình?",
+    "intent": "calorie_target",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_target_015",
+    "text": "Xem hạn mức calo đã thiêt lập.",
+    "intent": "calorie_target",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_target_016",
+    "text": "Mốc kcal/ng cần nạp theo goal?",
+    "intent": "calorie_target",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_target_017",
+    "text": "MT cal hn?",
+    "intent": "calorie_target",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_target_018",
+    "text": "Sau khi chuyển sang mục tiêu duy trì cân nặng, tôi muốn xem chỉ tiêu calo mới.",
+    "intent": "calorie_target",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_target_019",
+    "text": "Không cần trừ lượng đã ăn, hãy cho tôi biết hạn mức năng lượng cả ngày.",
+    "intent": "calorie_target",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_calorie_target_020",
+    "text": "Theo kế hoạch dinh dưỡng đang lưu trong hồ sơ, mức kcal mục tiêu là bao nhiêu?",
+    "intent": "calorie_target",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_daily_planning_001",
+    "text": "Sắp xếp cho tôi một ngày sinh hoạt lành mạnh.",
+    "intent": "daily_planning",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_daily_planning_002",
+    "text": "Lập thời khóa biểu ăn nghỉ và vận động ngày mai.",
+    "intent": "daily_planning",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_daily_planning_003",
+    "text": "Thiết kế lịch chăm sóc sức khỏe cho ngày cuối tuần.",
+    "intent": "daily_planning",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_daily_planning_004",
+    "text": "Giúp tôi bố trí giờ ăn và nghỉ ngơi hợp lý trong ngày.",
+    "intent": "daily_planning",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_daily_planning_005",
+    "text": "Tạo kế hoạch sinh hoạt cho ngày có tiết học sáng.",
+    "intent": "daily_planning",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_daily_planning_006",
+    "text": "Xây dựng lịch trình cân bằng học tập và chăm sóc cơ thể.",
+    "intent": "daily_planning",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_daily_planning_007",
+    "text": "Lên lịch một ngày có thời gian tập thể dục và ngủ đủ.",
+    "intent": "daily_planning",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_daily_planning_008",
+    "text": "Soạn lịch sinh hoạt mới cho thứ hai.",
+    "intent": "daily_planning",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_daily_planning_009",
+    "text": "mai minh hoc ca ngay hay bo tri cac khoang an uong nghi ngoi va tap luyen",
+    "intent": "daily_planning",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_daily_planning_010",
+    "text": "lap thoi khoa bieu an ngu tap luyen",
+    "intent": "daily_planning",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_daily_planning_011",
+    "text": "tao ke hoach song lanh manh cuoi tuan",
+    "intent": "daily_planning",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_daily_planning_012",
+    "text": "bo tri gio nghi va van dong trong ngay",
+    "intent": "daily_planning",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_daily_planning_013",
+    "text": "Ngày mai em rảnh buổi chiều, giúp em bố trí thời gian ăn, tập và ngũ nghỉ.",
+    "intent": "daily_planning",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_daily_planning_014",
+    "text": "Sắp xếp giờ ăn ngũ hợp lý.",
+    "intent": "daily_planning",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_daily_planning_015",
+    "text": "Lên lịch cuối tuần có giờ ăn, tâp luyện và nghỉ ngơi.",
+    "intent": "daily_planning",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_daily_planning_016",
+    "text": "Lịch SH ngày mai?",
+    "intent": "daily_planning",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_daily_planning_017",
+    "text": "TKB ăn ngủ TD?",
+    "intent": "daily_planning",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_daily_planning_018",
+    "text": "Vì ngày mai học từ 8 giờ đến 16 giờ, hãy bố trí lịch sinh hoạt phù hợp.",
+    "intent": "daily_planning",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_daily_planning_019",
+    "text": "Tôi thường về nhà muộn, hãy thiết kế một lịch ngày có đủ thời gian nghỉ ngơi.",
+    "intent": "daily_planning",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_daily_planning_020",
+    "text": "Trong kỳ thi bận rộn, giúp tôi xây dựng lịch ăn ngủ và vận động cân đối.",
+    "intent": "daily_planning",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_food_logging_001",
+    "text": "Ghi vào bữa trưa phần cá basa hấp 135 g tôi vừa ăn.",
+    "intent": "food_logging",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_food_logging_002",
+    "text": "Ghi giúp tôi hai lát bánh mì vừa ăn.",
+    "intent": "food_logging",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_food_logging_003",
+    "text": "Đánh dấu 175 g đu đủ vừa ăn là bữa phụ.",
+    "intent": "food_logging",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_food_logging_004",
+    "text": "Tôi vừa ăn 200 g khoai lang, nhập vào nhật ký nhé.",
+    "intent": "food_logging",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_food_logging_005",
+    "text": "Đánh dấu một tô phở bò là bữa sáng đã ăn.",
+    "intent": "food_logging",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_food_logging_006",
+    "text": "Ghi nhận ly sữa đậu nành 250 ml lúc chiều.",
+    "intent": "food_logging",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_food_logging_007",
+    "text": "Thêm ba quả trứng cút vào danh sách món đã ăn.",
+    "intent": "food_logging",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_food_logging_008",
+    "text": "Nhập phần cơm gạo lứt 150 g của bữa tối.",
+    "intent": "food_logging",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_food_logging_009",
+    "text": "ghi lai mot qua tao vua an",
+    "intent": "food_logging",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_food_logging_010",
+    "text": "them 80g ca thu vao bua trua",
+    "intent": "food_logging",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_food_logging_011",
+    "text": "ghi nhan bua sang gom 85g yen mach da an",
+    "intent": "food_logging",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_food_logging_012",
+    "text": "nhap 100g dau hu vao nhat ky",
+    "intent": "food_logging",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_food_logging_013",
+    "text": "Ghi nhậnn một bát cháo gà.",
+    "intent": "food_logging",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_food_logging_014",
+    "text": "Thêm 90g thịt lợnn vừa ăn.",
+    "intent": "food_logging",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_food_logging_015",
+    "text": "Lưu bữa phu một quả lê.",
+    "intent": "food_logging",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_food_logging_016",
+    "text": "Log 200g khoai tây.",
+    "intent": "food_logging",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_food_logging_017",
+    "text": "Add 1 hộp sữa chua vào BS.",
+    "intent": "food_logging",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_food_logging_018",
+    "text": "Dù ăn khá muộn, hãy ghi 180 g cá hấp vào nhật ký bữa tối hôm nay.",
+    "intent": "food_logging",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_food_logging_019",
+    "text": "Trong giờ giải lao tôi ăn một thanh ngũ cốc, hãy lưu món đó vào bữa phụ.",
+    "intent": "food_logging",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_food_logging_020",
+    "text": "Sau buổi tập tôi đã uống 300 ml sữa tươi, thêm vào nhật ký thực phẩm giúp tôi.",
+    "intent": "food_logging",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_general_question_001",
+    "text": "Chất xơ hòa tan có vai trò gì trong tiêu hóa?",
+    "intent": "general_question",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_general_question_002",
+    "text": "Vì sao cơ thể cần chất béo không bão hòa?",
+    "intent": "general_question",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_general_question_003",
+    "text": "Ngủ đúng giờ có lợi ích gì?",
+    "intent": "general_question",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_general_question_004",
+    "text": "Carbohydrate phức tạp khác đường đơn như thế nào?",
+    "intent": "general_question",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_general_question_005",
+    "text": "Tại sao nên khởi động trước khi vận động?",
+    "intent": "general_question",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_general_question_006",
+    "text": "Vitamin C hỗ trợ cơ thể ra sao?",
+    "intent": "general_question",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_general_question_007",
+    "text": "Giải thích vai trò của protein trong phục hồi cơ bắp.",
+    "intent": "general_question",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_general_question_008",
+    "text": "Vì sao uống đủ nước quan trọng với cơ thể?",
+    "intent": "general_question",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_general_question_009",
+    "text": "tai sao an rau nhieu chat xo lai giup no lau",
+    "intent": "general_question",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_general_question_010",
+    "text": "tai sao can ngu deu gio",
+    "intent": "general_question",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_general_question_011",
+    "text": "giai thich vai tro cua canxi",
+    "intent": "general_question",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_general_question_012",
+    "text": "co che nao giup co bap phuc hoi sau khi van dong",
+    "intent": "general_question",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_general_question_013",
+    "text": "Chất đạm có tác dụg gì?",
+    "intent": "general_question",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_general_question_014",
+    "text": "Vì sao cần bổ sung vitaminn?",
+    "intent": "general_question",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_general_question_015",
+    "text": "Ngủ đủ giấcc có lợi gì?",
+    "intent": "general_question",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_general_question_016",
+    "text": "Vit D có vai trò gì?",
+    "intent": "general_question",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_general_question_017",
+    "text": "Chất béo không bão hòa đơn (MUFA) có lợi ích gì?",
+    "intent": "general_question",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_general_question_018",
+    "text": "Tôi nghe nói chất xơ giúp hệ tiêu hóa hoạt động tốt, hãy giải thích cơ chế chung.",
+    "intent": "general_question",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_general_question_019",
+    "text": "Không cần dựa vào hồ sơ cá nhân, hãy giải thích vì sao cơ thể cần ngủ.",
+    "intent": "general_question",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_general_question_020",
+    "text": "Khi tập luyện thường xuyên, tại sao việc phục hồi cơ bắp lại quan trọng?",
+    "intent": "general_question",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_meal_recommendation_001",
+    "text": "Gợi ý một món sáng ít dầu mỡ.",
+    "intent": "meal_recommendation",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_meal_recommendation_002",
+    "text": "Bữa trưa nên chọn món nào giàu đạm?",
+    "intent": "meal_recommendation",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_meal_recommendation_003",
+    "text": "Tìm món tối phù hợp với người không thích thịt bò.",
+    "intent": "meal_recommendation",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_meal_recommendation_004",
+    "text": "Đề xuất bữa phụ dễ mang đến trường.",
+    "intent": "meal_recommendation",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_meal_recommendation_005",
+    "text": "Có món chay nào phù hợp cho bữa tối không?",
+    "intent": "meal_recommendation",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_meal_recommendation_006",
+    "text": "Chọn giúp tôi một bữa ăn dưới 450 kcal.",
+    "intent": "meal_recommendation",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_meal_recommendation_007",
+    "text": "Gợi ý món ăn có cá và rau xanh.",
+    "intent": "meal_recommendation",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_meal_recommendation_008",
+    "text": "Tôi nên ăn món gì sau buổi tập?",
+    "intent": "meal_recommendation",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_meal_recommendation_009",
+    "text": "goi y mon sang de chuan bi",
+    "intent": "meal_recommendation",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_meal_recommendation_010",
+    "text": "goi y mot mon hap de mang theo an vao gio nghi trua",
+    "intent": "meal_recommendation",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_meal_recommendation_011",
+    "text": "tim bua toi duoi 500 kcal",
+    "intent": "meal_recommendation",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_meal_recommendation_012",
+    "text": "de xuat bua phu giau dam",
+    "intent": "meal_recommendation",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_meal_recommendation_013",
+    "text": "Gợi ý món ăn tốii ít béo.",
+    "intent": "meal_recommendation",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_meal_recommendation_014",
+    "text": "Chọn món trưa phù hơp.",
+    "intent": "meal_recommendation",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_meal_recommendation_015",
+    "text": "Có món chayy nào ngon cho bữa tối?",
+    "intent": "meal_recommendation",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_meal_recommendation_016",
+    "text": "Suggest món BS giàu đạm.",
+    "intent": "meal_recommendation",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_meal_recommendation_017",
+    "text": "Món tối < 400 kcal?",
+    "intent": "meal_recommendation",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_meal_recommendation_018",
+    "text": "Vì chỉ có mười phút chuẩn bị, hãy gợi ý một món sáng đơn giản.",
+    "intent": "meal_recommendation",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_meal_recommendation_019",
+    "text": "Với ngân sách 350 kcal và sở thích ăn đậu phụ, chọn giúp tôi món tối.",
+    "intent": "meal_recommendation",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_meal_recommendation_020",
+    "text": "Do không thích đồ chiên, tôi muốn được đề xuất một bữa trưa thanh đạm.",
+    "intent": "meal_recommendation",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_progress_analysis_001",
+    "text": "So sánh thói quen vận động của tôi giữa hai tuần gần đây.",
+    "intent": "progress_analysis",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_progress_analysis_002",
+    "text": "Phân tích xu hướng cân nặng trong tháng vừa qua.",
+    "intent": "progress_analysis",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_progress_analysis_003",
+    "text": "Nhận xét sự thay đổi trong nhật ký dinh dưỡng của tôi.",
+    "intent": "progress_analysis",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_progress_analysis_004",
+    "text": "Đánh giá tiến triển sinh hoạt trong 30 ngày gần nhất.",
+    "intent": "progress_analysis",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_progress_analysis_005",
+    "text": "Tôi có cải thiện thói quen ngủ so với tháng trước không?",
+    "intent": "progress_analysis",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_progress_analysis_006",
+    "text": "Tổng hợp mức độ duy trì mục tiêu sức khỏe tuần này.",
+    "intent": "progress_analysis",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_progress_analysis_007",
+    "text": "Phân tích xu hướng uống nước qua các tuần.",
+    "intent": "progress_analysis",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_progress_analysis_008",
+    "text": "Nhận xét tiến độ tập luyện kể từ đầu tháng.",
+    "intent": "progress_analysis",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_progress_analysis_009",
+    "text": "so sanh tien do van dong hai tuan",
+    "intent": "progress_analysis",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_progress_analysis_010",
+    "text": "nhin lai nhat ky van dong bon tuan vua roi xem minh tien bo ra sao",
+    "intent": "progress_analysis",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_progress_analysis_011",
+    "text": "danh gia thay doi thoi quen ngu",
+    "intent": "progress_analysis",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_progress_analysis_012",
+    "text": "nhan xet tien trien dinh duong gan day",
+    "intent": "progress_analysis",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_progress_analysis_013",
+    "text": "Phân tích tiến độ tâp luyện tháng này.",
+    "intent": "progress_analysis",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_progress_analysis_014",
+    "text": "Đánh giá xu hướg cân nặng gần đây.",
+    "intent": "progress_analysis",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_progress_analysis_015",
+    "text": "Nhìn lại tháng vừa rồi, nếp sinh hoạtt của mình thay đổi theo chiều hướng nào?",
+    "intent": "progress_analysis",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_progress_analysis_016",
+    "text": "PT tiến độ SK 30 ngày.",
+    "intent": "progress_analysis",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_progress_analysis_017",
+    "text": "SS xu hướng CN 2 tuần.",
+    "intent": "progress_analysis",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_progress_analysis_018",
+    "text": "Dựa trên dữ liệu đã lưu trong hai tuần, hãy nhận xét sự thay đổi về vận động của tôi.",
+    "intent": "progress_analysis",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_progress_analysis_019",
+    "text": "Tôi muốn biết thói quen ăn uống đã cải thiện ra sao kể từ đầu tháng.",
+    "intent": "progress_analysis",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_progress_analysis_020",
+    "text": "Thay vì chỉ xem số liệu hôm nay, hãy đánh giá xu hướng giấc ngủ trong tháng qua.",
+    "intent": "progress_analysis",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_bedtime_001",
+    "text": "Tôi quên mất thời điểm chìm vào giấc ngủ, tra giúp tôi trong bản ghi tối hôm qua.",
+    "intent": "sleep_bedtime",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_bedtime_002",
+    "text": "Cho xem thời điểm lên giường đã ghi nhận gần nhất.",
+    "intent": "sleep_bedtime",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_bedtime_003",
+    "text": "Tối hôm kia tôi đi ngủ vào lúc nào?",
+    "intent": "sleep_bedtime",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_bedtime_004",
+    "text": "Nhật ký ghi giờ bắt đầu giấc ngủ hôm qua là mấy?",
+    "intent": "sleep_bedtime",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_bedtime_005",
+    "text": "Kiểm tra mốc giờ đi ngủ gần đây nhất.",
+    "intent": "sleep_bedtime",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_bedtime_006",
+    "text": "Tôi đã vào giấc lúc nào đêm qua?",
+    "intent": "sleep_bedtime",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_bedtime_007",
+    "text": "Mở thông tin giờ ngủ tối thứ hai.",
+    "intent": "sleep_bedtime",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_bedtime_008",
+    "text": "Thời điểm bắt đầu ngủ của lần ghi gần nhất là bao nhiêu?",
+    "intent": "sleep_bedtime",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_bedtime_009",
+    "text": "nhat ky ghi nhan minh chim vao giac ngu luc nao toi qua",
+    "intent": "sleep_bedtime",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_bedtime_010",
+    "text": "mo moc gio minh chim vao giac trong ban ghi moi nhat",
+    "intent": "sleep_bedtime",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_bedtime_011",
+    "text": "toi hom kia minh len giuong luc nao",
+    "intent": "sleep_bedtime",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_bedtime_012",
+    "text": "nhat ky ghi gio vao giac la may",
+    "intent": "sleep_bedtime",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_bedtime_013",
+    "text": "Nhật ký tối qua ghi nhận em chìm vào giấc ngũ từ thời điểm nào?",
+    "intent": "sleep_bedtime",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_bedtime_014",
+    "text": "Nhật ký đêm gần đây ghi em vào giấc từ mấy h giơ?",
+    "intent": "sleep_bedtime",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_bedtime_015",
+    "text": "Tối qua tôi lên giườg lúc nào?",
+    "intent": "sleep_bedtime",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_bedtime_016",
+    "text": "Giờ đi ngủ hqua?",
+    "intent": "sleep_bedtime",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_bedtime_017",
+    "text": "Mốc vào giấc gần nhất (hh:mm)?",
+    "intent": "sleep_bedtime",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_bedtime_018",
+    "text": "Dù sáng nay thức dậy muộn, tôi chỉ muốn biết giờ bắt đầu ngủ tối qua.",
+    "intent": "sleep_bedtime",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_bedtime_019",
+    "text": "Theo bản ghi giấc ngủ gần nhất, thời điểm tôi lên giường là lúc nào?",
+    "intent": "sleep_bedtime",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_bedtime_020",
+    "text": "Hãy tra lại giờ đi ngủ tối hôm kia vì tôi không nhớ đã ngủ lúc mấy giờ.",
+    "intent": "sleep_bedtime",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_duration_001",
+    "text": "Từ lúc chìm vào giấc đến lúc tỉnh sáng nay, tôi đã ngủ bao lâu?",
+    "intent": "sleep_duration",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_duration_002",
+    "text": "Bản ghi mới nhất cho biết tôi đã ngủ tổng cộng bao nhiêu phút?",
+    "intent": "sleep_duration",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_duration_003",
+    "text": "Hôm kia mình đã ngủ đủ bao nhiêu phút?",
+    "intent": "sleep_duration",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_duration_004",
+    "text": "Cho xem tổng số giờ ngủ của đêm vừa rồi.",
+    "intent": "sleep_duration",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_duration_005",
+    "text": "Giấc ngủ mới nhất kéo dài bao nhiêu thời gian?",
+    "intent": "sleep_duration",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_duration_006",
+    "text": "Tính thời gian ngủ từ 23 giờ đến 6 giờ sáng.",
+    "intent": "sleep_duration",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_duration_007",
+    "text": "Nhật ký ghi nhận tôi ngủ bao lâu tối qua?",
+    "intent": "sleep_duration",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_duration_008",
+    "text": "Kiểm tra độ dài giấc ngủ đêm thứ hai.",
+    "intent": "sleep_duration",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_duration_009",
+    "text": "tinh tong thoi gian minh ngu trong dem vua roi",
+    "intent": "sleep_duration",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_duration_010",
+    "text": "doc tong so phut ngu trong ban ghi moi nhat",
+    "intent": "sleep_duration",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_duration_011",
+    "text": "tong so phut ngu hom kia",
+    "intent": "sleep_duration",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_duration_012",
+    "text": "giac ngu toi qua keo dai bao lau",
+    "intent": "sleep_duration",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_duration_013",
+    "text": "Tổng thời lượg ngủ đêm qua?",
+    "intent": "sleep_duration",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_duration_014",
+    "text": "Mình ngủ được bao nhiu tiếng?",
+    "intent": "sleep_duration",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_duration_015",
+    "text": "Nhật ký gần đây ghi em ngủ tổng cộng bao nhiu phút?",
+    "intent": "sleep_duration",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_duration_016",
+    "text": "TG ngủ hqua?",
+    "intent": "sleep_duration",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_duration_017",
+    "text": "Tổng h ngủ đêm qua?",
+    "intent": "sleep_duration",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_duration_018",
+    "text": "Vì hôm nay hơi mệt, tôi muốn biết tổng thời gian ngủ của đêm trước.",
+    "intent": "sleep_duration",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_duration_019",
+    "text": "Nếu ngủ từ 22 giờ 45 đến 6 giờ 15 thì tổng thời lượng là bao nhiêu?",
+    "intent": "sleep_duration",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_duration_020",
+    "text": "Không cần xem giờ bắt đầu, hãy cho biết giấc ngủ gần nhất kéo dài bao lâu.",
+    "intent": "sleep_duration",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_score_001",
+    "text": "Hệ thống chấm chất lượng lần ngủ đêm vừa rồi ở mốc điểm nào?",
+    "intent": "sleep_score",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_score_002",
+    "text": "Trong bản ghi đêm vừa rồi, hệ thống đánh giá giấc ngủ của tôi bằng con số nào?",
+    "intent": "sleep_score",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_score_003",
+    "text": "Cho xem điểm ngủ trong nhật ký hôm kia.",
+    "intent": "sleep_score",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_score_004",
+    "text": "Hệ thống đánh giá giấc ngủ tối qua ở mức nào?",
+    "intent": "sleep_score",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_score_005",
+    "text": "Kiểm tra chỉ số chất lượng ngủ mới nhất.",
+    "intent": "sleep_score",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_score_006",
+    "text": "Điểm chất lượng nghỉ ngơi đêm vừa rồi là mấy?",
+    "intent": "sleep_score",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_score_007",
+    "text": "Bản ghi giấc ngủ mới nhất có điểm số bao nhiêu?",
+    "intent": "sleep_score",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_score_008",
+    "text": "Tôi được bao nhiêu điểm cho giấc ngủ tối thứ hai?",
+    "intent": "sleep_score",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_score_009",
+    "text": "cho minh ket qua cham chat luong ngu tren thang diem cua ung dung",
+    "intent": "sleep_score",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_score_010",
+    "text": "xem chi so chat luong ngu gan nhat",
+    "intent": "sleep_score",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_score_011",
+    "text": "ban ghi ngu moi nhat duoc xep bao nhieu diem tren thang danh gia",
+    "intent": "sleep_score",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_score_012",
+    "text": "kiem tra diem ngu hom kia",
+    "intent": "sleep_score",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_score_013",
+    "text": "Điểm chấtt lượng ngủ là mấy?",
+    "intent": "sleep_score",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_score_014",
+    "text": "Nhật ký tối qua xếp chất lượng giấc ngũ của em ở mốc điểm nào?",
+    "intent": "sleep_score",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_score_015",
+    "text": "Giấc ngủ vừa ghi nhận được chấm bao nhiêu điễm?",
+    "intent": "sleep_score",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_score_016",
+    "text": "CL giấc ngủ: bn điểm?",
+    "intent": "sleep_score",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_score_017",
+    "text": "Điểm CL ngủ hqua?",
+    "intent": "sleep_score",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_score_018",
+    "text": "Mặc dù đã ngủ khá lâu, tôi muốn biết điểm chất lượng giấc ngủ được hệ thống ghi nhận.",
+    "intent": "sleep_score",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_score_019",
+    "text": "Theo nhật ký đêm hôm kia, giấc ngủ của tôi được đánh giá bao nhiêu điểm?",
+    "intent": "sleep_score",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_score_020",
+    "text": "Không cần tính số giờ ngủ, hãy mở chỉ số chất lượng của lần ngủ mới nhất.",
+    "intent": "sleep_score",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_waketime_001",
+    "text": "Nhật ký sáng nay ghi thời điểm tôi tỉnh giấc là bao nhiêu?",
+    "intent": "sleep_waketime",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_waketime_002",
+    "text": "Theo nhật ký giấc ngủ, sáng nay mình tỉnh dậy vào thời điểm nào?",
+    "intent": "sleep_waketime",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_waketime_003",
+    "text": "Cho xem thời điểm tỉnh dậy sáng hôm qua.",
+    "intent": "sleep_waketime",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_waketime_004",
+    "text": "Tra giúp tôi mốc giờ kết thúc giấc ngủ vào sáng hôm nay.",
+    "intent": "sleep_waketime",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_waketime_005",
+    "text": "Tôi đã kết thúc giấc ngủ đêm qua vào thời điểm nào?",
+    "intent": "sleep_waketime",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_waketime_006",
+    "text": "Tra cứu giờ thức dậy sáng thứ hai.",
+    "intent": "sleep_waketime",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_waketime_007",
+    "text": "Mốc giờ tỉnh giấc gần nhất là bao nhiêu?",
+    "intent": "sleep_waketime",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_waketime_008",
+    "text": "Sáng hôm kia tôi rời giấc ngủ lúc nào?",
+    "intent": "sleep_waketime",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_waketime_009",
+    "text": "he thong luu moc gio minh tinh giac hom nay la bao nhieu",
+    "intent": "sleep_waketime",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_waketime_010",
+    "text": "mo moc gio tinh giac trong ban ghi dem vua roi",
+    "intent": "sleep_waketime",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_waketime_011",
+    "text": "hom qua minh tinh day luc nao",
+    "intent": "sleep_waketime",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_waketime_012",
+    "text": "nhat ky ghi gio thuc day la may",
+    "intent": "sleep_waketime",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_waketime_013",
+    "text": "Sáng nay nhật ký ghi mốc tỉnh giấcc là mấy giờ?",
+    "intent": "sleep_waketime",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_waketime_014",
+    "text": "Xem giờ tĩnh giấc hôm qua.",
+    "intent": "sleep_waketime",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_waketime_015",
+    "text": "Nhật ký sáng nay ghi mốc thức dậyy là mấy giờ?",
+    "intent": "sleep_waketime",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_waketime_016",
+    "text": "Wake time hn?",
+    "intent": "sleep_waketime",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_waketime_017",
+    "text": "Giờ dậy hqua?",
+    "intent": "sleep_waketime",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_waketime_018",
+    "text": "Do quên nhìn đồng hồ khi tỉnh giấc, tôi muốn tra lại giờ thức dậy sáng nay.",
+    "intent": "sleep_waketime",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_waketime_019",
+    "text": "Dựa vào bản ghi giấc ngủ mới nhất, hãy cho biết thời điểm tôi tỉnh dậy.",
+    "intent": "sleep_waketime",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_sleep_waketime_020",
+    "text": "Tôi không cần tổng thời lượng ngủ mà chỉ cần giờ kết thúc giấc ngủ đêm qua.",
+    "intent": "sleep_waketime",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_tdee_query_001",
+    "text": "Tổng năng lượng tiêu hao mỗi ngày theo mức hoạt động của tôi là bao nhiêu?",
+    "intent": "tdee_query",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_tdee_query_002",
+    "text": "Tính TDEE từ hồ sơ hiện tại.",
+    "intent": "tdee_query",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_tdee_query_003",
+    "text": "Mức năng lượng duy trì cân nặng theo hoạt động của tôi là mấy?",
+    "intent": "tdee_query",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_tdee_query_004",
+    "text": "Cho xem tổng nhu cầu năng lượng hằng ngày của cơ thể.",
+    "intent": "tdee_query",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_tdee_query_005",
+    "text": "TDEE cá nhân sau khi đổi mức vận động là bao nhiêu?",
+    "intent": "tdee_query",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_tdee_query_006",
+    "text": "Tôi tiêu hao tổng cộng bao nhiêu kcal một ngày theo chỉ số TDEE?",
+    "intent": "tdee_query",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_tdee_query_007",
+    "text": "Nếu cộng cả phần tiêu hao do đi lại và tập luyện, cơ thể tôi cần bao nhiêu kcal mỗi ngày?",
+    "intent": "tdee_query",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_tdee_query_008",
+    "text": "Tra cứu chỉ số tiêu hao năng lượng toàn ngày.",
+    "intent": "tdee_query",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_tdee_query_009",
+    "text": "tinh tdee theo muc van dong",
+    "intent": "tdee_query",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_tdee_query_010",
+    "text": "neu tinh ca di lai va tap luyen thi co the minh tieu hao bao nhieu kcal moi ngay",
+    "intent": "tdee_query",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_tdee_query_011",
+    "text": "xem chi so tdee ca nhan",
+    "intent": "tdee_query",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_tdee_query_012",
+    "text": "muc kcal duy tri can nang theo ho so",
+    "intent": "tdee_query",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_tdee_query_013",
+    "text": "Cho em con số calo duy trì cân nặg với mức vận động hiện tại.",
+    "intent": "tdee_query",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_tdee_query_014",
+    "text": "Chỉ số TDEE hiên tại là mấy?",
+    "intent": "tdee_query",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_tdee_query_015",
+    "text": "Cả chuyển hóa cơ bản lẫn vận độg trong ngày tiêu tốn bao nhiêu kcal?",
+    "intent": "tdee_query",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_tdee_query_016",
+    "text": "TDEE ht?",
+    "intent": "tdee_query",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_tdee_query_017",
+    "text": "Kcal duy trì/ngày?",
+    "intent": "tdee_query",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_tdee_query_018",
+    "text": "Sau khi chuyển sang mức vận động nhẹ, hãy tính tổng nhu cầu năng lượng hằng ngày.",
+    "intent": "tdee_query",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_tdee_query_019",
+    "text": "Tính cả chuyển hóa cơ bản và hoạt động thường ngày, cơ thể tôi cần bao nhiêu kcal?",
+    "intent": "tdee_query",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_tdee_query_020",
+    "text": "Dựa vào hồ sơ và hệ số hoạt động hiện tại, hãy xác định TDEE của tôi.",
+    "intent": "tdee_query",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_water_consumed_001",
+    "text": "Từ đầu ngày đến giờ nhật ký ghi nhận bao nhiêu mililít nước vào cơ thể?",
+    "intent": "water_consumed",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_water_consumed_002",
+    "text": "Nhật ký nước ghi nhận mấy ml trong ngày?",
+    "intent": "water_consumed",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_water_consumed_003",
+    "text": "Tổng thể tích nước đã uống hôm qua là bao nhiêu?",
+    "intent": "water_consumed",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_water_consumed_004",
+    "text": "Cho xem lượng nước tôi đã ghi từ sáng.",
+    "intent": "water_consumed",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_water_consumed_005",
+    "text": "Nhật ký hôm nay có tổng thể tích nước uống đã ghi nhận là bao nhiêu?",
+    "intent": "water_consumed",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_water_consumed_006",
+    "text": "Tôi đã uống được mấy lít nước trong ngày?",
+    "intent": "water_consumed",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_water_consumed_007",
+    "text": "Lượng nước đã bổ sung thực tế hôm nay là mấy?",
+    "intent": "water_consumed",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_water_consumed_008",
+    "text": "Kiểm tra tổng nước uống của ngày thứ hai.",
+    "intent": "water_consumed",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_water_consumed_009",
+    "text": "nhat ky tu nua dem den bay gio ghi nhan tong may lit nuoc uong",
+    "intent": "water_consumed",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_water_consumed_010",
+    "text": "tong ml nuoc da ghi hom qua",
+    "intent": "water_consumed",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_water_consumed_011",
+    "text": "tong the tich nuoc uong da luu tu dau ngay la may ml",
+    "intent": "water_consumed",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_water_consumed_012",
+    "text": "xem luong nuoc da uong tu sang",
+    "intent": "water_consumed",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_water_consumed_013",
+    "text": "Hôm nay mình uống bao nhiu nước?",
+    "intent": "water_consumed",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_water_consumed_014",
+    "text": "Kiểm tra thể tích nướcc mình đã nạp từ sáng tới giờ.",
+    "intent": "water_consumed",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_water_consumed_015",
+    "text": "Xem lượng nước đã ghii hôm qua.",
+    "intent": "water_consumed",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_water_consumed_016",
+    "text": "Hydration hn: đã nạp bn ml?",
+    "intent": "water_consumed",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_water_consumed_017",
+    "text": "Tổng H2O đã nạp?",
+    "intent": "water_consumed",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_water_consumed_018",
+    "text": "Tôi muốn biết lượng nước đã uống được ghi nhận trong ngày, không tính phần dự định uống.",
+    "intent": "water_consumed",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_water_consumed_019",
+    "text": "Dù chưa uống thêm từ chiều, tôi muốn xem số ml nước đã ghi nhận.",
+    "intent": "water_consumed",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_water_consumed_020",
+    "text": "Trước khi xem nhật ký hôm nay, cho tôi biết hôm qua đã nạp vào cơ thể bao nhiêu lít nước.",
+    "intent": "water_consumed",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_water_remaining_001",
+    "text": "Nếu muốn hoàn thành thanh theo dõi nước trước khi đi ngủ, tôi phải bổ sung bao nhiêu ml?",
+    "intent": "water_remaining",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_water_remaining_002",
+    "text": "Chỉ tiêu nước hôm nay còn thiếu mấy ml?",
+    "intent": "water_remaining",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_water_remaining_003",
+    "text": "Để thanh tiến độ uống nước đầy lên, tôi cần uống thêm bao nhiêu mililít?",
+    "intent": "water_remaining",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_water_remaining_004",
+    "text": "Còn bao nhiêu lít nước nữa mới đạt mục tiêu?",
+    "intent": "water_remaining",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_water_remaining_005",
+    "text": "Cho xem lượng nước cần bổ sung trong ngày.",
+    "intent": "water_remaining",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_water_remaining_006",
+    "text": "Mình phải uống thêm mấy ml để hoàn thành chỉ tiêu?",
+    "intent": "water_remaining",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_water_remaining_007",
+    "text": "Khoảng cách tới mục tiêu uống nước hôm nay là bao nhiêu?",
+    "intent": "water_remaining",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_water_remaining_008",
+    "text": "Lượng nước còn thiếu trong nhật ký là mấy?",
+    "intent": "water_remaining",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_water_remaining_009",
+    "text": "toi can uong them may ml nuoc",
+    "intent": "water_remaining",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_water_remaining_010",
+    "text": "con phai nap them may lit de hoan thanh muc tieu bu nuoc trong ngay",
+    "intent": "water_remaining",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_water_remaining_011",
+    "text": "de dat muc tieu nuoc hom nay minh phai bo sung them bao nhieu ml",
+    "intent": "water_remaining",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_water_remaining_012",
+    "text": "con phai bo sung may lit nuoc de dat chi tieu",
+    "intent": "water_remaining",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_water_remaining_013",
+    "text": "Để hoàn tất chỉ tiêu nước trước tối, mình phải bổ sung bao nhiu ml?",
+    "intent": "water_remaining",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_water_remaining_014",
+    "text": "Mình cần uống thêmm mấy ml nước?",
+    "intent": "water_remaining",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_water_remaining_015",
+    "text": "Tính lượng nướcc còn thiếu.",
+    "intent": "water_remaining",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_water_remaining_016",
+    "text": "H2O thiếu bn ml?",
+    "intent": "water_remaining",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_water_remaining_017",
+    "text": "Ml nước còn lại hn?",
+    "intent": "water_remaining",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_water_remaining_018",
+    "text": "Trước khi kết thúc ngày, tôi muốn biết còn cần bổ sung bao nhiêu nước để đạt chỉ tiêu.",
+    "intent": "water_remaining",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_water_remaining_019",
+    "text": "Sau khi trừ lượng đã uống khỏi mục tiêu nước, phần còn thiếu là bao nhiêu?",
+    "intent": "water_remaining",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_water_remaining_020",
+    "text": "Dựa trên nhật ký uống nước hiện có, hãy tính số ml tôi cần uống thêm.",
+    "intent": "water_remaining",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_weight_prediction_001",
+    "text": "Dự báo cân nặng của tôi vào tuần sau.",
+    "intent": "weight_prediction",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_weight_prediction_002",
+    "text": "Theo lịch sử hiện có, cân nặng sau bảy ngày sẽ ra sao?",
+    "intent": "weight_prediction",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_weight_prediction_003",
+    "text": "Ước tính số cân của mình vào cuối tháng.",
+    "intent": "weight_prediction",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_weight_prediction_004",
+    "text": "Mô hình dự đoán tôi sẽ nặng bao nhiêu sau một tuần?",
+    "intent": "weight_prediction",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_weight_prediction_005",
+    "text": "Cho xem dự báo thay đổi cân nặng sắp tới.",
+    "intent": "weight_prediction",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_weight_prediction_006",
+    "text": "Cân nặng dự kiến của tôi trong vài ngày tới là mấy?",
+    "intent": "weight_prediction",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_weight_prediction_007",
+    "text": "Dự đoán xu hướng tăng giảm cân tuần kế tiếp.",
+    "intent": "weight_prediction",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_weight_prediction_008",
+    "text": "Ước lượng trọng lượng cơ thể của tôi sau 14 ngày.",
+    "intent": "weight_prediction",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_weight_prediction_009",
+    "text": "neu giu nep sinh hoat hien tai thi sau mot tuan can nang minh du kien la bao nhieu",
+    "intent": "weight_prediction",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_weight_prediction_010",
+    "text": "mo ket qua du bao trong luong co the vao ngay thu bay ke tu hom nay",
+    "intent": "weight_prediction",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_weight_prediction_011",
+    "text": "du doan xu huong can nang sap toi",
+    "intent": "weight_prediction",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_weight_prediction_012",
+    "text": "mo hinh du kien toi nang bao nhieu cuoi thang",
+    "intent": "weight_prediction",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_weight_prediction_013",
+    "text": "Dự báo cân nặg tuần sau.",
+    "intent": "weight_prediction",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_weight_prediction_014",
+    "text": "Với đà hiện tại, tuần tới cân nặg của em có thể đạt mốc nào?",
+    "intent": "weight_prediction",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_weight_prediction_015",
+    "text": "Dự đoán trọng lượg cơ thể sắp tới.",
+    "intent": "weight_prediction",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_weight_prediction_016",
+    "text": "Predict CN +7 ngày.",
+    "intent": "weight_prediction",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_weight_prediction_017",
+    "text": "Dự báo kg tuần tới?",
+    "intent": "weight_prediction",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_weight_prediction_018",
+    "text": "Nếu tiếp tục thói quen hiện tại, mô hình dự kiến cân nặng của tôi sau một tuần là bao nhiêu?",
+    "intent": "weight_prediction",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_weight_prediction_019",
+    "text": "Dựa trên các bản ghi cân nặng đã lưu, hãy dự báo số cân vào cuối tháng.",
+    "intent": "weight_prediction",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_weight_prediction_020",
+    "text": "Tôi muốn xem ước tính cân nặng trong tương lai thay vì chỉ tra số đo hiện tại.",
+    "intent": "weight_prediction",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_weight_query_001",
+    "text": "Cân nặng mới nhất của tôi được ghi là bao nhiêu?",
+    "intent": "weight_query",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_weight_query_002",
+    "text": "Cho xem số kg trong hồ sơ hiện tại.",
+    "intent": "weight_query",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_weight_query_003",
+    "text": "Lần cân gần đây nhất tôi nặng mấy cân?",
+    "intent": "weight_query",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_weight_query_004",
+    "text": "Tra cứu trọng lượng cơ thể đã lưu hôm qua.",
+    "intent": "weight_query",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_weight_query_005",
+    "text": "Nhật ký cân nặng mới nhất có giá trị nào?",
+    "intent": "weight_query",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_weight_query_006",
+    "text": "Tôi đang nặng bao nhiêu theo dữ liệu đã ghi?",
+    "intent": "weight_query",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_weight_query_007",
+    "text": "Mở số đo cân nặng của ngày thứ hai.",
+    "intent": "weight_query",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_weight_query_008",
+    "text": "Kiểm tra giá trị cân nặng hiện có trong hồ sơ.",
+    "intent": "weight_query",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_weight_query_009",
+    "text": "lan can gan day nhat he thong luu con so bao nhieu kg",
+    "intent": "weight_query",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_weight_query_010",
+    "text": "xem so kg da luu trong ho so",
+    "intent": "weight_query",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_weight_query_011",
+    "text": "nhat ky can do moi nhat luu trong luong co the minh o moc nao",
+    "intent": "weight_query",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_weight_query_012",
+    "text": "nhat ky ngay hom qua ghi minh nang may kg",
+    "intent": "weight_query",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_weight_query_013",
+    "text": "Hồ sơ đang lưu trọng lượg cơ thể của em ở mốc mấy kg?",
+    "intent": "weight_query",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_weight_query_014",
+    "text": "Mở bản ghi cân đo cuối cùng, em nặg mấy kg?",
+    "intent": "weight_query",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_weight_query_015",
+    "text": "Mình nặg mấy kg theo hồ sơ?",
+    "intent": "weight_query",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_weight_query_016",
+    "text": "CN ht?",
+    "intent": "weight_query",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_weight_query_017",
+    "text": "CN bản ghi cuối: bn kg?",
+    "intent": "weight_query",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_weight_query_018",
+    "text": "Vì không nhớ số đo lần cân trước, tôi muốn tra lại giá trị mới nhất trong nhật ký.",
+    "intent": "weight_query",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_weight_query_019",
+    "text": "Theo hồ sơ đang lưu, trọng lượng cơ thể hiện tại của tôi là bao nhiêu?",
+    "intent": "weight_query",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_weight_query_020",
+    "text": "Không cần dự báo thay đổi, hãy cho tôi biết số kg đã ghi nhận hôm qua.",
+    "intent": "weight_query",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  }
+]

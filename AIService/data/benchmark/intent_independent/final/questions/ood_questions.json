@@ -1,0 +1,402 @@
+[
+  {
+    "sample_id": "FINAL_OOD_001",
+    "text": "Viết truy vấn SQL để tìm các hóa đơn chưa thanh toán.",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_002",
+    "text": "Tại sao máy tính không nhận ổ SSD mới?",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_003",
+    "text": "Giải thích sự khác nhau giữa interface và abstract class trong C#.",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_004",
+    "text": "Hướng dẫn tạo nhánh Git cho một dự án phần mềm.",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_005",
+    "text": "Làm sao để giảm dung lượng ảnh PNG trên website?",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_006",
+    "text": "cach sua loi ket noi mang tren windows",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_007",
+    "text": "viet ham python sap xep danh sach sinh vien",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_008",
+    "text": "Máy tính bị treoo khi mở trình duyệt thì xử lý thế nào?",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_009",
+    "text": "Check IP máy chủ qua CMD kiểu gì?",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_010",
+    "text": "Tính thời lượng pin còn lại của laptop dựa trên công suất tiêu thụ của thiết bị.",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_011",
+    "text": "Tính tiền lãi của khoản tiết kiệm 50 triệu trong sáu tháng.",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_012",
+    "text": "Giải thích cách đọc báo cáo lưu chuyển tiền tệ.",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_013",
+    "text": "Mình còn bao nhiêu tiền sau khi trả tiền thuê nhà và điện?",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_014",
+    "text": "So sánh hai phương án mua xe trả góp.",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_015",
+    "text": "Lập kế hoạch ngân sách cho cửa hàng quần áo mới.",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_016",
+    "text": "ty gia giua dong yen va dong viet nam la gi",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_017",
+    "text": "cach tinh thue thu nhap doanh nghiep",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_018",
+    "text": "Tính lãi suât kép cho khoản đầu tư này.",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_019",
+    "text": "ROI của chiến dịch QC được tính thế nào?",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_020",
+    "text": "Phân tích tiến độ doanh thu quý này so với kế hoạch bán hàng của công ty.",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_021",
+    "text": "Gợi ý phim trinh thám có kết thúc bất ngờ.",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_022",
+    "text": "Làm sao vượt qua màn chơi thứ ba trong trò chơi này?",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_023",
+    "text": "Giải thích luật chơi cờ vua khi nhập thành.",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_024",
+    "text": "Tìm một bài hát phù hợp cho video sinh nhật.",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_025",
+    "text": "Viết lời thoại cho nhân vật trong một truyện giả tưởng.",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_026",
+    "text": "cho minh goi y game chien thuat offline",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_027",
+    "text": "cach doi trang phuc nhan vat trong game",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_028",
+    "text": "Gợi ý bộ phimm hoạt hình về vũ trụ.",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_029",
+    "text": "Build PC chơi FPS cần GPU nào?",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_030",
+    "text": "Kiểm tra số bước cần thực hiện để giải một câu đố trong trò chơi xếp hình.",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_031",
+    "text": "Hướng dẫn đổi vé tàu sang ngày khác.",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_032",
+    "text": "Từ Hà Nội đến Huế có thể đi bằng phương tiện nào?",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_033",
+    "text": "Giải thích các loại biển báo giao thông đường bộ.",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_034",
+    "text": "Cần chuẩn bị giấy tờ gì khi xin visa du lịch?",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_035",
+    "text": "Tìm cách đóng gói hành lý cho chuyến đi biển.",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_036",
+    "text": "lich tau tu ha noi den hai phong xem o dau",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_037",
+    "text": "cach mua ve xe buyt thang",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_038",
+    "text": "Chỉ đường đến bến xee gần nhà ga.",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_039",
+    "text": "Check TG bay từ HN đến ĐN.",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_040",
+    "text": "Lập lịch tham quan các bảo tàng và di tích trong chuyến du lịch ba ngày.",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_041",
+    "text": "Hãy xác định trung vị của dãy số 3, 8, 11, 15, 20.",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_042",
+    "text": "Viết email xin gia hạn thời gian nộp bài tập.",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_043",
+    "text": "Giải thích nguyên nhân hình thành cầu vồng.",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_044",
+    "text": "Hướng dẫn cách chăm sóc cây cảnh trong nhà.",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_045",
+    "text": "Làm thế nào để giặt sạch vết mực trên áo trắng?",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "natural",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_046",
+    "text": "huong dan cach phan biet chu ngu va vi ngu trong cau tieng anh",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_047",
+    "text": "cach tinh dien tich hinh thang",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "accent_free",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_048",
+    "text": "Giải thích định luât bảo toàn điện tích.",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "typo",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_049",
+    "text": "Soạn CV xin việc IT cho SV mới ra trường.",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "abbreviation",
+    "author": "AI_assisted"
+  },
+  {
+    "sample_id": "FINAL_OOD_050",
+    "text": "Tính lượng nước còn thiếu để đổ đầy bể cá có dung tích 120 lít sau khi đã bơm 75 lít.",
+    "intent": "unknown",
+    "expected_action": "reject_ood",
+    "language_style": "complex",
+    "author": "AI_assisted"
+  }
+]

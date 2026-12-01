@@ -1,0 +1,58 @@
+{
+    "model_version": "intent-v2.1",
+    "random_seed": 42,
+    "train_samples": 4200,
+    "validation_samples": 900,
+    "total_intents": 20,
+    "selection_metric": "validation_f1_macro",
+    "selected_model": "LinearSVM",
+    "selected_f1_macro": 0.8337720287880135,
+    "test_used_for_selection": false,
+    "results": {
+        "LogisticRegression": {
+            "training_seconds": 0.9854303000029176,
+            "train_metrics": {
+                "accuracy": 1.0,
+                "precision_macro": 1.0,
+                "recall_macro": 1.0,
+                "f1_macro": 1.0
+            },
+            "validation_metrics": {
+                "accuracy": 0.8166666666666667,
+                "precision_macro": 0.8456151666020087,
+                "recall_macro": 0.8166666666666667,
+                "f1_macro": 0.8040984334012545
+            }
+        },
+        "LinearSVM": {
+            "training_seconds": 0.8002661999926204,
+            "train_metrics": {
+                "accuracy": 1.0,
+                "precision_macro": 1.0,
+                "recall_macro": 1.0,
+                "f1_macro": 1.0
+            },
+            "validation_metrics": {
+                "accuracy": 0.8433333333333334,
+                "precision_macro": 0.8688528138528138,
+                "recall_macro": 0.8433333333333334,
+                "f1_macro": 0.8337720287880135
+            }
+        },
+        "MultinomialNB": {
+            "training_seconds": 0.3334835999994539,
+            "train_metrics": {
+                "accuracy": 1.0,
+                "precision_macro": 1.0,
+                "recall_macro": 1.0,
+                "f1_macro": 1.0
+            },
+            "validation_metrics": {
+                "accuracy": 0.7344444444444445,
+                "precision_macro": 0.74059350336519,
+                "recall_macro": 0.7344444444444443,
+                "f1_macro": 0.7063899714409755
+            }
+        }
+    }
+}
