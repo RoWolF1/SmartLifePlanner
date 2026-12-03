@@ -531,7 +531,7 @@ async function loadEtmPlanForCurrentDate() {
     if (!token) return applyGuestMode();
 
     const uid = getCurrentUserId();
-    const dateStr = currentPlanDate.toISOString().split('T')[0];
+    const dateStr = localPlanDateString(currentPlanDate);
 
     try {
         const res = await fetch(`/api/lifestyle/plan-by-date?userId=${uid}&dateStr=${dateStr}`, {
@@ -781,44 +781,53 @@ function closeGeneratorDrawer() {
     if (modal) modal.style.display = 'none';
 }
 
+function localPlanDateString(date) {
+    return `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}-${String(date.getDate()).padStart(2, '0')}`;
+}
+
+let generatorBusy = false;
 async function executeMealGenerator() {
     const token = getToken();
     if (!token) return openAuthModal('login');
-
-    const uid = getCurrentUserId();
-    const focus = document.getElementById('genSelectFocus')?.value || "Balanced";
-    const priceLimit = document.getElementById('genDailyPriceLimit')?.value || "No limit";
-    const carbsTarget = document.getElementById('genTargetCarbsAs')?.value || "Total carbs";
-    const allowHalf = document.getElementById('genAllowHalfServings')?.checked || false;
-    const glp1 = document.getElementById('genAdjustGlp1')?.checked || false;
-    const dateStr = currentPlanDate.toISOString().split('T')[0];
-
+    if (generatorBusy) return;
+    const cal = document.getElementById('genTargetCalories');
+    const budget = document.getElementById('genDailyPriceLimit');
+    if (!cal.checkValidity() || !budget.checkValidity()) {
+        if (!cal.checkValidity()) cal.reportValidity(); else budget.reportValidity();
+        return;
+    }
     const payload = {
-        dateStr: dateStr,
-        focus: focus,
-        dailyPriceLimit: priceLimit,
-        targetCarbsAs: carbsTarget,
-        allowHalfServings: allowHalf,
-        adjustForGlp1: glp1
+        dateStr: localPlanDateString(currentPlanDate),
+        focus: document.getElementById('genSelectFocus').value,
+        targetCalories: cal.value === '' ? null : Number(cal.value),
+        dailyPriceLimit: budget.value === '' ? null : Number(budget.value),
+        avoidFoods: document.getElementById('genAvoidFoods').value.trim()
     };
-
+    const btn = document.querySelector('#modalGenerator [data-ls-click="ls-38"]');
+    generatorBusy = true;
+    if (btn) { btn.disabled = true; btn.textContent = 'Đang tạo thực đơn...'; }
     try {
-        const res = await fetch(`/api/lifestyle/generate-meal-plan?userId=${uid}`, {
+        const res = await fetch('/api/lifestyle/generate-meal-plan', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${token}` },
             body: JSON.stringify(payload)
         });
-
-        if (res.ok) {
-            closeGeneratorDrawer();
-            showNotification(`⚡ Đã tạo thực đơn: ${focus} (${priceLimit})!`);
-            loadEtmPlanForCurrentDate();
-        } else {
+        if (!res.ok) {
             const msg = await res.text();
-            alert(msg);
+            let detail = msg;
+            try { const parsed = JSON.parse(msg); detail = parsed.message || parsed.title || msg; } catch { }
+            alert(detail || 'Không thể tạo thực đơn.');
+            return;
         }
+        const data = await res.json();
+        closeGeneratorDrawer();
+        showNotification(data.message);
+        await loadEtmPlanForCurrentDate();
     } catch {
-        alert("Lỗi kết nối khi sinh thực đơn AI!");
+        alert('Lỗi kết nối khi sinh thực đơn!');
+    } finally {
+        generatorBusy = false;
+        if (btn) { btn.disabled = false; btn.textContent = '⚡ Tạo thực đơn cá nhân hóa'; }
     }
 }
 

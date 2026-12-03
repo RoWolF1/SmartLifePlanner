@@ -36,7 +36,14 @@ namespace SmartLifePlanner.Controllers
                 context.Result = Unauthorized();
                 return;
             }
-            await next();
+            var executed = await next();
+            if (executed.Exception is DbUpdateConcurrencyException ||
+                executed.Exception is Microsoft.Data.SqlClient.SqlException { Number: 1205 } ||
+                executed.Exception is DbUpdateException { InnerException: Microsoft.Data.SqlClient.SqlException { Number: 1205 } })
+            {
+                executed.ExceptionHandled = true;
+                executed.Result = Conflict(new { message = "Dữ liệu vừa thay đổi bởi yêu cầu khác. Vui lòng tải lại trang và thử lại." });
+            }
         }
 
         private static bool TryPlanDate(string? value, out DateTime date)
@@ -189,6 +196,7 @@ namespace SmartLifePlanner.Controllers
                 });
             }
 
+            await using var transaction = await _context.Database.BeginTransactionAsync(System.Data.IsolationLevel.Serializable);
             var dailyMeals = await _context.DailyMeals
                 .Where(dm => dm.UserId == userId && dm.PlanDate == queryDate.Date)
                 .Include(dm => dm.Meal)
@@ -218,6 +226,8 @@ namespace SmartLifePlanner.Controllers
                         .ToListAsync();
                 }
             }
+
+            await transaction.CommitAsync();
 
             int totalCalo = dailyMeals.Sum(m => m.Meal?.Calories ?? 0);
             double totalProtein = Math.Round(totalCalo * 0.25 / 4.0, 1);
@@ -290,21 +300,48 @@ namespace SmartLifePlanner.Controllers
                 return BadRequest("Gói Free chỉ tạo thực đơn cho ngày hôm nay. Hãy nâng cấp VIP để tạo thực đơn cho tương lai!");
             }
 
-            var oldMeals = await _context.DailyMeals.Where(dm => dm.UserId == userId && dm.PlanDate == planDate.Date).ToListAsync();
+            await using var transaction = await _context.Database.BeginTransactionAsync(System.Data.IsolationLevel.Serializable);
+            var oldMeals = await _context.DailyMeals.Where(dm => dm.UserId == userId && dm.PlanDate == planDate.Date).AsNoTracking().ToListAsync();
             if (oldMeals.Any(m => m.IsEaten)) return BadRequest("Không tạo lại thực đơn đã ghi nhận bữa ăn.");
-            _context.DailyMeals.RemoveRange(oldMeals);
 
             var allMeals = await _context.Meals.Where(m => m.IsActive).ToListAsync();
             if (!allMeals.Any()) return BadRequest("Kho món ăn đang trống!");
 
-            var rand = new Random();
-            var bList = allMeals.Where(m => m.MealType.ToLower() == "breakfast").ToList();
-            var lList = allMeals.Where(m => m.MealType.ToLower() == "lunch").ToList();
-            var dList = allMeals.Where(m => m.MealType.ToLower() == "dinner").ToList();
-
-            var bPick = bList.Any() ? bList[rand.Next(bList.Count)] : allMeals[rand.Next(allMeals.Count)];
-            var lPick = lList.Any() ? lList[rand.Next(lList.Count)] : allMeals[rand.Next(allMeals.Count)];
-            var dPick = dList.Any() ? dList[rand.Next(dList.Count)] : allMeals[rand.Next(allMeals.Count)];
+            if (req.TargetCalories is < 1200 or > 6000 || req.DailyPriceLimit is <= 0 or > 100000000 || (req.AvoidFoods?.Length ?? 0) > 300)
+                return BadRequest("Điều kiện lọc không hợp lệ.");
+            if (req.Focus != "Balanced" && req.Focus != "Economy" && req.Focus != "Cân bằng")
+                return BadRequest("Chế độ ưu tiên không hợp lệ.");
+            int target = req.TargetCalories ?? user.TargetCalories;
+            if (target <= 0) return BadRequest("Vui lòng cập nhật mục tiêu calo trong hồ sơ.");
+            var excluded = (req.AvoidFoods ?? "").Split(',', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries);
+            var eligible = allMeals.Where(m => m.Calories > 0 && m.Price >= 0 &&
+                (!req.DailyPriceLimit.HasValue || m.Price > 0) &&
+                !excluded.Any(word => ($"{m.MealName} {m.Tag}").Contains(word, StringComparison.OrdinalIgnoreCase))).ToList();
+            var bList = eligible.Where(m => string.Equals(m.MealType, "Breakfast", StringComparison.OrdinalIgnoreCase)).ToList();
+            var lList = eligible.Where(m => string.Equals(m.MealType, "Lunch", StringComparison.OrdinalIgnoreCase)).ToList();
+            var dList = eligible.Where(m => string.Equals(m.MealType, "Dinner", StringComparison.OrdinalIgnoreCase)).ToList();
+            if (!bList.Any() || !lList.Any() || !dList.Any()) return BadRequest("Không đủ món phù hợp cho cả ba bữa.");
+            var bPick = bList[0]; var lPick = lList[0]; var dPick = dList[0];
+            double bestScore = double.PositiveInfinity;
+            decimal bestPrice = decimal.MaxValue;
+            foreach (var breakfast in bList)
+                foreach (var lunch in lList)
+                    foreach (var dinner in dList)
+                    {
+                        decimal price = breakfast.Price + lunch.Price + dinner.Price;
+                        if (req.DailyPriceLimit.HasValue && price > req.DailyPriceLimit.Value) continue;
+                        double total = (double)breakfast.Calories + lunch.Calories + dinner.Calories;
+                        double deviation = Math.Abs(total - target) / target;
+                        double distribution = (Math.Abs(breakfast.Calories - target * .25) + Math.Abs(lunch.Calories - target * .40) + Math.Abs(dinner.Calories - target * .35)) / target;
+                        double score = deviation + .25 * distribution;
+                        if (req.Focus == "Economy") score += .25 * (double)price / (double)(req.DailyPriceLimit ?? 150000m);
+                        if (score < bestScore || (score == bestScore && price < bestPrice))
+                        {
+                            bestScore = score; bestPrice = price;
+                            bPick = breakfast; lPick = lunch; dPick = dinner;
+                        }
+                    }
+            if (double.IsPositiveInfinity(bestScore)) return BadRequest("Không tìm được thực đơn trong ngân sách đã chọn. Thực đơn cũ được giữ nguyên.");
 
             var newMeals = new List<DailyMeal>
             {
@@ -313,10 +350,15 @@ namespace SmartLifePlanner.Controllers
                 new DailyMeal { UserId = userId, MealId = dPick.MealId, MealType = "Dinner", PlanDate = planDate.Date }
             };
 
+            await _context.DailyMeals
+                .Where(dm => dm.UserId == userId && dm.PlanDate == planDate.Date && !dm.IsEaten)
+                .ExecuteDeleteAsync();
+
             _context.DailyMeals.AddRange(newMeals);
             await _context.SaveChangesAsync();
+            await transaction.CommitAsync();
 
-            return Ok(new { success = true, message = $"⚡ Đã tạo thực đơn mẫu ngày {planDate:dd/MM}." });
+            return Ok(new { success = true, message = $"Đã tạo thực đơn {bPick.Calories + lPick.Calories + dPick.Calories}/{target} kcal, {bestPrice:N0} đ.", targetCalories = target, totalPrice = bestPrice });
         }
 
         [HttpPost("swap-meal/{dailyMealId}")]
@@ -1067,7 +1109,7 @@ namespace SmartLifePlanner.Controllers
     }
 
     // CÁC DTO TRUYỀN NHẬN DỮ LIỆU
-    public class GeneratePlanRequest { public string DateStr { get; set; } = string.Empty; public string Focus { get; set; } = "Cân bằng"; }
+    public class GeneratePlanRequest { public string DateStr { get; set; } = string.Empty; public string Focus { get; set; } = "Balanced"; public int? TargetCalories { get; set; } public decimal? DailyPriceLimit { get; set; } public string? AvoidFoods { get; set; } }
     public class ApplyMealDto { public int MealId { get; set; } public string MealType { get; set; } = "Lunch"; }
     public class CreateMealDto { public string MealName { get; set; } = string.Empty; public string MealType { get; set; } = "Lunch"; public int Calories { get; set; } public decimal Price { get; set; } public string? Tag { get; set; } }
     public class KnnRequestDto { public string MealType { get; set; } = "Lunch"; }

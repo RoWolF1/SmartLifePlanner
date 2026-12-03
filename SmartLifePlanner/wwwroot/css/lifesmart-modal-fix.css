@@ -1,0 +1,40 @@
+/* LifeSmart modal contrast fix, 2026-12-01.
+   Modal surfaces are white even when V4 dark theme uses light --dark/--gray. */
+body.v4-app #modalDetailedNutrition .modal-box,
+body.v4-app #modalGenerator .modal-box {
+    background-color: #ffffff;
+    color: #18232f;
+    --dark: #18232f;
+    --gray: #566474;
+    --border: #e2e8f0;
+    color-scheme: light;
+}
+
+body.v4-app #modalDetailedNutrition .modal-box :is(h1,h2,h3,h4,strong,span,div,p,label),
+body.v4-app #modalGenerator .modal-box :is(h1,h2,h3,h4,strong,span,div,p,label) {
+    color: inherit;
+}
+
+body.v4-app #modalDetailedNutrition .modal-box h3,
+body.v4-app #modalGenerator .modal-box h3 {
+    color: #18232f !important;
+}
+
+body.v4-app #modalDetailedNutrition .modal-box [data-ls-click="ls-33"],
+body.v4-app #modalGenerator .modal-box [data-ls-click="ls-37"] {
+    color: #334155 !important;
+}
+
+body.v4-app #modalDetailedNutrition .modal-box [data-ls-click="ls-34"] {
+    background: #078461 !important;
+    color: #ffffff !important;
+}
+
+body.v4-app #modalGenerator .modal-box [data-ls-click="ls-38"] {
+    background: linear-gradient(105deg,#fbd77b,#ecb53f) !important;
+    color: #3d2b08 !important;
+}
+
+body.v4-app #modalDetailedNutrition .modal-box > div:nth-child(2) > div {
+    color: #334155;
+}

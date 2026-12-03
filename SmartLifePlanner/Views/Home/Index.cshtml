@@ -624,10 +624,10 @@
 
             
         /* =========================================================
-                                                               LIFESMART — PREMIUM HEALTH PLATFORM
-                                                               A complete visual system layered over the existing markup.
-                                                               Existing IDs, inline handlers, tab logic and script.js retained.
-                                                               ========================================================= */
+                                                                       LIFESMART — PREMIUM HEALTH PLATFORM
+                                                                       A complete visual system layered over the existing markup.
+                                                                       Existing IDs, inline handlers, tab logic and script.js retained.
+                                                                       ========================================================= */
         :root {
             --ls-forest: #073b32;
             --ls-forest-2: #0b5142;
@@ -2321,8 +2321,61 @@
     <link rel="stylesheet" href="~/css/lifesmart-v3.css?v=@DateTime.Now.Ticks">
     <link rel="stylesheet" href="~/css/lifesmart-v4.css?v=@DateTime.Now.Ticks">
     <link rel="stylesheet" href="~/css/lifesmart-v5.css?v=@DateTime.Now.Ticks">
-<link rel="stylesheet" href="~/css/lifesmart-v6.css?v=@DateTime.Now.Ticks">
-<link rel="stylesheet" href="~/css/lifesmart-v7.css?v=@DateTime.Now.Ticks">
+    <link rel="stylesheet" href="~/css/lifesmart-v6.css?v=@DateTime.Now.Ticks">
+    <link rel="stylesheet" href="~/css/lifesmart-v7.css?v=@DateTime.Now.Ticks">
+    <link rel="stylesheet" href="~/css/lifesmart-modal-fix.css?v=@DateTime.Now.Ticks">
+
+    <style>
+        #modalGenerator .modal-box {
+            background: #292b29 !important;
+            color: #f5f5ef !important;
+            border: 1px solid #55594e;
+        }
+
+        #modalGenerator #generatorTitle, #modalGenerator label {
+            color: #f5f5ef !important;
+            font-weight: 700;
+        }
+
+        #modalGenerator p {
+            color: #c9cec2 !important;
+            line-height: 1.6;
+        }
+
+        #modalGenerator input, #modalGenerator select {
+            width: 100%;
+            min-width: 0;
+            background: #1b1d1b !important;
+            color: #f5f5ef !important;
+            border: 1px solid #62675b !important;
+            color-scheme: dark;
+        }
+
+            #modalGenerator input::placeholder {
+                color: #aeb5a7 !important;
+                opacity: 1;
+            }
+
+            #modalGenerator input:focus, #modalGenerator select:focus {
+                outline: 2px solid #d8ee91;
+                outline-offset: 2px;
+            }
+
+        #modalGenerator button[data-ls-click="ls-37"] {
+            color: #e5e9df !important;
+        }
+
+        #modalGenerator button[data-ls-click="ls-38"] {
+            background: #e0f29c !important;
+            color: #20251a !important;
+            font-weight: 800;
+        }
+
+            #modalGenerator button[data-ls-click="ls-38"]:disabled {
+                opacity: .65;
+                cursor: wait;
+            }
+    </style>
 </head>
 
 <body class="v4-app">
@@ -2434,501 +2487,507 @@
                         <article class="v4-card v4-walk"><div class="v4-heading"><h2>Vận động 7 ngày</h2><button class="v4-icon" data-ls-tab="movement" aria-label="Vận động">↗</button></div><strong id="v4StepTotal">—</strong><small>Tổng bước quy đổi đã ghi nhận</small><div id="v4StepChart" class="v4-bars"></div><small id="v4StepStatus">Chưa có dữ liệu</small></article>
                         <div class="v4-side"><article class="v4-food"><span>MÓN ĂN HÔM NAY</span><h2 id="v4Meal">Khám phá thực đơn</h2><small id="v4MealInfo">Chọn món phù hợp mục tiêu</small><button class="v4-link" data-ls-tab="foods">Kho món ăn ↗</button></article><article class="v4-card v4-water"><div class="v4-heading"><h2>Lượng nước</h2><strong id="lsWater">—</strong></div><small id="lsWaterTarget">Chưa có dữ liệu</small><div class="v4-water-track"><span id="lsWaterBar"></span></div><div id="v4WaterChart" class="v4-bars"></div><button class="v4-link" id="lsQuickWater">+ 250 ml nước lọc</button></article></div>
                     </div><section class="v6-insights ls7-insights" aria-label="Tổng hợp thông tin AI">
- <header class="ls7-head"><div><small>LIFE SMART / AI INSIGHTS</small><h2>Trung tâm phân tích cá nhân</h2><p id="v6Status" role="status">Đăng nhập để xem dữ liệu cá nhân.</p></div><button type="button" id="v6Chat">Trao đổi với trợ lý AI ↗</button></header>
- <div class="ls7-grid">
- <article><i class="fa-solid fa-fire"></i><small>Năng lượng còn lại</small><strong id="v6Energy">—</strong><span>Theo mục tiêu năng lượng</span></article>
- <article><i class="fa-solid fa-droplet"></i><small>Lượng nước</small><strong data-ls7-source="lsWater">—</strong><span data-ls7-source="lsWaterTarget">Chưa có dữ liệu</span></article>
- <article><i class="fa-solid fa-moon"></i><small>Giấc ngủ gần nhất</small><strong id="v6Sleep">—</strong><span>Thời lượng đã ghi nhận</span></article>
- <article><i class="fa-solid fa-person-walking"></i><small>Vận động hôm nay</small><strong data-ls7-source="dash-steps">—</strong><span>Bước chân đã ghi nhận</span></article>
- </div>
- <div class="ls7-bottom"><div><h3>Chỉ số cơ thể</h3><div class="ls7-body"><div><small>BMI</small><b data-ls7-source="dash-bmi">—</b></div><div><small>BMR</small><b data-ls7-source="v4Bmr">—</b></div><div><small>TDEE</small><b data-ls7-source="v4Tdee">—</b></div></div><button type="button" data-ls-click="ls-7">Xem hồ sơ ↗</button></div><div><h3>Khám phá dữ liệu của bạn</h3><p>Xem lại nhật ký, đối chiếu mục tiêu và hỏi trợ lý AI về dữ liệu đã ghi nhận.</p><button type="button" data-ls-click="ls-4">Xem thống kê ↗</button></div></div>
- <footer>Thông tin đồng bộ từ bảng tổng quan; không phải kết quả chẩn đoán hoặc dự báo của mô hình AI.</footer>
-</section>
-
-<div class="v4-footer"><span>BMI <b id="dash-bmi">—</b></span><button class="v4-link" data-ls-click="ls-7">Hồ sơ ↗</button><button class="v4-link" data-ls-click="ls-4">Phân tích ↗</button><div hidden id="lsTrend"></div><small hidden id="lsTrendStatus"></small></div>
-                </div>
-                <div id="view-etm-movement" style="display:none"><div class="ls-intro"><div><span class="ls-kicker">MOVE / 01</span><h1>Trung tâm vận động</h1><p>Ghi nhận từng bước tiến của bạn.</p></div></div><div class="ls-move-summary"><article class="ls-tile"><span class="ls-kicker">THỜI GIAN HÔM NAY</span><strong id="lsMoveMinutes">—</strong><small>Tổng thời lượng đã ghi nhận</small></article><article class="ls-tile"><span class="ls-kicker">NĂNG LƯỢNG VẬN ĐỘNG</span><strong id="lsMoveBurn">—</strong><small>Ước tính từ hoạt động đã lưu</small></article></div><section class="ls-extra"><article class="ls-tile"><span class="ls-kicker">MOVEMENT / 01</span><h2>Ghi nhận vận động</h2><form id="lsActivityForm"><label>Hoạt động<select id="lsActivityType"><option value="Walking">Đi bộ</option><option value="Running">Chạy bộ</option><option value="Cycling">Đạp xe</option><option value="Gym">Tập gym</option></select></label><label>Thời lượng (phút)<input id="lsActivityMinutes" type="number" min="1" max="1440" required value="30"></label><button class="btn ls-light" type="submit">Lưu hoạt động</button></form><p id="lsActivityStatus" role="status"></p><div id="lsActivityHistory"></div></article><article class="ls-tile"><span class="ls-kicker">WORKOUT TIMER</span><h2>Đồng hồ tập luyện</h2><strong id="lsTimer">00:00</strong><div class="ls-filter"><button class="btn ls-light" id="lsTimerStart">Bắt đầu</button><button class="btn ls-light" id="lsTimerReset">Đặt lại</button><button class="btn ls-light" id="lsTimerUse">Dùng thời lượng</button></div><small>Đồng hồ không tự lưu hoạt động.</small></article></section></div><div id="view-etm-foods" style="display:none"><div class="ls-intro"><div><span class="ls-kicker">EAT / 02</span><h1>Thư viện món ăn</h1><p>Tìm món phù hợp với ngân sách và năng lượng.</p></div></div><section class="ls-extra"><article class="ls-tile ls-catalog"><span class="ls-kicker">NUTRITION / 03</span><h2>Khám phá kho món ăn</h2><div class="ls-filter"><input id="lsFoodSearch" type="search" placeholder="Tìm món ăn..." aria-label="Tìm món ăn"><select id="lsFoodType" aria-label="Loại bữa"><option value="">Tất cả</option><option value="Breakfast">Bữa sáng</option><option value="Lunch">Bữa trưa</option><option value="Dinner">Bữa tối</option></select></div><div class="ls-filter"><label>Calo tối đa<input id="lsMaxCal" type="number" min="0" placeholder="Không giới hạn"></label><label>Giá tối đa (đ)<input id="lsMaxPrice" type="number" min="0" placeholder="Không giới hạn"></label><label>Sắp xếp<select id="lsSort"><option value="">Mặc định</option><option value="calories">Calo tăng dần</option><option value="price">Giá tăng dần</option></select></label></div><p id="lsFoodStatus" role="status"></p><div id="lsFoodList"></div></article></section></div>
-                <!-- ================= TAB 1: KẾ HOẠCH & THEO DÕI (PLAN & TRACK) ================= -->
-                <div id="view-etm-planner" style="display:none;">
-                    <div class="ls-intro ls-page-title"><div><span class="ls-kicker">DINH DƯỠNG</span><h1>Kế hoạch dinh dưỡng</h1><p>Lên kế hoạch và ghi nhận bữa ăn mỗi ngày.</p></div></div>
-
-                    <!-- THANH ĐIỀU HƯỚNG NGÀY & MÁY PHÁT ĐIỆN -->
-                    <div class="date-navigator-bar">
-                        <div class="date-control">
-                            <button class="date-nav-btn" data-ls-click="ls-17">❮</button>
-                            <span id="currentDateDisplay">Hôm nay</span>
-                            <button class="date-nav-btn" data-ls-click="ls-18">❯</button>
-                        </div>
-                        <div style="display:flex; gap:10px;">
-                            <button class="btn btn-orange" data-ls-click="ls-19">
-                                🪄 Tạo thực đơn AI
-                            </button>
-                            <button class="btn" style="background:#fff; border:1.5px solid var(--border);" data-ls-click="ls-20">
-                                📋 Chi tiết Dinh dưỡng
-                            </button>
-                        </div>
+                    <header class="ls7-head"><div><small>LIFE SMART / AI INSIGHTS</small><h2>Trung tâm phân tích cá nhân</h2><p id="v6Status" role="status">Đăng nhập để xem dữ liệu cá nhân.</p></div><button type="button" id="v6Chat">Trao đổi với trợ lý AI ↗</button></header>
+                    <div class="ls7-grid">
+                        <article><i class="fa-solid fa-fire"></i><small>Năng lượng còn lại</small><strong id="v6Energy">—</strong><span>Theo mục tiêu năng lượng</span></article>
+                        <article><i class="fa-solid fa-droplet"></i><small>Lượng nước</small><strong data-ls7-source="lsWater">—</strong><span data-ls7-source="lsWaterTarget">Chưa có dữ liệu</span></article>
+                        <article><i class="fa-solid fa-moon"></i><small>Giấc ngủ gần nhất</small><strong id="v6Sleep">—</strong><span>Thời lượng đã ghi nhận</span></article>
+                        <article><i class="fa-solid fa-person-walking"></i><small>Vận động hôm nay</small><strong data-ls7-source="dash-steps">—</strong><span>Bước chân đã ghi nhận</span></article>
                     </div>
+                    <div class="ls7-bottom"><div><h3>Chỉ số cơ thể</h3><div class="ls7-body"><div><small>BMI</small><b data-ls7-source="dash-bmi">—</b></div><div><small>BMR</small><b data-ls7-source="v4Bmr">—</b></div><div><small>TDEE</small><b data-ls7-source="v4Tdee">—</b></div></div><button type="button" data-ls-click="ls-7">Xem hồ sơ ↗</button></div><div><h3>Khám phá dữ liệu của bạn</h3><p>Xem lại nhật ký, đối chiếu mục tiêu và hỏi trợ lý AI về dữ liệu đã ghi nhận.</p><button type="button" data-ls-click="ls-4">Xem thống kê ↗</button></div></div>
+                    <footer>Thông tin đồng bộ từ bảng tổng quan; không phải kết quả chẩn đoán hoặc dự báo của mô hình AI.</footer>
+                </section>
 
-                    <!-- THÔNG BÁO KHÓA CHO TÀI KHOẢN FREE NẾU XEM TƯƠNG LAI -->
-                    <div id="cardVipLockNotice" style="display:none; background:linear-gradient(135deg, #fff 0%, #fff7ed 100%); border:2px dashed #f97316; border-radius:16px; padding:36px; text-align:center; margin-bottom:24px;">
-                        <span style="font-size:3rem;">🔒</span>
-                        <h2 style="color:#c2410c; margin:10px 0 6px 0;">Tính năng Độc quyền dành cho Gói VIP</h2>
-                        <p style="color:var(--gray); max-width:600px; margin:0 auto 20px auto;">
-                            Tài khoản Free chỉ theo dõi thực đơn trong ngày hôm nay. Hãy nâng cấp lên Gói VIP để lên kế hoạch trước cho ngày mai, sinh thực đơn cả tuần và tạo danh sách đi chợ tự động!
-                        </p>
-                        <button class="btn btn-orange" style="padding:12px 28px; font-size:1rem;" data-ls-click="ls-21">⭐ Dùng thử Gói VIP Ngay</button>
+                <div class="v4-footer"><span>BMI <b id="dash-bmi">—</b></span><button class="v4-link" data-ls-click="ls-7">Hồ sơ ↗</button><button class="v4-link" data-ls-click="ls-4">Phân tích ↗</button><div hidden id="lsTrend"></div><small hidden id="lsTrendStatus"></small></div>
+            </div>
+            <div id="view-etm-movement" style="display:none"><div class="ls-intro"><div><span class="ls-kicker">MOVE / 01</span><h1>Trung tâm vận động</h1><p>Ghi nhận từng bước tiến của bạn.</p></div></div><div class="ls-move-summary"><article class="ls-tile"><span class="ls-kicker">THỜI GIAN HÔM NAY</span><strong id="lsMoveMinutes">—</strong><small>Tổng thời lượng đã ghi nhận</small></article><article class="ls-tile"><span class="ls-kicker">NĂNG LƯỢNG VẬN ĐỘNG</span><strong id="lsMoveBurn">—</strong><small>Ước tính từ hoạt động đã lưu</small></article></div><section class="ls-extra"><article class="ls-tile"><span class="ls-kicker">MOVEMENT / 01</span><h2>Ghi nhận vận động</h2><form id="lsActivityForm"><label>Hoạt động<select id="lsActivityType"><option value="Walking">Đi bộ</option><option value="Running">Chạy bộ</option><option value="Cycling">Đạp xe</option><option value="Gym">Tập gym</option></select></label><label>Thời lượng (phút)<input id="lsActivityMinutes" type="number" min="1" max="1440" required value="30"></label><button class="btn ls-light" type="submit">Lưu hoạt động</button></form><p id="lsActivityStatus" role="status"></p><div id="lsActivityHistory"></div></article><article class="ls-tile"><span class="ls-kicker">WORKOUT TIMER</span><h2>Đồng hồ tập luyện</h2><strong id="lsTimer">00:00</strong><div class="ls-filter"><button class="btn ls-light" id="lsTimerStart">Bắt đầu</button><button class="btn ls-light" id="lsTimerReset">Đặt lại</button><button class="btn ls-light" id="lsTimerUse">Dùng thời lượng</button></div><small>Đồng hồ không tự lưu hoạt động.</small></article></section></div><div id="view-etm-foods" style="display:none"><div class="ls-intro"><div><span class="ls-kicker">EAT / 02</span><h1>Thư viện món ăn</h1><p>Tìm món phù hợp với ngân sách và năng lượng.</p></div></div><section class="ls-extra"><article class="ls-tile ls-catalog"><span class="ls-kicker">NUTRITION / 03</span><h2>Khám phá kho món ăn</h2><div class="ls-filter"><input id="lsFoodSearch" type="search" placeholder="Tìm món ăn..." aria-label="Tìm món ăn"><select id="lsFoodType" aria-label="Loại bữa"><option value="">Tất cả</option><option value="Breakfast">Bữa sáng</option><option value="Lunch">Bữa trưa</option><option value="Dinner">Bữa tối</option></select></div><div class="ls-filter"><label>Calo tối đa<input id="lsMaxCal" type="number" min="0" placeholder="Không giới hạn"></label><label>Giá tối đa (đ)<input id="lsMaxPrice" type="number" min="0" placeholder="Không giới hạn"></label><label>Sắp xếp<select id="lsSort"><option value="">Mặc định</option><option value="calories">Calo tăng dần</option><option value="price">Giá tăng dần</option></select></label></div><p id="lsFoodStatus" role="status"></p><div id="lsFoodList"></div></article></section></div>
+            <!-- ================= TAB 1: KẾ HOẠCH & THEO DÕI (PLAN & TRACK) ================= -->
+            <div id="view-etm-planner" style="display:none;">
+                <div class="ls-intro ls-page-title"><div><span class="ls-kicker">DINH DƯỠNG</span><h1>Kế hoạch dinh dưỡng</h1><p>Lên kế hoạch và ghi nhận bữa ăn mỗi ngày.</p></div></div>
+
+                <!-- THANH ĐIỀU HƯỚNG NGÀY & MÁY PHÁT ĐIỆN -->
+                <div class="date-navigator-bar">
+                    <div class="date-control">
+                        <button class="date-nav-btn" data-ls-click="ls-17">❮</button>
+                        <span id="currentDateDisplay">Hôm nay</span>
+                        <button class="date-nav-btn" data-ls-click="ls-18">❯</button>
                     </div>
-
-                    <!-- BỐ CỤC CHÍNH 2 CỘT -->
-                    <div class="etm-split-layout" id="etmMainContentArea">
-
-                        <!-- CỘT TRÁI: DANH SÁCH BỮA ĂN -->
-                        <div class="meals-column" id="mealsContainerList">
-                            <!-- JS tự động render từng nhóm bữa ăn hoặc thông báo chưa đăng nhập -->
-                        </div>
-
-                        <!-- CỘT PHẢI: MACRO DOUGHNUT WHEEL & TỔNG NĂNG LƯỢNG -->
-                        <div class="macro-column">
-                            <div style="text-align:center; margin-bottom:14px;">
-                                <h3 style="font-size:1.15rem; font-weight:800;">Tỷ lệ Đa lượng (Macro Ratio)</h3>
-                                <small style="color:var(--gray);">Phân bổ năng lượng theo mục tiêu</small>
-                            </div>
-
-                            <div class="macro-pie-container">
-                                <canvas id="canvasMacroWheel"></canvas>
-                            </div>
-
-                            <p class="ls-note">Tỷ lệ đa lượng là ước tính theo phân bổ 50/25/25, không phải thành phần thực tế từng món.</p>
-                            <div style="border-top:1.5px solid var(--border); padding-top:16px; display:flex; flex-direction:column; gap:12px;">
-                                <div style="display:flex; justify-content:space-between; font-weight:800; font-size:1.05rem;">
-                                    <span>Tổng Calo</span>
-                                    <span><span id="trackedCaloVal" style="color:var(--etm-orange);">0</span> / <span id="targetCaloVal">2.150</span> kcal</span>
-                                </div>
-                                <div style="display:flex; justify-content:space-between; font-size:0.92rem;">
-                                    <span style="color:#eab308; font-weight:700;">🟡 Carbs (Tinh bột)</span>
-                                    <span><strong id="macroCarbsVal">0g</strong> / <span id="macroTargetCarbsVal">268g</span></span>
-                                </div>
-                                <div style="display:flex; justify-content:space-between; font-size:0.92rem;">
-                                    <span style="color:#06b6d4; font-weight:700;">🔵 Fat (Chất béo)</span>
-                                    <span><strong id="macroFatVal">0g</strong> / <span id="macroTargetFatVal">60g</span></span>
-                                </div>
-                                <div style="display:flex; justify-content:space-between; font-size:0.92rem;">
-                                    <span style="color:#a855f7; font-weight:700;">🟣 Protein (Đạm)</span>
-                                    <span><strong id="macroProteinVal">0g</strong> / <span id="macroTargetProteinVal">134g</span></span>
-                                </div>
-                            </div>
-
-                            <button class="btn btn-primary" style="width:100%; margin-top:22px; justify-content:center;" data-ls-click="ls-22">
-                                Xem bảng Dinh dưỡng Toàn diện ➔
-                            </button>
-                        </div>
-                    </div>
-
-                </div>
-
-                <!-- ================= TAB 2: THỐNG KÊ TRA CỨU N NGÀY ================= -->
-                <div id="view-etm-statistics" style="display:none;">
-                    <div class="ls-intro ls-page-title"><div><span class="ls-kicker">TIẾN TRÌNH</span><h1>Phân tích sức khỏe</h1><p>Theo dõi dữ liệu đã ghi nhận theo thời gian.</p></div></div>
-                    <div style="background:#fff; border:1.5px solid var(--border); border-radius:14px; padding:20px; margin-bottom:20px;">
-                        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
-                            <div>
-                                <h3 style="font-size:1.25rem;">📈 Tra cứu Lịch sử & Khai phá Tiến trình</h3>
-                                <p style="color:var(--gray); font-size:0.88rem; margin:0;" id="statInsightBox">Đang phân tích dữ liệu...</p>
-                            </div>
-                            <div style="display:flex; align-items:center; gap:8px;">
-                                <span>Xem lại:</span>
-                                <input type="number" id="inputCustomDays" min="1" max="365" value="7" style="width:65px; padding:6px; border:1px solid #cbd5e1; border-radius:6px; text-align:center; font-weight:800;" />
-                                <span>ngày trước</span>
-                                <button class="btn btn-primary" data-ls-click="ls-23">Xem ngay</button>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div style="display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-bottom:20px;">
-                        <div style="background:#fff; border:1.5px solid var(--border); border-radius:14px; padding:20px; height:320px;">
-                            <h4 style="margin-bottom:10px;">🔥 Calo nạp và vận động</h4>
-                            <canvas id="caloChart"></canvas>
-                        </div>
-                        <div style="background:#fff; border:1.5px solid var(--border); border-radius:14px; padding:20px; height:320px;">
-                            <h4 style="margin-bottom:10px;">💧 Nước uống (Lít)</h4>
-                            <canvas id="waterStepsChart"></canvas>
-                        </div>
-                    </div>
-
-                    <div style="background:#fff; border:1.5px solid var(--border); border-radius:14px; padding:20px;">
-                        <h4 style="margin-bottom:12px;">Bảng nhật ký từng ngày</h4><p class="ls-note">* Chênh lệch này chỉ trừ năng lượng vận động ghi nhận, không phải cân bằng năng lượng toàn ngày.</p>
-                        <table style="width:100%; border-collapse:collapse; text-align:left; font-size:0.92rem;">
-                            <thead>
-                                <tr style="border-bottom:2px solid var(--border); color:var(--gray);">
-                                    <th style="padding:10px;">Ngày</th>
-                                    <th style="padding:10px;">Calo Nạp</th>
-                                    <th style="padding:10px;">Calo Đốt</th>
-                                    <th style="padding:10px;">Nạp trừ vận động*</th>
-                                    <th style="padding:10px;">Nước</th>
-                                </tr>
-                            </thead>
-                            <tbody id="statHistoryTableBody"></tbody>
-                        </table>
+                    <div style="display:flex; gap:10px;">
+                        <button class="btn btn-orange" data-ls-click="ls-19">
+                            🪄 Tạo thực đơn AI
+                        </button>
+                        <button class="btn" style="background:#fff; border:1.5px solid var(--border);" data-ls-click="ls-20">
+                            📋 Chi tiết Dinh dưỡng
+                        </button>
                     </div>
                 </div>
 
-                <!-- ================= TAB 3: UỐNG NƯỚC (HYDRATION DASHBOARD) ================= -->
-                <div id="view-etm-water" style="display:none;">
-                    <div class="ls-intro ls-page-title"><div><span class="ls-kicker">HYDRATION</span><h1>Cân bằng nước</h1><p>Theo dõi lượng nước và lịch sử uống nước.</p></div></div>
-                    <div style="display:grid; grid-template-columns: 1.1fr 1.9fr; gap: 20px; margin-bottom: 20px;">
-                        <!-- Thẻ tiến trình nước uống hôm nay -->
-                        <div style="background:#fff; border:1.5px solid var(--border); border-radius:16px; padding:24px; text-align:center; box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);">
-                            <div class="ls-bottle" aria-hidden="true"><div id="lsBottleFill"></div><i class="fa-solid fa-droplet"></i></div>
-                            <h3 style="font-size:1.15rem; font-weight:800; margin: 8px 0 4px 0;">Mục Tiêu Nước Hôm Nay</h3>
-                            <div style="font-size: 2.6rem; font-weight: 800; color: #0284c7; margin: 10px 0 4px 0;">
-                                <span class="water-value">0.0 L</span>
-                            </div>
-                            <div style="color:var(--gray); font-size:0.9rem;" id="dash-water-target">/ 2.3 L (Tự động bù vận động)</div>
+                <!-- THÔNG BÁO KHÓA CHO TÀI KHOẢN FREE NẾU XEM TƯƠNG LAI -->
+                <div id="cardVipLockNotice" style="display:none; background:linear-gradient(135deg, #fff 0%, #fff7ed 100%); border:2px dashed #f97316; border-radius:16px; padding:36px; text-align:center; margin-bottom:24px;">
+                    <span style="font-size:3rem;">🔒</span>
+                    <h2 style="color:#c2410c; margin:10px 0 6px 0;">Tính năng Độc quyền dành cho Gói VIP</h2>
+                    <p style="color:var(--gray); max-width:600px; margin:0 auto 20px auto;">
+                        Tài khoản Free chỉ theo dõi thực đơn trong ngày hôm nay. Hãy nâng cấp lên Gói VIP để lên kế hoạch trước cho ngày mai, sinh thực đơn cả tuần và tạo danh sách đi chợ tự động!
+                    </p>
+                    <button class="btn btn-orange" style="padding:12px 28px; font-size:1rem;" data-ls-click="ls-21">⭐ Dùng thử Gói VIP Ngay</button>
+                </div>
 
-                            <!-- Thanh Progress bar nước -->
-                            <div style="background:#e0f2fe; height:12px; border-radius:10px; margin: 18px 0 10px 0; overflow:hidden;">
-                                <div id="dash-water-progress" style="background:#0284c7; height:100%; width:0%; transition:width 0.4s ease;"></div>
-                            </div>
-                            <span class="badge" id="waterGoalPercentBadge" style="background:#cffafe; color:#0e7490; font-weight:700; padding:4px 12px; border-radius:20px; font-size:0.8rem;">0% mục tiêu</span>
+                <!-- BỐ CỤC CHÍNH 2 CỘT -->
+                <div class="etm-split-layout" id="etmMainContentArea">
 
-                            <!-- Các ly nước trực quan -->
-                            <div style="display:flex; justify-content:center; gap:8px; margin-top:20px;">
-                                <span class="water-glass" style="font-size:1.4rem; opacity:0.35;">🥛</span>
-                                <span class="water-glass" style="font-size:1.4rem; opacity:0.35;">🥛</span>
-                                <span class="water-glass" style="font-size:1.4rem; opacity:0.35;">🥛</span>
-                                <span class="water-glass" style="font-size:1.4rem; opacity:0.35;">🥛</span>
-                                <span class="water-glass" style="font-size:1.4rem; opacity:0.35;">🥛</span>
-                                <span class="water-glass" style="font-size:1.4rem; opacity:0.35;">🥛</span>
-                                <span class="water-glass" style="font-size:1.4rem; opacity:0.35;">🥛</span>
-                                <span class="water-glass" style="font-size:1.4rem; opacity:0.35;">🥛</span>
-                            </div>
-                        </div>
-
-                        <!-- Bảng ghi nhận nhanh & công thức tính động -->
-                        <div style="background:#fff; border:1.5px solid var(--border); border-radius:16px; padding:24px; box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04); display:flex; flex-direction:column; justify-content:space-between;">
-                            <div>
-                                <h3 style="font-size:1.15rem; font-weight:800; margin-bottom: 6px;">⚡ Ghi Nhận Lượng Nước Uống</h3>
-                                <p style="color:var(--gray); font-size:0.88rem; line-height:1.5;" id="waterFormulaDesc">
-                                    Hệ thống áp dụng công thức y học: Nước = Cân nặng × 0.035L + (Calo đốt × 1.2ml). Nước sẽ tự động tăng bù theo vận động thực tế.
-                                </p>
-
-                                <!-- Nút nạp nhanh theo loại đồ uống -->
-                                <div style="display:grid; grid-template-columns: repeat(4, 1fr); gap:10px; margin: 18px 0;">
-                                    <button class="btn btn-primary" style="justify-content:center; padding:12px 8px; font-size:0.85rem;" data-ls-click="ls-24">
-                                        💧 +250ml Nước lọc
-                                    </button>
-                                    <button class="btn btn-primary" style="justify-content:center; padding:12px 8px; font-size:0.85rem;" data-ls-click="ls-25">
-                                        🍶 +500ml Chai nước
-                                    </button>
-                                    <button class="btn" style="background:#fef3c7; color:#b45309; justify-content:center; padding:12px 8px; font-size:0.85rem;" data-ls-click="ls-26">
-                                        🍵 +200ml Trà
-                                    </button>
-                                    <button class="btn" style="background:#fed7aa; color:#9a3412; justify-content:center; padding:12px 8px; font-size:0.85rem;" data-ls-click="ls-27">
-                                        ☕ +150ml Cà phê
-                                    </button>
-                                </div>
-
-                                <!-- Nhập dung tích tùy chỉnh -->
-                                <div style="display:flex; gap:10px; align-items:center; background:#f8fafc; border:1px solid var(--border); border-radius:10px; padding:10px 14px;">
-                                    <span style="font-weight:700; font-size:0.9rem;">Thêm tùy chỉnh:</span>
-                                    <select id="waterTypeSelect" style="padding:6px 10px; border-radius:6px; border:1px solid #cbd5e1; font-weight:600; font-size:0.88rem;">
-                                        <option value="Water">Nước lọc (100% bù nước)</option>
-                                        <option value="Tea">Trà thảo mộc (95% bù nước)</option>
-                                        <option value="Coffee">Cà phê (85% bù nước)</option>
-                                        <option value="Milk">Sữa tươi (88% bù nước)</option>
-                                        <option value="Juice">Nước ép trái cây</option>
-                                    </select>
-                                    <input type="number" id="customWaterAmount" placeholder="Số ml..." min="50" step="50" style="width:100px; padding:6px 10px; border-radius:6px; border:1px solid #cbd5e1; font-weight:700; text-align:center;" />
-                                    <button class="btn btn-orange" data-ls-click="ls-28">Lưu lại</button>
-                                </div>
-                            </div>
-                            <small style="color:#0284c7; font-weight:600; margin-top:10px;">💡 Mẹo: Uống 1 ly nước ấm ngay sau khi thức dậy giúp kích hoạt trao đổi chất.</small>
-                        </div>
+                    <!-- CỘT TRÁI: DANH SÁCH BỮA ĂN -->
+                    <div class="meals-column" id="mealsContainerList">
+                        <!-- JS tự động render từng nhóm bữa ăn hoặc thông báo chưa đăng nhập -->
                     </div>
 
-                    <!-- Lịch sử uống nước hôm nay -->
-                    <div style="background:#fff; border:1.5px solid var(--border); border-radius:16px; padding:22px; box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);">
-                        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; border-bottom:1px solid #f1f5f9; padding-bottom:10px;">
-                            <h3 style="font-size:1.05rem; font-weight:800;">📜 Lịch Sử Ghi Nhận Nước Trong Ngày</h3>
-                            <span class="badge" id="waterLogCountBadge" style="background:#e0f2fe; color:#0369a1; font-weight:700; padding:4px 10px; border-radius:6px;">0 lần</span>
+                    <!-- CỘT PHẢI: MACRO DOUGHNUT WHEEL & TỔNG NĂNG LƯỢNG -->
+                    <div class="macro-column">
+                        <div style="text-align:center; margin-bottom:14px;">
+                            <h3 style="font-size:1.15rem; font-weight:800;">Tỷ lệ Đa lượng (Macro Ratio)</h3>
+                            <small style="color:var(--gray);">Phân bổ năng lượng theo mục tiêu</small>
                         </div>
-                        <div id="waterLogList" style="display:flex; flex-direction:column; gap:8px;"></div>
+
+                        <div class="macro-pie-container">
+                            <canvas id="canvasMacroWheel"></canvas>
+                        </div>
+
+                        <p class="ls-note">Tỷ lệ đa lượng là ước tính theo phân bổ 50/25/25, không phải thành phần thực tế từng món.</p>
+                        <div style="border-top:1.5px solid var(--border); padding-top:16px; display:flex; flex-direction:column; gap:12px;">
+                            <div style="display:flex; justify-content:space-between; font-weight:800; font-size:1.05rem;">
+                                <span>Tổng Calo</span>
+                                <span><span id="trackedCaloVal" style="color:var(--etm-orange);">0</span> / <span id="targetCaloVal">2.150</span> kcal</span>
+                            </div>
+                            <div style="display:flex; justify-content:space-between; font-size:0.92rem;">
+                                <span style="color:#eab308; font-weight:700;">🟡 Carbs (Tinh bột)</span>
+                                <span><strong id="macroCarbsVal">0g</strong> / <span id="macroTargetCarbsVal">268g</span></span>
+                            </div>
+                            <div style="display:flex; justify-content:space-between; font-size:0.92rem;">
+                                <span style="color:#06b6d4; font-weight:700;">🔵 Fat (Chất béo)</span>
+                                <span><strong id="macroFatVal">0g</strong> / <span id="macroTargetFatVal">60g</span></span>
+                            </div>
+                            <div style="display:flex; justify-content:space-between; font-size:0.92rem;">
+                                <span style="color:#a855f7; font-weight:700;">🟣 Protein (Đạm)</span>
+                                <span><strong id="macroProteinVal">0g</strong> / <span id="macroTargetProteinVal">134g</span></span>
+                            </div>
+                        </div>
+
+                        <button class="btn btn-primary" style="width:100%; margin-top:22px; justify-content:center;" data-ls-click="ls-22">
+                            Xem bảng Dinh dưỡng Toàn diện ➔
+                        </button>
                     </div>
                 </div>
 
-                <!-- ================= TAB 4: GIẤC NGỦ & CHU KỲ 90 PHÚT (AASM) ================= -->
-                <div id="view-etm-sleep" style="display:none;">
-                    <div class="ls-intro ls-page-title"><div><span class="ls-kicker">RECOVERY</span><h1>Không gian nghỉ ngơi</h1><p>Ghi nhận giấc ngủ và xây dựng thói quen nghỉ ngơi.</p></div></div>
-                    <div style="display:grid; grid-template-columns: 1.2fr 1.8fr; gap:20px; margin-bottom:20px;">
-                        <div style="background:#fff; border:1.5px solid var(--border); border-radius:16px; padding:24px; box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);">
-                            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
-                                <h3 style="font-size:1.1rem; font-weight:800; color:#4c1d95;">🌙 Đêm Qua Bạn Ngủ Thế Nào?</h3>
-                                <span class="badge" id="sleepScoreBadge" style="background:#ede9fe; color:#6d28d9; font-weight:800; padding:4px 10px; border-radius:8px;">-- Điểm</span>
-                            </div>
-                            <div id="sleepDetailResult">
-                                <p style="color:var(--gray); font-size:0.9rem;">Chưa có dữ liệu giấc ngủ đêm qua. Hãy nhập giờ ngủ và thức dậy để tính điểm phục hồi!</p>
-                            </div>
+            </div>
 
-                            <div style="margin-top:18px; border-top:1px solid #f1f5f9; padding-top:16px;">
-                                <h4 style="font-size:0.9rem; font-weight:700; margin-bottom:10px;">Ghi nhận giấc ngủ đêm qua:</h4>
-                                <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:10px;">
-                                    <div>
-                                        <label style="font-size:0.75rem; color:var(--gray); font-weight:700;">GIỜ ĐI NGỦ</label>
-                                        <input type="time" id="inputSleepBed" value="23:00" style="width:100%; padding:8px 10px; border:1px solid #cbd5e1; border-radius:8px; font-weight:700;" />
-                                    </div>
-                                    <div>
-                                        <label style="font-size:0.75rem; color:var(--gray); font-weight:700;">GIỜ THỨC DẬY</label>
-                                        <input type="time" id="inputSleepWake" value="06:30" style="width:100%; padding:8px 10px; border:1px solid #cbd5e1; border-radius:8px; font-weight:700;" />
-                                    </div>
-                                </div>
-                                <div style="margin-bottom:12px;">
-                                    <label style="font-size:0.75rem; color:var(--gray); font-weight:700;">CẢM GIÁC THỨC GIẤC</label>
-                                    <select id="inputSleepRating" style="width:100%; padding:8px 10px; border:1px solid #cbd5e1; border-radius:8px; font-weight:600;">
-                                        <option value="Energetic">Tràn đầy năng lượng ⚡ (+20đ)</option>
-                                        <option value="Normal" selected>Bình thường 🙂 (+10đ)</option>
-                                        <option value="Tired">Mệt mỏi, uể oải 😴 (0đ)</option>
-                                    </select>
-                                </div>
-                                <button class="btn" style="background:#7c3aed; color:#fff; width:100%; justify-content:center; padding:10px;" data-ls-click="ls-29">
-                                    💾 Lưu Bản Ghi Giấc Ngủ
+            <!-- ================= TAB 2: THỐNG KÊ TRA CỨU N NGÀY ================= -->
+            <div id="view-etm-statistics" style="display:none;">
+                <div class="ls-intro ls-page-title"><div><span class="ls-kicker">TIẾN TRÌNH</span><h1>Phân tích sức khỏe</h1><p>Theo dõi dữ liệu đã ghi nhận theo thời gian.</p></div></div>
+                <div style="background:#fff; border:1.5px solid var(--border); border-radius:14px; padding:20px; margin-bottom:20px;">
+                    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
+                        <div>
+                            <h3 style="font-size:1.25rem;">📈 Tra cứu Lịch sử & Khai phá Tiến trình</h3>
+                            <p style="color:var(--gray); font-size:0.88rem; margin:0;" id="statInsightBox">Đang phân tích dữ liệu...</p>
+                        </div>
+                        <div style="display:flex; align-items:center; gap:8px;">
+                            <span>Xem lại:</span>
+                            <input type="number" id="inputCustomDays" min="1" max="365" value="7" style="width:65px; padding:6px; border:1px solid #cbd5e1; border-radius:6px; text-align:center; font-weight:800;" />
+                            <span>ngày trước</span>
+                            <button class="btn btn-primary" data-ls-click="ls-23">Xem ngay</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-bottom:20px;">
+                    <div style="background:#fff; border:1.5px solid var(--border); border-radius:14px; padding:20px; height:320px;">
+                        <h4 style="margin-bottom:10px;">🔥 Calo nạp và vận động</h4>
+                        <canvas id="caloChart"></canvas>
+                    </div>
+                    <div style="background:#fff; border:1.5px solid var(--border); border-radius:14px; padding:20px; height:320px;">
+                        <h4 style="margin-bottom:10px;">💧 Nước uống (Lít)</h4>
+                        <canvas id="waterStepsChart"></canvas>
+                    </div>
+                </div>
+
+                <div style="background:#fff; border:1.5px solid var(--border); border-radius:14px; padding:20px;">
+                    <h4 style="margin-bottom:12px;">Bảng nhật ký từng ngày</h4><p class="ls-note">* Chênh lệch này chỉ trừ năng lượng vận động ghi nhận, không phải cân bằng năng lượng toàn ngày.</p>
+                    <table style="width:100%; border-collapse:collapse; text-align:left; font-size:0.92rem;">
+                        <thead>
+                            <tr style="border-bottom:2px solid var(--border); color:var(--gray);">
+                                <th style="padding:10px;">Ngày</th>
+                                <th style="padding:10px;">Calo Nạp</th>
+                                <th style="padding:10px;">Calo Đốt</th>
+                                <th style="padding:10px;">Nạp trừ vận động*</th>
+                                <th style="padding:10px;">Nước</th>
+                            </tr>
+                        </thead>
+                        <tbody id="statHistoryTableBody"></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- ================= TAB 3: UỐNG NƯỚC (HYDRATION DASHBOARD) ================= -->
+            <div id="view-etm-water" style="display:none;">
+                <div class="ls-intro ls-page-title"><div><span class="ls-kicker">HYDRATION</span><h1>Cân bằng nước</h1><p>Theo dõi lượng nước và lịch sử uống nước.</p></div></div>
+                <div style="display:grid; grid-template-columns: 1.1fr 1.9fr; gap: 20px; margin-bottom: 20px;">
+                    <!-- Thẻ tiến trình nước uống hôm nay -->
+                    <div style="background:#fff; border:1.5px solid var(--border); border-radius:16px; padding:24px; text-align:center; box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);">
+                        <div class="ls-bottle" aria-hidden="true"><div id="lsBottleFill"></div><i class="fa-solid fa-droplet"></i></div>
+                        <h3 style="font-size:1.15rem; font-weight:800; margin: 8px 0 4px 0;">Mục Tiêu Nước Hôm Nay</h3>
+                        <div style="font-size: 2.6rem; font-weight: 800; color: #0284c7; margin: 10px 0 4px 0;">
+                            <span class="water-value">0.0 L</span>
+                        </div>
+                        <div style="color:var(--gray); font-size:0.9rem;" id="dash-water-target">/ 2.3 L (Tự động bù vận động)</div>
+
+                        <!-- Thanh Progress bar nước -->
+                        <div style="background:#e0f2fe; height:12px; border-radius:10px; margin: 18px 0 10px 0; overflow:hidden;">
+                            <div id="dash-water-progress" style="background:#0284c7; height:100%; width:0%; transition:width 0.4s ease;"></div>
+                        </div>
+                        <span class="badge" id="waterGoalPercentBadge" style="background:#cffafe; color:#0e7490; font-weight:700; padding:4px 12px; border-radius:20px; font-size:0.8rem;">0% mục tiêu</span>
+
+                        <!-- Các ly nước trực quan -->
+                        <div style="display:flex; justify-content:center; gap:8px; margin-top:20px;">
+                            <span class="water-glass" style="font-size:1.4rem; opacity:0.35;">🥛</span>
+                            <span class="water-glass" style="font-size:1.4rem; opacity:0.35;">🥛</span>
+                            <span class="water-glass" style="font-size:1.4rem; opacity:0.35;">🥛</span>
+                            <span class="water-glass" style="font-size:1.4rem; opacity:0.35;">🥛</span>
+                            <span class="water-glass" style="font-size:1.4rem; opacity:0.35;">🥛</span>
+                            <span class="water-glass" style="font-size:1.4rem; opacity:0.35;">🥛</span>
+                            <span class="water-glass" style="font-size:1.4rem; opacity:0.35;">🥛</span>
+                            <span class="water-glass" style="font-size:1.4rem; opacity:0.35;">🥛</span>
+                        </div>
+                    </div>
+
+                    <!-- Bảng ghi nhận nhanh & công thức tính động -->
+                    <div style="background:#fff; border:1.5px solid var(--border); border-radius:16px; padding:24px; box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04); display:flex; flex-direction:column; justify-content:space-between;">
+                        <div>
+                            <h3 style="font-size:1.15rem; font-weight:800; margin-bottom: 6px;">⚡ Ghi Nhận Lượng Nước Uống</h3>
+                            <p style="color:var(--gray); font-size:0.88rem; line-height:1.5;" id="waterFormulaDesc">
+                                Hệ thống áp dụng công thức y học: Nước = Cân nặng × 0.035L + (Calo đốt × 1.2ml). Nước sẽ tự động tăng bù theo vận động thực tế.
+                            </p>
+
+                            <!-- Nút nạp nhanh theo loại đồ uống -->
+                            <div style="display:grid; grid-template-columns: repeat(4, 1fr); gap:10px; margin: 18px 0;">
+                                <button class="btn btn-primary" style="justify-content:center; padding:12px 8px; font-size:0.85rem;" data-ls-click="ls-24">
+                                    💧 +250ml Nước lọc
+                                </button>
+                                <button class="btn btn-primary" style="justify-content:center; padding:12px 8px; font-size:0.85rem;" data-ls-click="ls-25">
+                                    🍶 +500ml Chai nước
+                                </button>
+                                <button class="btn" style="background:#fef3c7; color:#b45309; justify-content:center; padding:12px 8px; font-size:0.85rem;" data-ls-click="ls-26">
+                                    🍵 +200ml Trà
+                                </button>
+                                <button class="btn" style="background:#fed7aa; color:#9a3412; justify-content:center; padding:12px 8px; font-size:0.85rem;" data-ls-click="ls-27">
+                                    ☕ +150ml Cà phê
                                 </button>
                             </div>
-                        </div>
 
-                        <div style="background:#fff; border:1.5px solid var(--border); border-radius:16px; padding:24px; box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04); display:flex; flex-direction:column; justify-content:space-between;">
-                            <div>
-                                <h3 style="font-size:1.15rem; font-weight:800; color:#0f172a; margin-bottom:6px;">⏱️ Máy Tính Chu Kỳ Thức Giấc (Quy Tắc 90 Phút)</h3>
-                                <p style="color:var(--gray); font-size:0.88rem; line-height:1.5;">
-                                    Một giấc ngủ chuẩn gồm các chu kỳ kéo dài <strong>90 phút</strong>. Nếu thức giấc giữa pha ngủ sâu, bạn sẽ bị quán tính giấc ngủ gây mệt mỏi cả ngày.
-                                </p>
-
-                                <div style="display:flex; align-items:center; gap:12px; margin: 16px 0; background:#f8fafc; border:1px solid var(--border); border-radius:10px; padding:12px 16px;">
-                                    <label style="font-weight:700; font-size:0.9rem;">Nếu bạn cần thức dậy lúc:</label>
-                                    <input type="time" id="calcWakeTime" value="06:30" data-ls-change="ls-30" style="padding:6px 10px; border:1px solid #cbd5e1; border-radius:6px; font-weight:800; font-size:1rem;" />
-                                    <button class="btn btn-primary" data-ls-click="ls-31">Tính giờ đi ngủ</button>
-                                </div>
-
-                                <div style="font-weight:700; font-size:0.85rem; color:var(--gray); margin-bottom:10px;">CÁC MỐC GIỜ ĐI NGỦ LÝ TƯỞNG (ĐÃ TÍNH 15 PHÚT RU NGỦ):</div>
-                                <div id="suggestedBedtimesContainer" style="display:flex; gap:10px; flex-wrap:wrap;"></div>
-                            </div>
-
-                            <div style="background:#f5f3ff; border:1px solid #ddd6fe; border-radius:10px; padding:12px 16px; margin-top:14px; font-size:0.85rem; color:#5b21b6;">
-                                💡 <strong>Lời khuyên LifeSmart:</strong> Người trưởng thành 18-25 tuổi cần tối thiểu <strong>5 chu kỳ (7.5 tiếng)</strong> để tối ưu việc tái tạo cơ bắp và phục hồi hệ thần kinh.
+                            <!-- Nhập dung tích tùy chỉnh -->
+                            <div style="display:flex; gap:10px; align-items:center; background:#f8fafc; border:1px solid var(--border); border-radius:10px; padding:10px 14px;">
+                                <span style="font-weight:700; font-size:0.9rem;">Thêm tùy chỉnh:</span>
+                                <select id="waterTypeSelect" style="padding:6px 10px; border-radius:6px; border:1px solid #cbd5e1; font-weight:600; font-size:0.88rem;">
+                                    <option value="Water">Nước lọc (100% bù nước)</option>
+                                    <option value="Tea">Trà thảo mộc (95% bù nước)</option>
+                                    <option value="Coffee">Cà phê (85% bù nước)</option>
+                                    <option value="Milk">Sữa tươi (88% bù nước)</option>
+                                    <option value="Juice">Nước ép trái cây</option>
+                                </select>
+                                <input type="number" id="customWaterAmount" placeholder="Số ml..." min="50" step="50" style="width:100px; padding:6px 10px; border-radius:6px; border:1px solid #cbd5e1; font-weight:700; text-align:center;" />
+                                <button class="btn btn-orange" data-ls-click="ls-28">Lưu lại</button>
                             </div>
                         </div>
+                        <small style="color:#0284c7; font-weight:600; margin-top:10px;">💡 Mẹo: Uống 1 ly nước ấm ngay sau khi thức dậy giúp kích hoạt trao đổi chất.</small>
                     </div>
                 </div>
 
-                <!-- ================= TAB 5: HỒ SƠ & THỂ TRẠNG (BMR & TDEE) ================= -->
-                <div id="view-etm-profile" style="display:none;">
-                    <div class="ls-intro ls-page-title"><div><span class="ls-kicker">BODY METRICS</span><h1>Hồ sơ thể trạng</h1><p>Quản lý thông tin và mục tiêu cá nhân.</p></div></div>
-                    <div style="display:grid; grid-template-columns: 1.3fr 1.7fr; gap: 20px;">
-                        <div style="background:#fff; border:1.5px solid var(--border); border-radius:16px; padding:24px; box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);">
-                            <div style="display:flex; align-items:center; gap:12px; margin-bottom:16px;">
-                                <div style="width:48px; height:48px; border-radius:50%; background:#ecfdf5; color:#059669; display:flex; align-items:center; justify-content:center; font-size:1.4rem;">👤</div>
-                                <div>
-                                    <h3 style="font-size:1.15rem; font-weight:800;">Chỉ Số Trao Đổi Chất</h3>
-                                    <small style="color:var(--gray);">Chuẩn y khoa Mifflin-St Jeor & WHO</small>
-                                </div>
-                            </div>
+                <!-- Lịch sử uống nước hôm nay -->
+                <div style="background:#fff; border:1.5px solid var(--border); border-radius:16px; padding:22px; box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);">
+                    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; border-bottom:1px solid #f1f5f9; padding-bottom:10px;">
+                        <h3 style="font-size:1.05rem; font-weight:800;">📜 Lịch Sử Ghi Nhận Nước Trong Ngày</h3>
+                        <span class="badge" id="waterLogCountBadge" style="background:#e0f2fe; color:#0369a1; font-weight:700; padding:4px 10px; border-radius:6px;">0 lần</span>
+                    </div>
+                    <div id="waterLogList" style="display:flex; flex-direction:column; gap:8px;"></div>
+                </div>
+            </div>
 
-                            <div style="display:grid; grid-template-columns: 1fr 1fr; gap:12px; margin-bottom:18px;">
-                                <div style="background:#f8fafc; border:1px solid var(--border); border-radius:12px; padding:14px;">
-                                    <span style="font-size:0.75rem; color:var(--gray); font-weight:700;">CHỈ SỐ BMI</span>
-                                    <div style="font-size:1.6rem; font-weight:800; color:#0284c7;" id="profBmiVal">--</div>
-                                    <span class="badge" style="background:#dcfce7; color:#166534; font-size:0.75rem; font-weight:700;" id="profBmiCat">Chưa xác định</span>
-                                </div>
-                                <div style="background:#f8fafc; border:1px solid var(--border); border-radius:12px; padding:14px;">
-                                    <span style="font-size:0.75rem; color:var(--gray); font-weight:700;">BMR (NĂNG LƯỢNG NỀN)</span>
-                                    <div style="font-size:1.6rem; font-weight:800; color:#10b981;" id="profBmrVal">-- kcal</div>
-                                    <small style="color:var(--gray); font-size:0.72rem;">Ước tính năng lượng khi nghỉ ngơi</small>
-                                </div>
-                                <div style="background:#f8fafc; border:1px solid var(--border); border-radius:12px; padding:14px;">
-                                    <span style="font-size:0.75rem; color:var(--gray); font-weight:700;">TDEE (TIÊU HAO HOẠT ĐỘNG)</span>
-                                    <div style="font-size:1.6rem; font-weight:800; color:#f97316;" id="profTdeeVal">-- kcal</div>
-                                    <small style="color:var(--gray); font-size:0.72rem;">BMR × Hệ số PAL</small>
-                                </div>
-                                <div style="background:#f8fafc; border:1px solid var(--border); border-radius:12px; padding:14px;">
-                                    <span style="font-size:0.75rem; color:var(--gray); font-weight:700;">MỤC TIÊU NƯỚC CƠ BẢN</span>
-                                    <div style="font-size:1.6rem; font-weight:800; color:#06b6d4;" id="profTargetWater">-- L</div>
-                                    <small style="color:var(--gray); font-size:0.72rem;">Khối lượng × 35ml</small>
-                                </div>
-                            </div>
-
-                            <div style="background:#ecfdf5; border:1px solid #a7f3d0; border-radius:10px; padding:12px; font-size:0.85rem; color:#065f46; line-height:1.5;">
-                                📌 <strong>Giải thích chỉ số:</strong> <span id="profileBurnDesc">Đăng nhập tài khoản để hệ thống tính toán chính xác mức năng lượng nền và lượng nước cần bổ sung cho thể trạng của bạn.</span>
-                            </div>
+            <!-- ================= TAB 4: GIẤC NGỦ & CHU KỲ 90 PHÚT (AASM) ================= -->
+            <div id="view-etm-sleep" style="display:none;">
+                <div class="ls-intro ls-page-title"><div><span class="ls-kicker">RECOVERY</span><h1>Không gian nghỉ ngơi</h1><p>Ghi nhận giấc ngủ và xây dựng thói quen nghỉ ngơi.</p></div></div>
+                <div style="display:grid; grid-template-columns: 1.2fr 1.8fr; gap:20px; margin-bottom:20px;">
+                    <div style="background:#fff; border:1.5px solid var(--border); border-radius:16px; padding:24px; box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);">
+                        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+                            <h3 style="font-size:1.1rem; font-weight:800; color:#4c1d95;">🌙 Đêm Qua Bạn Ngủ Thế Nào?</h3>
+                            <span class="badge" id="sleepScoreBadge" style="background:#ede9fe; color:#6d28d9; font-weight:800; padding:4px 10px; border-radius:8px;">-- Điểm</span>
+                        </div>
+                        <div id="sleepDetailResult">
+                            <p style="color:var(--gray); font-size:0.9rem;">Chưa có dữ liệu giấc ngủ đêm qua. Hãy nhập giờ ngủ và thức dậy để tính điểm phục hồi!</p>
                         </div>
 
-                        <div style="background:#fff; border:1.5px solid var(--border); border-radius:16px; padding:24px; box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);">
-                            <h3 style="font-size:1.15rem; font-weight:800; margin-bottom:14px;">⚙️ Hiệu Chỉnh Hồ Sơ Thể Trạng</h3>
-
-                            <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:12px;">
+                        <div style="margin-top:18px; border-top:1px solid #f1f5f9; padding-top:16px;">
+                            <h4 style="font-size:0.9rem; font-weight:700; margin-bottom:10px;">Ghi nhận giấc ngủ đêm qua:</h4>
+                            <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:10px;">
                                 <div>
-                                    <label style="font-size:0.8rem; font-weight:700; color:var(--dark);">HỌ VÀ TÊN</label>
-                                    <input type="text" id="profFullName" placeholder="Họ và tên..." style="width:100%; padding:9px 12px; border:1.5px solid var(--border); border-radius:8px; font-weight:600;" />
+                                    <label style="font-size:0.75rem; color:var(--gray); font-weight:700;">GIỜ ĐI NGỦ</label>
+                                    <input type="time" id="inputSleepBed" value="23:00" style="width:100%; padding:8px 10px; border:1px solid #cbd5e1; border-radius:8px; font-weight:700;" />
                                 </div>
                                 <div>
-                                    <label style="font-size:0.8rem; font-weight:700; color:var(--dark);">GIỚI TÍNH</label>
-                                    <select id="profGender" style="width:100%; padding:9px 12px; border:1.5px solid var(--border); border-radius:8px; font-weight:600;">
-                                        <option value="Nam" selected>Nam</option>
-                                        <option value="Nữ">Nữ</option>
-                                    </select>
+                                    <label style="font-size:0.75rem; color:var(--gray); font-weight:700;">GIỜ THỨC DẬY</label>
+                                    <input type="time" id="inputSleepWake" value="06:30" style="width:100%; padding:8px 10px; border:1px solid #cbd5e1; border-radius:8px; font-weight:700;" />
                                 </div>
                             </div>
-
-                            <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:12px; margin-bottom:12px;">
-                                <div>
-                                    <label style="font-size:0.8rem; font-weight:700; color:var(--dark);">TUỔI</label>
-                                    <input type="number" id="profAge" value="20" style="width:100%; padding:9px 12px; border:1.5px solid var(--border); border-radius:8px; font-weight:600;" />
-                                </div>
-                                <div>
-                                    <label style="font-size:0.8rem; font-weight:700; color:var(--dark);">CHIỀU CAO (CM)</label>
-                                    <input type="number" id="profHeight" value="173" step="0.5" style="width:100%; padding:9px 12px; border:1.5px solid var(--border); border-radius:8px; font-weight:600;" />
-                                </div>
-                                <div>
-                                    <label style="font-size:0.8rem; font-weight:700; color:var(--dark);">CÂN NẶNG (KG)</label>
-                                    <input type="number" id="profWeight" value="60" step="0.5" style="width:100%; padding:9px 12px; border:1.5px solid var(--border); border-radius:8px; font-weight:600;" />
-                                </div>
+                            <div style="margin-bottom:12px;">
+                                <label style="font-size:0.75rem; color:var(--gray); font-weight:700;">CẢM GIÁC THỨC GIẤC</label>
+                                <select id="inputSleepRating" style="width:100%; padding:8px 10px; border:1px solid #cbd5e1; border-radius:8px; font-weight:600;">
+                                    <option value="Energetic">Tràn đầy năng lượng ⚡ (+20đ)</option>
+                                    <option value="Normal" selected>Bình thường 🙂 (+10đ)</option>
+                                    <option value="Tired">Mệt mỏi, uể oải 😴 (0đ)</option>
+                                </select>
                             </div>
-
-                            <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:16px;">
-                                <div>
-                                    <label style="font-size:0.8rem; font-weight:700; color:var(--dark);">MỨC ĐỘ VẬN ĐỘNG</label>
-                                    <select id="profActivity" style="width:100%; padding:9px 12px; border:1.5px solid var(--border); border-radius:8px; font-weight:600;">
-                                        <option value="Ít vận động">Ít vận động (Bàn giấy, PAL 1.2)</option>
-                                        <option value="Vận động nhẹ">Vận động nhẹ (1-3 buổi/tuần, PAL 1.375)</option>
-                                        <option value="Vận động vừa" selected>Vận động vừa (3-5 buổi/tuần, PAL 1.55)</option>
-                                        <option value="Vận động nhiều">Vận động nhiều (6-7 buổi/tuần, PAL 1.725)</option>
-                                    </select>
-                                </div>
-                                <div>
-                                    <label style="font-size:0.8rem; font-weight:700; color:var(--dark);">MỤC TIÊU THỂ HÌNH</label>
-                                    <select id="profGoal" style="width:100%; padding:9px 12px; border:1.5px solid var(--border); border-radius:8px; font-weight:600;">
-                                        <option value="Giảm cân">Giảm cân (Thâm hụt -500 kcal)</option>
-                                        <option value="Duy trì" selected>Duy trì cân nặng & Tăng cơ</option>
-                                        <option value="Tăng cân">Tăng cân lành mạnh (+300 kcal)</option>
-                                    </select>
-                                </div>
-                            </div>
-
-                            <button class="btn btn-primary" style="width:100%; justify-content:center; padding:12px; font-size:0.95rem;" data-ls-click="ls-32">
-                                💾 Cập Nhật Hồ Sơ & Tính Lại BMR/TDEE Ngay
+                            <button class="btn" style="background:#7c3aed; color:#fff; width:100%; justify-content:center; padding:10px;" data-ls-click="ls-29">
+                                💾 Lưu Bản Ghi Giấc Ngủ
                             </button>
                         </div>
                     </div>
-                </div>
 
-            </div> <!-- ĐÓNG VIEW-CONTAINER -->
-        </main>
-    </div>
+                    <div style="background:#fff; border:1.5px solid var(--border); border-radius:16px; padding:24px; box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04); display:flex; flex-direction:column; justify-content:space-between;">
+                        <div>
+                            <h3 style="font-size:1.15rem; font-weight:800; color:#0f172a; margin-bottom:6px;">⏱️ Máy Tính Chu Kỳ Thức Giấc (Quy Tắc 90 Phút)</h3>
+                            <p style="color:var(--gray); font-size:0.88rem; line-height:1.5;">
+                                Một giấc ngủ chuẩn gồm các chu kỳ kéo dài <strong>90 phút</strong>. Nếu thức giấc giữa pha ngủ sâu, bạn sẽ bị quán tính giấc ngủ gây mệt mỏi cả ngày.
+                            </p>
 
-    <!-- MODAL 1: BẢNG CHI TIẾT NUTRITION FACTS -->
-    <div class="modal-overlay" id="modalDetailedNutrition">
-        <div class="modal-box">
-            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:18px; border-bottom:1.5px solid var(--border); padding-bottom:12px;">
-                <h3 style="font-size:1.3rem; font-weight:800;">Th&#244;ng tin dinh d&#432;&#7905;ng chi ti&#7871;t</h3>
-                <button style="background:none; border:none; font-size:1.5rem; cursor:pointer;" data-ls-click="ls-33">✕</button>
-            </div>
-            <div style="font-size:0.92rem; line-height:2;">
-                <div style="display:flex; justify-content:space-between; font-weight:800; font-size:1.05rem; border-bottom:1px solid #f1f5f9; padding:4px 0;">
-                    <span>Calories</span>
-                    <span><strong id="dnCaloriesVal">0</strong> / <span id="v6TargetCalories">&#8212;</span></span>
-                </div>
-                <div style="display:flex; justify-content:space-between; border-bottom:1px solid #f1f5f9; padding:4px 0;">
-                    <span>Carbohydrates</span>
-                    <span><strong id="dnCarbsVal">0g</strong> / <span id="v6TargetCarbs">&#8212;</span></span>
-                </div>
-                <div style="display:flex; justify-content:space-between; border-bottom:1px solid #f1f5f9; padding:4px 0;">
-                    <span>Total Fat (Chất béo)</span>
-                    <span><strong id="dnFatVal">0g</strong> / <span id="v6TargetFat">&#8212;</span></span>
-                </div>
-                <div style="display:flex; justify-content:space-between; border-bottom:1px solid #f1f5f9; padding:4px 0;">
-                    <span>Protein (Đạm)</span>
-                    <span><strong id="dnProteinVal">0g</strong> / <span id="v6TargetProtein">&#8212;</span></span>
+                            <div style="display:flex; align-items:center; gap:12px; margin: 16px 0; background:#f8fafc; border:1px solid var(--border); border-radius:10px; padding:12px 16px;">
+                                <label style="font-weight:700; font-size:0.9rem;">Nếu bạn cần thức dậy lúc:</label>
+                                <input type="time" id="calcWakeTime" value="06:30" data-ls-change="ls-30" style="padding:6px 10px; border:1px solid #cbd5e1; border-radius:6px; font-weight:800; font-size:1rem;" />
+                                <button class="btn btn-primary" data-ls-click="ls-31">Tính giờ đi ngủ</button>
+                            </div>
+
+                            <div style="font-weight:700; font-size:0.85rem; color:var(--gray); margin-bottom:10px;">CÁC MỐC GIỜ ĐI NGỦ LÝ TƯỞNG (ĐÃ TÍNH 15 PHÚT RU NGỦ):</div>
+                            <div id="suggestedBedtimesContainer" style="display:flex; gap:10px; flex-wrap:wrap;"></div>
+                        </div>
+
+                        <div style="background:#f5f3ff; border:1px solid #ddd6fe; border-radius:10px; padding:12px 16px; margin-top:14px; font-size:0.85rem; color:#5b21b6;">
+                            💡 <strong>Lời khuyên LifeSmart:</strong> Người trưởng thành 18-25 tuổi cần tối thiểu <strong>5 chu kỳ (7.5 tiếng)</strong> để tối ưu việc tái tạo cơ bắp và phục hồi hệ thần kinh.
+                        </div>
+                    </div>
                 </div>
             </div>
-            <button class="btn btn-primary" style="width:100%; margin-top:20px; justify-content:center;" data-ls-click="ls-34">Đóng cửa sổ</button>
+
+            <!-- ================= TAB 5: HỒ SƠ & THỂ TRẠNG (BMR & TDEE) ================= -->
+            <div id="view-etm-profile" style="display:none;">
+                <div class="ls-intro ls-page-title"><div><span class="ls-kicker">BODY METRICS</span><h1>Hồ sơ thể trạng</h1><p>Quản lý thông tin và mục tiêu cá nhân.</p></div></div>
+                <div style="display:grid; grid-template-columns: 1.3fr 1.7fr; gap: 20px;">
+                    <div style="background:#fff; border:1.5px solid var(--border); border-radius:16px; padding:24px; box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);">
+                        <div style="display:flex; align-items:center; gap:12px; margin-bottom:16px;">
+                            <div style="width:48px; height:48px; border-radius:50%; background:#ecfdf5; color:#059669; display:flex; align-items:center; justify-content:center; font-size:1.4rem;">👤</div>
+                            <div>
+                                <h3 style="font-size:1.15rem; font-weight:800;">Chỉ Số Trao Đổi Chất</h3>
+                                <small style="color:var(--gray);">Chuẩn y khoa Mifflin-St Jeor & WHO</small>
+                            </div>
+                        </div>
+
+                        <div style="display:grid; grid-template-columns: 1fr 1fr; gap:12px; margin-bottom:18px;">
+                            <div style="background:#f8fafc; border:1px solid var(--border); border-radius:12px; padding:14px;">
+                                <span style="font-size:0.75rem; color:var(--gray); font-weight:700;">CHỈ SỐ BMI</span>
+                                <div style="font-size:1.6rem; font-weight:800; color:#0284c7;" id="profBmiVal">--</div>
+                                <span class="badge" style="background:#dcfce7; color:#166534; font-size:0.75rem; font-weight:700;" id="profBmiCat">Chưa xác định</span>
+                            </div>
+                            <div style="background:#f8fafc; border:1px solid var(--border); border-radius:12px; padding:14px;">
+                                <span style="font-size:0.75rem; color:var(--gray); font-weight:700;">BMR (NĂNG LƯỢNG NỀN)</span>
+                                <div style="font-size:1.6rem; font-weight:800; color:#10b981;" id="profBmrVal">-- kcal</div>
+                                <small style="color:var(--gray); font-size:0.72rem;">Ước tính năng lượng khi nghỉ ngơi</small>
+                            </div>
+                            <div style="background:#f8fafc; border:1px solid var(--border); border-radius:12px; padding:14px;">
+                                <span style="font-size:0.75rem; color:var(--gray); font-weight:700;">TDEE (TIÊU HAO HOẠT ĐỘNG)</span>
+                                <div style="font-size:1.6rem; font-weight:800; color:#f97316;" id="profTdeeVal">-- kcal</div>
+                                <small style="color:var(--gray); font-size:0.72rem;">BMR × Hệ số PAL</small>
+                            </div>
+                            <div style="background:#f8fafc; border:1px solid var(--border); border-radius:12px; padding:14px;">
+                                <span style="font-size:0.75rem; color:var(--gray); font-weight:700;">MỤC TIÊU NƯỚC CƠ BẢN</span>
+                                <div style="font-size:1.6rem; font-weight:800; color:#06b6d4;" id="profTargetWater">-- L</div>
+                                <small style="color:var(--gray); font-size:0.72rem;">Khối lượng × 35ml</small>
+                            </div>
+                        </div>
+
+                        <div style="background:#ecfdf5; border:1px solid #a7f3d0; border-radius:10px; padding:12px; font-size:0.85rem; color:#065f46; line-height:1.5;">
+                            📌 <strong>Giải thích chỉ số:</strong> <span id="profileBurnDesc">Đăng nhập tài khoản để hệ thống tính toán chính xác mức năng lượng nền và lượng nước cần bổ sung cho thể trạng của bạn.</span>
+                        </div>
+                    </div>
+
+                    <div style="background:#fff; border:1.5px solid var(--border); border-radius:16px; padding:24px; box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);">
+                        <h3 style="font-size:1.15rem; font-weight:800; margin-bottom:14px;">⚙️ Hiệu Chỉnh Hồ Sơ Thể Trạng</h3>
+
+                        <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:12px;">
+                            <div>
+                                <label style="font-size:0.8rem; font-weight:700; color:var(--dark);">HỌ VÀ TÊN</label>
+                                <input type="text" id="profFullName" placeholder="Họ và tên..." style="width:100%; padding:9px 12px; border:1.5px solid var(--border); border-radius:8px; font-weight:600;" />
+                            </div>
+                            <div>
+                                <label style="font-size:0.8rem; font-weight:700; color:var(--dark);">GIỚI TÍNH</label>
+                                <select id="profGender" style="width:100%; padding:9px 12px; border:1.5px solid var(--border); border-radius:8px; font-weight:600;">
+                                    <option value="Nam" selected>Nam</option>
+                                    <option value="Nữ">Nữ</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:12px; margin-bottom:12px;">
+                            <div>
+                                <label style="font-size:0.8rem; font-weight:700; color:var(--dark);">TUỔI</label>
+                                <input type="number" id="profAge" value="20" style="width:100%; padding:9px 12px; border:1.5px solid var(--border); border-radius:8px; font-weight:600;" />
+                            </div>
+                            <div>
+                                <label style="font-size:0.8rem; font-weight:700; color:var(--dark);">CHIỀU CAO (CM)</label>
+                                <input type="number" id="profHeight" value="173" step="0.5" style="width:100%; padding:9px 12px; border:1.5px solid var(--border); border-radius:8px; font-weight:600;" />
+                            </div>
+                            <div>
+                                <label style="font-size:0.8rem; font-weight:700; color:var(--dark);">CÂN NẶNG (KG)</label>
+                                <input type="number" id="profWeight" value="60" step="0.5" style="width:100%; padding:9px 12px; border:1.5px solid var(--border); border-radius:8px; font-weight:600;" />
+                            </div>
+                        </div>
+
+                        <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:16px;">
+                            <div>
+                                <label style="font-size:0.8rem; font-weight:700; color:var(--dark);">MỨC ĐỘ VẬN ĐỘNG</label>
+                                <select id="profActivity" style="width:100%; padding:9px 12px; border:1.5px solid var(--border); border-radius:8px; font-weight:600;">
+                                    <option value="Ít vận động">Ít vận động (Bàn giấy, PAL 1.2)</option>
+                                    <option value="Vận động nhẹ">Vận động nhẹ (1-3 buổi/tuần, PAL 1.375)</option>
+                                    <option value="Vận động vừa" selected>Vận động vừa (3-5 buổi/tuần, PAL 1.55)</option>
+                                    <option value="Vận động nhiều">Vận động nhiều (6-7 buổi/tuần, PAL 1.725)</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label style="font-size:0.8rem; font-weight:700; color:var(--dark);">MỤC TIÊU THỂ HÌNH</label>
+                                <select id="profGoal" style="width:100%; padding:9px 12px; border:1.5px solid var(--border); border-radius:8px; font-weight:600;">
+                                    <option value="Giảm cân">Giảm cân (Thâm hụt -500 kcal)</option>
+                                    <option value="Duy trì" selected>Duy trì cân nặng & Tăng cơ</option>
+                                    <option value="Tăng cân">Tăng cân lành mạnh (+300 kcal)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <button class="btn btn-primary" style="width:100%; justify-content:center; padding:12px; font-size:0.95rem;" data-ls-click="ls-32">
+                            💾 Cập Nhật Hồ Sơ & Tính Lại BMR/TDEE Ngay
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div> <!-- ĐÓNG VIEW-CONTAINER -->
+    </main>
+</div>
+
+<!-- MODAL 1: BẢNG CHI TIẾT NUTRITION FACTS -->
+<div class="modal-overlay" id="modalDetailedNutrition">
+    <div class="modal-box">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:18px; border-bottom:1.5px solid var(--border); padding-bottom:12px;">
+            <h3 style="font-size:1.3rem; font-weight:800;">Th&#244;ng tin dinh d&#432;&#7905;ng chi ti&#7871;t</h3>
+            <button style="background:none; border:none; font-size:1.5rem; cursor:pointer;" data-ls-click="ls-33">✕</button>
+        </div>
+        <div style="font-size:0.92rem; line-height:2;">
+            <div style="display:flex; justify-content:space-between; font-weight:800; font-size:1.05rem; border-bottom:1px solid #f1f5f9; padding:4px 0;">
+                <span>Calories</span>
+                <span><strong id="dnCaloriesVal">0</strong> / <span id="v6TargetCalories">&#8212;</span></span>
+            </div>
+            <div style="display:flex; justify-content:space-between; border-bottom:1px solid #f1f5f9; padding:4px 0;">
+                <span>Carbohydrates</span>
+                <span><strong id="dnCarbsVal">0g</strong> / <span id="v6TargetCarbs">&#8212;</span></span>
+            </div>
+            <div style="display:flex; justify-content:space-between; border-bottom:1px solid #f1f5f9; padding:4px 0;">
+                <span>Total Fat (Chất béo)</span>
+                <span><strong id="dnFatVal">0g</strong> / <span id="v6TargetFat">&#8212;</span></span>
+            </div>
+            <div style="display:flex; justify-content:space-between; border-bottom:1px solid #f1f5f9; padding:4px 0;">
+                <span>Protein (Đạm)</span>
+                <span><strong id="dnProteinVal">0g</strong> / <span id="v6TargetProtein">&#8212;</span></span>
+            </div>
+        </div>
+        <button class="btn btn-primary" style="width:100%; margin-top:20px; justify-content:center;" data-ls-click="ls-34">Đóng cửa sổ</button>
+    </div>
+</div>
+
+<!-- MODAL 2: BẢNG GIÁ VIP -->
+<div class="modal-overlay" id="modalPricingVip">
+    <div class="modal-box" style="text-align:center; max-width:620px;">
+        <span style="font-size:2.8rem;">⭐</span>
+        <h2 style="font-size:1.5rem; margin:10px 0 6px 0; color:#c2410c;">Mở khóa Gói LifeSmart VIP</h2>
+        <button class="btn btn-orange" style="width:100%; padding:12px; font-size:1.05rem; justify-content:center; margin-top:15px;" data-ls-click="ls-35">
+            Kích hoạt Dùng thử VIP Miễn phí (Chế độ Demo)
+        </button>
+        <button style="background:none; border:none; color:var(--gray); margin-top:14px; cursor:pointer; font-weight:600;" data-ls-click="ls-36">Bỏ qua lúc này</button>
+    </div>
+</div>
+
+<!-- MODAL 3: MÁY PHÁT ĐIỆN -->
+<div class="modal-overlay" id="modalGenerator" role="dialog" aria-modal="true" aria-labelledby="generatorTitle">
+    <div class="modal-box" style="background:var(--ls-panel,#fff);color:var(--dark);max-width:620px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;">
+            <h3 id="generatorTitle">🪄 Thiết lập thực đơn</h3>
+            <button type="button" style="background:none;border:0;color:inherit;font-size:1.5rem;cursor:pointer;" data-ls-click="ls-37" aria-label="Đóng">✕</button>
+        </div>
+        <p style="font-size:.85rem;margin-bottom:16px;">Chọn điều kiện cho 3 bữa sáng, trưa và tối. Mặc định sử dụng mục tiêu calo trong hồ sơ.</p>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-bottom:16px;">
+            <label style="display:grid;gap:6px;">Ưu tiên<select id="genSelectFocus" style="padding:10px;border:1px solid var(--border);border-radius:8px;"><option value="Balanced">Cân bằng theo mục tiêu calo</option><option value="Economy">Tiết kiệm (ưu tiên gần mục tiêu)</option></select></label>
+            <label style="display:grid;gap:6px;">Calo mục tiêu (kcal/ngày)<input id="genTargetCalories" type="number" min="1200" max="6000" step="1" placeholder="Theo hồ sơ" style="padding:10px;border:1px solid var(--border);border-radius:8px;"></label>
+            <label style="display:grid;gap:6px;">Ngân sách tối đa (VNĐ/ngày)<input id="genDailyPriceLimit" type="number" min="1" max="100000000" step="1" placeholder="Không giới hạn" style="padding:10px;border:1px solid var(--border);border-radius:8px;"></label>
+            <label style="display:grid;gap:6px;">Từ khóa món cần tránh<input id="genAvoidFoods" maxlength="300" placeholder="Tôm, thịt bò..." style="padding:10px;border:1px solid var(--border);border-radius:8px;"></label>
+        </div>
+        <p style="font-size:.8rem;margin-bottom:14px;">Calo là mục tiêu xấp xỉ, không thay đổi hồ sơ. Lọc từ khóa theo tên và nhãn món, không bảo đảm an toàn dị ứng.</p>
+        <button type="button" class="btn btn-orange" style="width:100%;padding:12px;justify-content:center;" data-ls-click="ls-38">⚡ Tạo thực đơn cá nhân hóa</button>
+    </div>
+</div>
+
+<div class="modal-overlay" id="authModalOverlay" role="dialog" aria-modal="true" aria-label="Tài khoản LifeSmart">
+    <div class="modal-box premium-auth">
+        <button class="auth-close" type="button" aria-label="Đóng" data-ls-click="ls-39">×</button>
+        <div class="auth-brand"><i class="fa-solid fa-leaf"></i> LifeSmart</div>
+        <p id="authModalSubTitle">Chào mừng bạn trở lại</p>
+        <div id="boxLogin">
+            <h2>Chào mừng trở lại.</h2>
+            <form data-ls-submit="ls-40">
+                <label>Email<input id="loginEmail" type="email" required autocomplete="email"></label><label>Mật khẩu<input id="loginPassword" type="password" required autocomplete="current-password"></label>
+                <button class="auth-link" type="button" data-ls-click="ls-41">Quên mật khẩu?</button>
+                <button class="btn btn-primary auth-submit" type="submit">Đăng nhập <i class="fa-solid fa-arrow-right"></i></button>
+            </form><p class="auth-switch">Chưa có tài khoản? <button class="auth-link" data-ls-click="ls-42">Đăng ký miễn phí</button></p>
+        </div>
+        <div id="boxRegister" style="display:none">
+            <h2>Bắt đầu hành trình của bạn.</h2><p>Thông tin thể trạng giúp ước tính mục tiêu cá nhân.</p>
+            <form data-ls-submit="ls-43"><div class="auth-grid"><label>Họ và tên<input id="regFullName" type="text" autocomplete="name" required maxlength="100"></label><label>Email<input id="regEmail" type="email" autocomplete="email" required></label><label>Mật khẩu<input id="regPassword" type="password" autocomplete="new-password" required minlength="8"></label><label>Tuổi<input id="regAge" type="number" min="18" max="100" required></label><label>Chiều cao (cm)<input id="regHeight" type="number" min="100" max="250" step="0.1" required></label><label>Cân nặng (kg)<input id="regWeight" type="number" min="25" max="350" step="0.1" required></label><label>Giới tính dùng để ước tính BMR<select id="regGender"><option>Nam</option><option>Nữ</option></select></label><label>Mức vận động<select id="regActivity"><option>Ít vận động</option><option>Vận động nhẹ</option><option>Vận động vừa</option><option>Vận động nhiều</option><option>Rất nhiều</option></select></label><label>Mục tiêu<select id="regGoal"><option>Duy trì</option><option>Giảm cân</option><option>Tăng cân</option></select></label></div><button class="btn btn-primary auth-submit" type="submit">Tạo tài khoản</button></form>
+            <p class="auth-switch">Đã có tài khoản? <button class="auth-link" data-ls-click="ls-44">Đăng nhập</button></p>
+        </div>
+        <div id="boxForgot" style="display:none">
+            <h2>Khôi phục mật khẩu</h2>
+            <div id="forgotStep1" class="auth-step"><label>Email đã đăng ký<input id="forgotEmail" type="email" autocomplete="email"></label><button class="btn btn-primary auth-submit" type="button" data-ls-click="ls-45">Gửi mã OTP</button></div>
+            <div id="forgotStep2" class="auth-step" style="display:none"><p id="forgotOtpNotice"></p><label>Mã OTP<input id="forgotOtpCode" type="text" inputmode="numeric" maxlength="6" autocomplete="one-time-code"></label><label>Mật khẩu mới<input id="forgotNewPassword" type="password" minlength="8" autocomplete="new-password"></label><button class="btn btn-primary auth-submit" data-ls-click="ls-46">Đặt lại mật khẩu</button></div>
+            <button class="auth-link" data-ls-click="ls-47">Quay lại đăng nhập</button>
         </div>
     </div>
+</div>
 
-    <!-- MODAL 2: BẢNG GIÁ VIP -->
-    <div class="modal-overlay" id="modalPricingVip">
-        <div class="modal-box" style="text-align:center; max-width:620px;">
-            <span style="font-size:2.8rem;">⭐</span>
-            <h2 style="font-size:1.5rem; margin:10px 0 6px 0; color:#c2410c;">Mở khóa Gói LifeSmart VIP</h2>
-            <button class="btn btn-orange" style="width:100%; padding:12px; font-size:1.05rem; justify-content:center; margin-top:15px;" data-ls-click="ls-35">
-                Kích hoạt Dùng thử VIP Miễn phí (Chế độ Demo)
-            </button>
-            <button style="background:none; border:none; color:var(--gray); margin-top:14px; cursor:pointer; font-weight:600;" data-ls-click="ls-36">Bỏ qua lúc này</button>
+<!-- CHATBOT WIDGET -->
+<button class="chat-widget-btn" id="btnToggleChat" data-ls-click="ls-48" title="Trò chuyện cùng AI">💬</button>
+<div class="chat-window" id="chatWindow">
+    <div class="chat-header">
+        <div style="display: flex; align-items: center; gap: 10px;">
+            <span>🤖</span>
+            <div style="font-weight: 800; font-size: 0.96rem;">LifeSmart AI Assistant</div>
         </div>
+        <button style="background: none; border: none; color: #fff; font-size: 1.3rem; cursor: pointer;" data-ls-click="ls-49">✕</button>
     </div>
-
-    <!-- MODAL 3: MÁY PHÁT ĐIỆN -->
-    <div class="modal-overlay" id="modalGenerator">
-        <div class="modal-box">
-            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:18px; border-bottom:1.5px solid var(--border); padding-bottom:12px;">
-                <h3 style="font-size:1.35rem; font-weight:800; color:var(--dark);">🪄 Generator Settings</h3>
-                <button style="background:none; border:none; font-size:1.5rem; cursor:pointer;" data-ls-click="ls-37">✕</button>
-            </div>
-            <button class="btn btn-orange" style="width:100%; padding:12px; font-size:1rem; justify-content:center;" data-ls-click="ls-38">
-                ⚡ Bắt đầu Sinh Thực đơn 1-Click
-            </button>
-        </div>
+    <div class="chat-body" id="chatBody"></div>
+    <div class="chat-footer">
+        <input type="text" class="chat-input" id="chatInput" placeholder="Nhập câu hỏi..." data-ls-keypress="ls-50" />
+        <button class="chat-send-btn" data-ls-click="ls-51">Gửi</button>
     </div>
+</div>
 
-    <div class="modal-overlay" id="authModalOverlay" role="dialog" aria-modal="true" aria-label="Tài khoản LifeSmart">
-        <div class="modal-box premium-auth">
-            <button class="auth-close" type="button" aria-label="Đóng" data-ls-click="ls-39">×</button>
-            <div class="auth-brand"><i class="fa-solid fa-leaf"></i> LifeSmart</div>
-            <p id="authModalSubTitle">Chào mừng bạn trở lại</p>
-            <div id="boxLogin">
-                <h2>Chào mừng trở lại.</h2>
-                <form data-ls-submit="ls-40">
-                    <label>Email<input id="loginEmail" type="email" required autocomplete="email"></label><label>Mật khẩu<input id="loginPassword" type="password" required autocomplete="current-password"></label>
-                    <button class="auth-link" type="button" data-ls-click="ls-41">Quên mật khẩu?</button>
-                    <button class="btn btn-primary auth-submit" type="submit">Đăng nhập <i class="fa-solid fa-arrow-right"></i></button>
-                </form><p class="auth-switch">Chưa có tài khoản? <button class="auth-link" data-ls-click="ls-42">Đăng ký miễn phí</button></p>
-            </div>
-            <div id="boxRegister" style="display:none">
-                <h2>Bắt đầu hành trình của bạn.</h2><p>Thông tin thể trạng giúp ước tính mục tiêu cá nhân.</p>
-                <form data-ls-submit="ls-43"><div class="auth-grid"><label>Họ và tên<input id="regFullName" type="text" autocomplete="name" required maxlength="100"></label><label>Email<input id="regEmail" type="email" autocomplete="email" required></label><label>Mật khẩu<input id="regPassword" type="password" autocomplete="new-password" required minlength="8"></label><label>Tuổi<input id="regAge" type="number" min="18" max="100" required></label><label>Chiều cao (cm)<input id="regHeight" type="number" min="100" max="250" step="0.1" required></label><label>Cân nặng (kg)<input id="regWeight" type="number" min="25" max="350" step="0.1" required></label><label>Giới tính dùng để ước tính BMR<select id="regGender"><option>Nam</option><option>Nữ</option></select></label><label>Mức vận động<select id="regActivity"><option>Ít vận động</option><option>Vận động nhẹ</option><option>Vận động vừa</option><option>Vận động nhiều</option><option>Rất nhiều</option></select></label><label>Mục tiêu<select id="regGoal"><option>Duy trì</option><option>Giảm cân</option><option>Tăng cân</option></select></label></div><button class="btn btn-primary auth-submit" type="submit">Tạo tài khoản</button></form>
-                <p class="auth-switch">Đã có tài khoản? <button class="auth-link" data-ls-click="ls-44">Đăng nhập</button></p>
-            </div>
-            <div id="boxForgot" style="display:none">
-                <h2>Khôi phục mật khẩu</h2>
-                <div id="forgotStep1" class="auth-step"><label>Email đã đăng ký<input id="forgotEmail" type="email" autocomplete="email"></label><button class="btn btn-primary auth-submit" type="button" data-ls-click="ls-45">Gửi mã OTP</button></div>
-                <div id="forgotStep2" class="auth-step" style="display:none"><p id="forgotOtpNotice"></p><label>Mã OTP<input id="forgotOtpCode" type="text" inputmode="numeric" maxlength="6" autocomplete="one-time-code"></label><label>Mật khẩu mới<input id="forgotNewPassword" type="password" minlength="8" autocomplete="new-password"></label><button class="btn btn-primary auth-submit" data-ls-click="ls-46">Đặt lại mật khẩu</button></div>
-                <button class="auth-link" data-ls-click="ls-47">Quay lại đăng nhập</button>
-            </div>
-        </div>
-    </div>
+<div class="notification" id="toastBox"></div>
 
-    <!-- CHATBOT WIDGET -->
-    <button class="chat-widget-btn" id="btnToggleChat" data-ls-click="ls-48" title="Trò chuyện cùng AI">💬</button>
-    <div class="chat-window" id="chatWindow">
-        <div class="chat-header">
-            <div style="display: flex; align-items: center; gap: 10px;">
-                <span>🤖</span>
-                <div style="font-weight: 800; font-size: 0.96rem;">LifeSmart AI Assistant</div>
-            </div>
-            <button style="background: none; border: none; color: #fff; font-size: 1.3rem; cursor: pointer;" data-ls-click="ls-49">✕</button>
-        </div>
-        <div class="chat-body" id="chatBody"></div>
-        <div class="chat-footer">
-            <input type="text" class="chat-input" id="chatInput" placeholder="Nhập câu hỏi..." data-ls-keypress="ls-50" />
-            <button class="chat-send-btn" data-ls-click="ls-51">Gửi</button>
-        </div>
-    </div>
-
-    <div class="notification" id="toastBox"></div>
-
-    <script src="~/js/script.js?v=@DateTime.Now.Ticks"></script>
-    <script src="~/js/premium-ui.js?v=@DateTime.Now.Ticks"></script>
-    <script src="~/js/lifesmart-extra.js?v=@DateTime.Now.Ticks"></script>
-    <script src="~/js/lifesmart-31.js?v=@DateTime.Now.Ticks"></script>
-    <script src="~/js/lifesmart-v4.js?v=@DateTime.Now.Ticks"></script>
-    <script src="~/js/lifesmart-timeline.js?v=@DateTime.Now.Ticks"></script>
+<script src="~/js/script.js?v=@DateTime.Now.Ticks"></script>
+<script src="~/js/premium-ui.js?v=@DateTime.Now.Ticks"></script>
+<script src="~/js/lifesmart-extra.js?v=@DateTime.Now.Ticks"></script>
+<script src="~/js/lifesmart-31.js?v=@DateTime.Now.Ticks"></script>
+<script src="~/js/lifesmart-v4.js?v=@DateTime.Now.Ticks"></script>
+<script src="~/js/lifesmart-timeline.js?v=@DateTime.Now.Ticks"></script>
 <script src="~/js/lifesmart-v6.js?v=@DateTime.Now.Ticks"></script>
 <script src="~/js/lifesmart-v7.js?v=@DateTime.Now.Ticks"></script>
 </body>
